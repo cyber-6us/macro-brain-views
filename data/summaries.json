@@ -20,132 +20,34 @@
     "period_start": "2026-11-22",
     "period_end": "2026-11-29",
     "entries_count": 30,
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "mixed",
-    "buy_side_bullets": [
-      "Capital preservation mode — 'taking a break' from stocks after 50-year career; lowest macro visibility ever; short copper. [Druckenmiller]",
-      "Cut US equity index exposure by $2.6B (>one-third) in Q3 before November selloff; 10–15% gold as permanent fiscal dominance hedge. [Dalio]",
-      "December Fed hike = recession — IG borrowers at 8.26% secured debt signals financial conditions dangerously tight; advocates 3% inflation target. [Ackman]",
-      "Shifted to nearly fully long on Nov 25 — largest directional reversal in recent months; sold Nasdaq 100 puts into tech weakness. [Burry shift]",
-      "Micron at 17.6% of Appaloosa portfolio, SpaceX increased 17x — highest conviction concentration in AI memory and infrastructure in years. [Tepper]"
-    ],
-    "sell_side_bullets": [
-      "2027 S&P 500 target raised to 8,700 (15% upside); 2026 correction in 'final phase' — rotate from mega-cap tech into quality cyclicals and industrials. [Wilson]",
-      "Three risk-on triggers (10yr <4.5%, WTI <$70, confirmed dollar peak) all unmet; stay defensive until Q2 2027. [Hartnett]",
-      "Ice Age officially ended — 'The Great Unwind' begins; secular bond bear market; fiscal dominance points to eventual double-digit inflation. [Edwards evolving]",
-      "2027 World Outlook titled 'Great Expectations, but Risky Business' — volatility historically takes 6–8 weeks to resolve; reentry premature. [Jim Reid]",
-      "AI spending now ~65% of GDP growth; IG credit 6% yield vs S&P earnings yield 4.5% — most favorable credit-equity spread in years. [Slok]"
-    ],
-    "whats_new": [
-      "Burry reversed from bearish to nearly fully long for the first time in over a year — unprecedented directional shift. [Burry shift]",
-      "Yardeni cut year-end S&P target to 7,500 and called for 50bp December hike — a partial turn from his prior pure-bull stance. [Yardeni shift]",
-      "Edwards formally retired the 'Ice Age' framework — renamed thesis to 'The Great Unwind' as fiscal dominance replaces secular stagnation. [Edwards evolving]",
-      "Druckenmiller moved to capital-preservation mode and sidelined from stocks — first such extended pause in his 50-year career. [Druckenmiller]"
-    ],
-    "vs_market_buy": [
-      "Buy side is well ahead of consensus in pricing in December FOMC hike risk — Ackman calling it recessionary while markets price only 35% odds",
-      "Dalio's $2.6B equity reduction far exceeds typical institutional rebalancing — signals conviction in structural regime change, not tactical trim"
-    ],
-    "vs_market_sell": [
-      "Wilson's 8,700 target is 15% above current S&P level while buy side is in capital preservation — largest buy/sell divergence seen in years",
-      "Hartnett's defensive stance contradicts market's post-Thanksgiving bear-market-rally narrative"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy side in capital preservation (Druckenmiller, Dalio reducing equity exposure) while sell-side bulls (Wilson, Yardeni, Hatzius) target 10–15% 2027 equity upside",
-      "Ackman calls any December hike a recession trigger; Yardeni calls for 50bp hike as the right policy response to 3% inflation",
-      "Burry shifted to nearly fully long while macro bears (Einhorn, Dalio) remain cautious to outright negative"
-    ],
-    "aligned": [
-      "December 9 FOMC meeting is the pivotal near-term event — both sides acknowledge elevated rate uncertainty with material macro consequences",
-      "AI is the dominant macro driver — disagreement is on whether AI capex cycle justifies current valuations, not whether AI matters",
-      "US financial conditions have tightened materially — both sides see higher-for-longer as the current regime"
-    ],
-    "buy_side_trades": [
-      "Short copper [Druckenmiller]",
-      "Long gold at 10–15% portfolio weight [Dalio]",
-      "Long Micron [Tepper]",
-      "Long SpaceX [Tepper]",
-      "Long Bitcoin ETF/IBIT [PTJ]",
-      "Long US defense/precision weapons contractors [Bass]"
-    ],
-    "sell_side_trades": [
-      "Buy S&P 500 at 7,100–7,300 support, 2027 target 8,700 [Wilson]",
-      "Underweight cap-weighted global equity ETFs — disguised US tech concentration [Slok]",
-      "Favor IG credit over equities (6% vs 4.5% earnings yield) [Slok]",
-      "Long banks as financial repression beneficiary [Napier]",
-      "Long Korean and Japanese industrials (reshoring/defense) [Napier]",
-      "Stay defensive until Q2 2027 (10yr <4.5%, WTI <$70, dollar peak) [Hartnett]"
-    ],
-    "dominant_themes": [
-      "December FOMC hike debate — recession risk vs inflation control at the most pivotal Fed meeting of 2026",
-      "AI concentration and systemic risk — $600B debt issuance fault line, 65% of GDP growth dependence, global equity index distortion",
-      "Capital preservation vs opportunity — bear camp moving to sidelines while bulls identify 7,100–7,300 as entry window"
-    ]
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-10-30",
     "period_end": "2026-11-29",
     "entries_count": 168,
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "mixed",
-    "buy_side_bullets": [
-      "Bearish consensus forming: November equity correction framed as start of multi-quarter bear market, not a mid-cycle reset. [Druckenmiller, Dalio, Einhorn]",
-      "Cut US equity index exposure by $2.6B in Q3; 10–15% gold as fiscal dominance / debt crisis hedge. [Dalio]",
-      "December Fed hike would cause recession — financial conditions already dangerously tight at 8.26% secured IG debt. [Ackman]",
-      "AI memory and infrastructure remain conviction bets despite broader tech selloff — selective opportunity. [Tepper, Bass]",
-      "Bitcoin positioned as macro hedge for 2027; 2027 equity flow backdrop worst since 2002 as new share supply floods market. [PTJ]"
-    ],
-    "sell_side_bullets": [
-      "2027 year-end S&P 500 targets published: Wilson 8,700 bullish; Reid 'Great Expectations, Risky Business' cautious; Hartnett defensive until Q2 2027. [Wilson, Jim Reid, Hartnett]",
-      "Inflation re-accelerating: core PCE at 3.5–3.65% and rising; multiple forecasters calling for December hike or no cuts. [Yardeni, Slok, Gundlach]",
-      "AI sector responsible for ~65% of GDP growth but creating systemic concentration risk in cap-weighted global indices. [Slok]",
-      "Ice Age thesis officially ended — 'Great Unwind' begins; structural inflation and fiscal dominance ahead. [Edwards evolving]",
-      "Financial repression the only viable debt resolution path — favors banks, real assets, EM industrials over nominal bonds. [Napier]"
-    ],
-    "whats_new": [
-      "Edwards retired 30-year 'Ice Age' framework, now calling regime 'The Great Unwind.' [Edwards evolving]",
-      "Druckenmiller moved to sidelines — unprecedented capital preservation pause in 50-year career. [Druckenmiller]",
-      "Burry first bullish directional call in over a year (shifted nearly fully long Nov 25). [Burry shift]",
-      "Dalio cut US equity index funds by $2.6B (one-third reduction) in a single quarter. [Dalio]"
-    ],
-    "vs_market_buy": [
-      "Buy side has been early and correct on the November correction — Druckenmiller and Dalio reducing before the peak",
-      "Ackman's recession-on-hike call was contrarian in October; now gaining traction as financial conditions tighten"
-    ],
-    "vs_market_sell": [
-      "Sell-side year-end targets revised sharply — Wilson's 8,700 reflects a base case most buy-side bears view as a late-cycle outlier",
-      "Napier's financial repression thesis remains far outside consensus but institutional adoption growing"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy side formed bearish macro consensus (Druckenmiller, Dalio, Einhorn, Ackman) while sell side published 10–15% 2027 upside targets",
-      "Buy side sees December hike as recessionary; sell side split with Yardeni calling for it as appropriate policy",
-      "Buy side structurally reducing US equity exposure; sell side recommending dip-buying at 7,100–7,300"
-    ],
-    "aligned": [
-      "November equity correction is real — both sides acknowledge the selloff reflects genuine fundamental deterioration, not noise",
-      "AI is the defining macro force of 2026–2027 — both sides agree, disagree only on valuation implications",
-      "Fiscal dominance is the new structural backdrop — government debt dynamics constrain all central bank paths"
-    ],
-    "buy_side_trades": [
-      "Short copper [Druckenmiller]",
-      "Long gold at 10–15% [Dalio]",
-      "Long Micron [Tepper]",
-      "Long SpaceX [Tepper]",
-      "Long Bitcoin ETF [PTJ]",
-      "Long US defense/precision weapons [Bass]"
-    ],
-    "sell_side_trades": [
-      "S&P 500 2027 target 8,700, buy dips at 7,100–7,300 [Wilson]",
-      "Underweight cap-weighted global equity ETFs [Slok]",
-      "Favor IG credit over equities [Slok]",
-      "Avoid long-duration government bonds [Napier, Gundlach]",
-      "Long banks (financial repression beneficiary) [Napier]",
-      "Stay defensive until Q2 2027 [Hartnett]"
-    ],
-    "dominant_themes": [
-      "November equity correction — S&P from ~8,000 peak down to ~7,500 amid hawkish Fed pivot, Iran War oil shock, AI valuation reset",
-      "AI as macro driver — from GDP growth engine to systemic concentration risk; $600B debt fault line forming in credit markets",
-      "Fiscal dominance replaces secular stagnation — both bulls and bears accept governments cannot unwind fiscal expansion; debate is on timing of consequences"
-    ]
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   }
 }
