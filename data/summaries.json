@@ -1,7 +1,6 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "today": {
-    "date": "2026-11-29",
     "entries_count": 0,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
@@ -14,40 +13,137 @@
     "sell_side_trades": [],
     "dominant_themes": [],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "sell_side_sentiment": "mixed",
+    "date": "2026-11-30"
   },
   "week": {
-    "period_start": "2026-11-22",
-    "period_end": "2026-11-29",
-    "entries_count": 30,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "period_start": "2026-11-23",
+    "period_end": "2026-11-30",
+    "entries_count": 24,
+    "buy_side_sentiment": "bearish",
+    "sell_side_sentiment": "bearish",
+    "buy_side_bullets": [
+      "Risk-off posture \u2014 almost fully flat equities, short copper, lowest 12-month macro visibility in 50 years. [Druckenmiller]",
+      "Gold permanent 10\u201315% allocation as stagflationary hedge; cut S&P 500 index funds $2.6B in Q3 13F. [Dalio]",
+      "Shifted to nearly fully long \u2014 largest directional pivot in months, sold half Nasdaq 100 puts into tech selloff. [Burry shift]",
+      "Fed must adopt 3% inflation target \u2014 2% goal structurally unattainable; SpaceX IG debt at 8.259% signals financial conditions already recessionary. [Ackman]",
+      "2027 equity-flow backdrop will be worst since 2002 as new share supply surges; 1999 bubble analog intact; doubled Bitcoin ETF to $64.6M as macro hedge. [Tudor Jones]"
+    ],
+    "sell_side_bullets": [
+      "Three recovery triggers unmet (10yr 4.86%, WTI $84.4, DXY 103.8) \u2014 risk-off posture maintained, durable recovery not expected until Q2 2027. [Hartnett]",
+      "Great Unwind: Ice Age liquidity reversed, long secular bear market for bonds, fiscal dominance replacing secular stagnation. [Edwards]",
+      "2027 outlook 'Great Expectations but Risky Business' \u2014 1999 meets 1990 scenario; recession probability rising as AI optimism meets macro headwinds. [Reid]",
+      "One-third of US federal debt matures in next 12 months; persistent inflation could force Fed to hike into a debt spiral, not cut. [Mauldin]",
+      "50bps December hike warranted \u2014 double the consensus; S&P 500 target cut to 7,500; no recession call but 2027 bumpier. [Yardeni]"
+    ],
+    "whats_new": [
+      "Burry's near-fully-long shift is the most significant directional reversal in the dataset \u2014 prior entries showed heavy hedging and large Nasdaq puts.",
+      "Druckenmiller flat equities is a marked pivot from his prior long Japan/Korea AI trade and tactical equity positions.",
+      "Ackman's explicit 3% inflation target demand escalates from previous December-hike warnings to a structural Fed framework critique.",
+      "Edwards' 'Great Unwind' framing marks the first formal declaration that his decades-long Ice Age thesis has ended \u2014 now explicitly reversed."
+    ],
+    "vs_market_buy": [
+      "Burry nearly fully long while most institutional investors are reducing equity exposure.",
+      "Tudor Jones holding Bitcoin ETF as macro hedge at a time crypto is widely viewed as a risk asset.",
+      "Bessent arguing Fed is already over-tightening while most market participants still price one more hike."
+    ],
+    "vs_market_sell": [
+      "Yardeni calling for 50bps December hike vs. market consensus of 25bps.",
+      "Hartnett's Q2 2027 risk-on timeline is significantly more bearish than market consensus.",
+      "Napier's financial repression thesis implies long-duration bonds structurally disadvantaged \u2014 contrary to bond-rally positioning."
+    ],
+    "buy_vs_sell_divergence": [
+      "Equities timing: Burry and Wilson (sell) both bullish on equities while Druckenmiller, Dalio and Hartnett (sell) are defensive \u2014 clearest split in the week.",
+      "Inflation regime: Ackman calls 3% a structural floor while Edwards warns of double-digit inflation long-term \u2014 both bearish on 2% target but diverge on severity.",
+      "AI narrative: Visser (sell) calls AI selloff forced deleveraging/not a bubble; Einhorn (buy) calls equities 'most expensive ever' with AI valuations central to concern."
+    ],
+    "aligned": [
+      "Fed December rate decision is the pivotal near-term event \u2014 both sides concerned about policy error (too much or too little tightening).",
+      "US debt refinancing risk acute \u2014 one-third of debt maturing in 12 months is cited by both buy-side (Ackman) and sell-side (Mauldin, Reid).",
+      "2027 outlook is broadly cautious \u2014 major participants from both sides see more risk in 2027 than 2026."
+    ],
+    "buy_side_trades": [
+      "Long gold \u2014 permanent 10\u201315% portfolio allocation as stagflationary hedge. [Dalio]",
+      "Long iShares Bitcoin Trust (IBIT) \u2014 $64.6M position as macro/inflation hedge. [Tudor Jones]",
+      "Long broad equities (nearly fully invested); short Palantir via puts; short MetLife via puts. [Burry]",
+      "Short long-dated bonds \u2014 financial conditions already dangerously tight. [Ackman]",
+      "Long Micron \u2014 top Appaloosa holding at $1B+; concentrated AI infrastructure bet. [Tepper]"
+    ],
+    "sell_side_trades": [
+      "Stay defensive until three macro triggers align: 10yr yield <4.5%, WTI <$70/bbl, confirmed USD peak. [Hartnett]",
+      "Favor real assets, reduce long-duration bonds and US equities over 15-year horizon. [Napier]",
+      "Long S&P 500 on 7,100\u20137,300 support test \u2014 8,700 target, 15% upside on 12-month basis. [Wilson]"
+    ],
+    "dominant_themes": [
+      "Fed policy error risk \u2014 over-tightening into slowing growth vs. insufficient response to sticky inflation above 2%",
+      "US debt sustainability \u2014 one-third of federal debt maturing in 12 months; refinancing at 4\u20135% rates raises debt spiral risk",
+      "AI-driven market bifurcation \u2014 forced deleveraging creating entry points (Wilson, Visser, Burry) vs. bubble risk in AI valuations (Einhorn, Edwards)"
+    ]
   },
   "month": {
-    "period_start": "2026-10-30",
-    "period_end": "2026-11-29",
-    "entries_count": 168,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "period_start": "2026-10-31",
+    "period_end": "2026-11-30",
+    "entries_count": 165,
+    "buy_side_sentiment": "bearish",
+    "sell_side_sentiment": "bearish",
+    "buy_side_bullets": [
+      "Risk-off positioning accelerating into late November \u2014 Druckenmiller flat equities, Dalio cutting S&P index funds $2.6B, Einhorn macro book -6% YTD as Fed hiked contrary to expected cuts. [Druckenmiller, Dalio, Einhorn]",
+      "Gold and real assets as stagflation hedges \u2014 permanent 10\u201315% gold allocation, commodity inflation trade and Bitcoin ETF doubling as inflation cross-asset playbook. [Dalio, Tudor Jones]",
+      "Fed framework debate intensifying \u2014 calls for 3% inflation target, warnings December hike would cause recession, Bessent publicly flagging over-tightening risk from Treasury. [Ackman, Bessent]",
+      "AI trade bifurcation on buy-side: Burry shifted to nearly fully long on AI selloff while Einhorn warns equities most expensive ever and Druckenmiller cites unprecedentedly low macro visibility. [Burry, Einhorn, Druckenmiller]",
+      "Crypto as macro hedge gaining institutional foothold \u2014 Tudor Jones doubled Bitcoin ETF to $64.6M; Dalio still gold-first but acknowledges digital asset role. [Tudor Jones, Dalio]"
+    ],
+    "sell_side_bullets": [
+      "Bear market conditions tightening \u2014 Hartnett's three-trigger recovery framework unmet, Napier financial repression accelerating, Edwards formally declaring Ice Age ended and Great Unwind begun. [Hartnett, Napier, Edwards]",
+      "Structural bear for long-duration bonds \u2014 secular bond bear market declared; fiscal dominance; 1999 meets 1990 scenario posited; 50bps December hike called for. [Edwards, Reid, Yardeni]",
+      "AI narrative split on sell-side: Wilson bullish 8,700 S&P target, Visser calls AI selloff forced deleveraging; but Mauldin flags tech systemic fragility and Hartnett sees peak AI concentration. [Wilson, Visser vs. Mauldin, Hartnett]",
+      "2027 growth risk elevated \u2014 Goldman 'Steady Baseline, Downside Risks'; BCA 2028 as bigger risk than 2027; Mauldin debt spiral scenario; Reid 'Great Expectations, Risky Business'. [Hatzius, Berezin, Mauldin, Reid]",
+      "US debt math deteriorating \u2014 one-third matures in 12 months, SpaceX IG debt at 8.259%, Slok highlighting widening credit spreads and tightening financial conditions as leading recession indicators. [Mauldin, Ackman, Slok]"
+    ],
+    "whats_new": [
+      "Burry's near-fully-long shift is the month's biggest directional reversal \u2014 from heavy hedging to nearly fully invested.",
+      "Edwards' formal 'Great Unwind' declaration marks the end of his decades-long Ice Age thesis.",
+      "Ackman's public 3% inflation target demand is a new structural argument beyond his previous single-hike warnings.",
+      "Jim Reid's '1999 meets 1990' framework is a new analytical lens from Deutsche Bank, combining AI bubble and recession dynamics.",
+      "Druckenmiller's flat equities stance \u2014 previously active in Japan/Korea AI trades \u2014 signals his sharpest pivot in recent memory."
+    ],
+    "vs_market_buy": [
+      "Burry nearly fully long while institutional flows are broadly defensive.",
+      "Tudor Jones Bitcoin ETF doubling as markets treat crypto as a pure risk asset.",
+      "Bessent arguing over-tightening when most assume the Fed is correctly calibrated."
+    ],
+    "vs_market_sell": [
+      "Yardeni calling for 50bps December hike vs. 25bps market consensus.",
+      "Hartnett and Napier see structural bear conditions while market still pricing a soft landing.",
+      "Edwards calling for eventual double-digit inflation \u2014 well outside mainstream forecasts."
+    ],
+    "buy_vs_sell_divergence": [
+      "Equity conviction: Burry and Tepper adding equities while Druckenmiller, Dalio, and Hartnett (sell) are reducing \u2014 sharpest near-term split.",
+      "Inflation endpoint: Ackman targets 3% stable floor; Edwards warns of eventual double-digit inflation \u2014 both reject 2% but diverge widely on magnitude.",
+      "AI timing: Visser, Wilson see correction as temporary deleveraging; Einhorn, Edwards, Mauldin warn of structural overvaluation in AI-related equities."
+    ],
+    "aligned": [
+      "December Fed decision is the month's dominant pivot point \u2014 unanimous concern about policy error across both sides.",
+      "US debt refinancing risk and fiscal dominance are emerging as the primary structural concern for 2027 \u2014 cited by buy-side (Ackman, Bass) and sell-side (Mauldin, Reid, Edwards).",
+      "AI is transformative but current valuations are stretched \u2014 both sides acknowledge the technology while disagreeing on timing of correction."
+    ],
+    "buy_side_trades": [
+      "Long gold \u2014 permanent 10\u201315% portfolio allocation as stagflationary hedge. [Dalio]",
+      "Long iShares Bitcoin Trust (IBIT) \u2014 $64.6M as inflation/macro hedge. [Tudor Jones]",
+      "Long broad equities; short Palantir and MetLife via puts. [Burry]",
+      "Short long-dated bonds on structurally elevated inflation and Fed hawkishness. [Ackman, Bass]",
+      "Long Micron \u2014 Appaloosa's top holding at $1B+. [Tepper]"
+    ],
+    "sell_side_trades": [
+      "Stay defensive until: 10yr yield <4.5%, WTI <$70, USD peak confirmed. [Hartnett]",
+      "Long S&P 500 on 7,100\u20137,300 support with 8,700 twelve-month target. [Wilson]",
+      "Favor real assets over long-duration bonds on 15-year financial repression horizon. [Napier]",
+      "Long Japanese equities and EM as dollar diversification plays. [Hatzius, Reid]"
+    ],
+    "dominant_themes": [
+      "US debt sustainability crisis \u2014 refinancing wall, fiscal dominance, and potential debt spiral as primary 2027 risk",
+      "Fed policy error \u2014 over-tightening vs. inflation persistence debate dominating positioning and outlook",
+      "AI bifurcation \u2014 separating AI adopters from infrastructure builders, and bubble risk from structural transformation"
+    ]
   }
 }
