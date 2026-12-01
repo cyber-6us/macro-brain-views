@@ -4,38 +4,15 @@
     "date": "2026-12-01",
     "entries_count": 4,
     "buy_side_bullets": [],
-    "sell_side_bullets": [
-      "Correction complete \u2014 rotate into cyclicals and AI names (Broadcom, Alphabet) now. [Wilson]",
-      "Credit card and auto loan delinquency rates near Great Recession peak; AI bust could turn K-shaped economy L-shaped. [Berezin]",
-      "Markets too complacent on oil risk \u2014 crude selloff may be a head-fake; Middle East supply disruption underpriced. [Bannister]",
-      "AI superintelligence will drive 3 years of structural deflation \u2014 contrarian to stagflation consensus; buy Bitcoin on expected Fed pivot. [Visser]"
-    ],
-    "whats_new": [
-      "Wilson upgrades from 'final innings' to 'correction complete' \u2014 actively telling clients to add risk now vs. prior cautious stance.",
-      "Berezin shifts from Iran war recession framing to consumer credit data as primary risk signal \u2014 delinquencies at Great Recession levels.",
-      "Bannister adds oil complacency warning to his S&P range call \u2014 energy shock named as the likeliest catalyst to test 6,500 support.",
-      "Visser introduces structural AI deflation thesis (3 years) as contrarian to the dominant stagflation narrative \u2014 Bitcoin as the trade."
-    ],
+    "sell_side_bullets": [],
+    "whats_new": [],
     "vs_market_buy": [],
-    "vs_market_sell": [
-      "Berezin and Bannister more bearish than current market pricing (index near recovery highs) \u2014 credit data and energy risk under-priced by consensus.",
-      "Visser's deflation call runs against prevailing sticky-inflation narrative \u2014 a minority view on the sell side.",
-      "Wilson is the outlier on the bullish side: sole sell-side voice today calling for immediate risk-adding."
-    ],
+    "vs_market_sell": [],
     "buy_vs_sell_divergence": [],
     "aligned": [],
     "buy_side_trades": [],
-    "sell_side_trades": [
-      "Buy cyclicals and Broadcom/Alphabet on dip [Wilson]",
-      "Underweight global equities; long defensive/quality assets [Berezin]",
-      "Hedge energy risk in portfolios; defensive value over growth [Bannister]",
-      "Long Bitcoin as AI deflation + Fed pivot trade [Visser]"
-    ],
-    "dominant_themes": [
-      "AI cycle bifurcation \u2014 boom continuation vs. bust risk as the defining swing factor",
-      "Oil/energy complacency \u2014 crude selloff may be obscuring persistent Middle East risk",
-      "Consumer credit stress \u2014 delinquencies at multi-year highs as late-cycle signals accumulate"
-    ],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
@@ -43,134 +20,34 @@
     "period_start": "2026-11-24",
     "period_end": "2026-12-01",
     "entries_count": 25,
-    "buy_side_bullets": [
-      "No equity exposure, short copper; unprecedented 'break' from stocks amid lowest 12-month macro visibility in 50-year career. [Druckenmiller]",
-      "AI debt issuance has created a $600B 'fault line' in credit portfolios \u2014 who profits from AI remains deeply uncertain. [Marks]",
-      "Equities 'most expensive since we began managing money'; SpaceX IPO at $1.75T flagged as potential speculative top marker. [Einhorn]",
-      "10-15% gold as permanent structural allocation; bond supply structurally exceeds demand \u2014 yields must rise further. [Dalio]",
-      "Shifted to nearly fully long Nov 25 \u2014 sold half Nasdaq puts into tech weakness; largest directional change in months. [Burry shift]"
-    ],
-    "sell_side_bullets": [
-      "Thanksgiving bounce not an all-clear: three macro triggers far from met (10yr 4.86%, WTI $84.4, DXY 103.8) \u2014 risk-on pivot not before Q2 2027. [Hartnett]",
-      "Ice Age liquidity backdrop reversed 180\u00b0: 'The Great Unwind' underway; fiscal dominance replaces secular stagnation; secular bond bear market. [Edwards]",
-      "US equity correction declared complete; rotate into cyclicals and AI names (Broadcom, Alphabet). [Wilson evolving]",
-      "Credit card/auto loan delinquencies near Great Recession peak \u2014 AI bust could turn K-shaped economy L-shaped. [Berezin]",
-      "One-third of US federal debt matures in next 12 months; persistent inflation + Fed hikes = debt spiral risk. [Mauldin]"
-    ],
-    "whats_new": [
-      "Burry shifts to nearly fully long \u2014 most dramatic directional change from his cautious Q3 stance.",
-      "Ackman calls for Fed to formally adopt 3% inflation target \u2014 new policy position not expressed in prior entries.",
-      "Wilson upgrades to 'correction complete' from 'in final innings' \u2014 adds specific stock picks (Broadcom, Alphabet).",
-      "Berezin's framework shifts from Iran war recession probability to real-time consumer credit delinquency data as primary warning signal.",
-      "Dalio raises AI cyber attack as a material economic tail risk (1-in-3 probability within 12 months) \u2014 new Bridgewater scenario."
-    ],
-    "vs_market_buy": [
-      "Druckenmiller more bearish than market consensus \u2014 fully out of equities while S&P hovers near recovery highs.",
-      "Tudor Jones warning 2027 equity flows will be worst since 2002 \u2014 more negative on 2027 than current pricing implies.",
-      "Bessent/Ackman pushing for smaller December hike (25bps or none) while bond markets price in 50bps."
-    ],
-    "vs_market_sell": [
-      "Wilson more bullish on correction timing than consensus \u2014 sole sell-side voice declaring correction complete this week.",
-      "Hartnett's three-trigger framework implies current market pricing is too optimistic on when risk-on resumes.",
-      "Edwards' secular bond bear market call is significantly more bearish on rates than consensus 2027 forecasts."
-    ],
-    "buy_vs_sell_divergence": [
-      "Burry nearly fully long (buy) vs. Berezin/Hartnett/Edwards urging avoidance of equities (sell) \u2014 sharpest near-term tactical divergence.",
-      "Bessent/Ackman (buy) resist December rate hike as policy mistake vs. Yardeni (sell) calling for 50bps hike \u2014 explicit Fed policy divide.",
-      "Dalio bullish on gold as structural allocation vs. sell-side consensus focused on rate-sensitive duration plays."
-    ],
-    "aligned": [
-      "AI cycle is the primary swing variable for 2027 economic and market outcome.",
-      "Financial conditions have tightened materially \u2014 both sides acknowledge elevated stress levels.",
-      "2027 will be meaningfully more challenging than 2026 regardless of near-term direction."
-    ],
-    "buy_side_trades": [
-      "Long gold at 10-15% portfolio weight as permanent allocation [Dalio]",
-      "Long iShares Bitcoin Trust (IBIT) \u2014 $64.6M position [Tudor Jones]",
-      "Nearly fully long broad equities; short Palantir and MetLife via puts [Burry]",
-      "Short copper [Druckenmiller]"
-    ],
-    "sell_side_trades": [
-      "Buy cyclicals + Broadcom and Alphabet [Wilson]",
-      "Stay defensive until three triggers align: 10yr <4.5%, WTI <$70, confirmed dollar peak [Hartnett]",
-      "Underweight global equities; long defensive/quality assets [Berezin, Bannister]",
-      "Short 30-year US Treasuries; high quality bonds BBB and above, low duration [Gundlach]",
-      "Long Bitcoin as AI deflation + Fed pivot hedge [Visser]"
-    ],
-    "dominant_themes": [
-      "AI cycle as macro swing factor \u2014 boom vs. bust determines 2027 path for growth, credit, and equity markets",
-      "Fed policy mistake risk \u2014 buy side warns of overtightening; sell side split on December hike magnitude",
-      "Late-cycle credit and consumer stress \u2014 delinquencies, housing deflation, and leveraged credit stress accumulating"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish"
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-11-01",
     "period_end": "2026-12-01",
     "entries_count": 167,
-    "buy_side_bullets": [
-      "Capital preservation mode across multiple major macro investors; Druckenmiller, Dalio, and Einhorn all reducing equity exposure or repositioning defensively. [Druckenmiller, Dalio, Einhorn]",
-      "AI concentration risk flagged by multiple buy-side investors: $600B in AI-linked credit is a fault line; SpaceX IPO at $1.75T is a speculative top marker; AI macro book losses hitting funds that bet on rate cuts. [Marks, Einhorn, Gundlach]",
-      "Hard assets gaining structural advocates: gold at 10-15% allocation (Dalio), Bitcoin ETF doubled (Tudor Jones), and copper short as economic slowdown hedge. [Dalio, Tudor Jones, Druckenmiller]",
-      "Policy divergence within buy side: Bessent and Ackman actively pushing Fed to restrain December hike as a policy mistake, while Tepper and Burry moved to 'nearly fully long' on dips. [Bessent, Ackman, Burry, Tepper]",
-      "2027 outlook uniformly cautious: worst equity-flow backdrop since 2002 (Tudor Jones), economically disappointing second half of 2027 (Druckenmiller), AI uncertainty making 12-month visibility near zero (Druckenmiller). [Tudor Jones, Druckenmiller]"
-    ],
-    "sell_side_bullets": [
-      "Consensus macro regime shift: fiscal dominance has replaced secular stagnation; a secular bond bear market is now underway; the liquidity backdrop that sustained the prior bull run has reversed. [Edwards, Napier, Mauldin]",
-      "Three-trigger framework for risk-on remains unmet (10yr at 4.86%, WTI $84.4, DXY 103.8) \u2014 durable recovery not expected until Q2 2027. [Hartnett]",
-      "AI cycle is the pivotal 2027 variable: a slowdown in AI capex would hit equities, credit, and consumer simultaneously via K-to-L-shaped collapse. [Berezin, Slok, Mauldin]",
-      "Split on correction status: Wilson declares correction complete and recommends cyclicals; Hartnett, Edwards, and Berezin see further downside before durable bottom. [Wilson vs. Hartnett, Edwards, Berezin]",
-      "Consumer and credit stress accelerating: 21% of home sellers cutting prices (Rosenberg), delinquencies near Great Recession peak (Berezin), software sector facing double whammy from AI and high rates (Slok). [Rosenberg, Berezin, Slok]"
-    ],
-    "whats_new": [
-      "Ackman's 3% inflation target call is a novel policy position \u2014 no prior buy-side voice has explicitly called for a formal target change.",
-      "Burry's fully-long pivot in late November is a sharp reversal from his prior cautious/hedged positioning and represents genuine directional change.",
-      "Edwards' formal declaration of 'The Great Unwind' marks a regime change from his decades-long Ice Age framework \u2014 a significant shift.",
-      "Visser's structural AI deflation thesis (3+ years) is a minority contrarian view against the prevailing inflation/stagflation consensus.",
-      "Wilson's 'correction complete' call with specific stock names (Broadcom, Alphabet) escalates from prior cautious year-end guidance."
-    ],
-    "vs_market_buy": [
-      "Druckenmiller and Einhorn more bearish than current market pricing \u2014 fully or near-fully out of equities while S&P remains elevated.",
-      "Tudor Jones' 2027 equity-flow warning is significantly more negative than current 2027 consensus EPS estimates imply.",
-      "Ackman's SpaceX IG debt at 8.26% as evidence of recessionary financial conditions is a more bearish read than investment-grade spread levels suggest."
-    ],
-    "vs_market_sell": [
-      "Edwards' secular bond bear market call is at the extreme bearish end of the rates spectrum versus consensus.",
-      "Hartnett's Q2 2027 risk-on timeline is later than many sell-side strategists' year-end 2026 recovery calls.",
-      "Berezin's K-to-L-shaped recession scenario is significantly more bearish on consumer credit than current consensus allows."
-    ],
-    "buy_vs_sell_divergence": [
-      "Burry nearly fully long (buy) vs. Hartnett/Edwards/Berezin urging patience and defensiveness (sell) \u2014 largest near-term tactical gap.",
-      "Bessent/Ackman resist December Fed hike as policy error (buy) vs. Yardeni calls for 50bps hike (sell) \u2014 explicit monetary policy divide.",
-      "Tepper/Burry adding equity exposure (buy) vs. Napier/Edwards warning US equity inflows will reverse (sell)."
-    ],
-    "aligned": [
-      "AI cycle is the primary swing factor \u2014 both sides agree the AI boom continuing is the base case but the bust scenario is increasingly discussed.",
-      "Financial conditions are materially tighter than 12 months ago and stress is accumulating at the margins of the credit system.",
-      "2027 expected to be more challenging than 2026 regardless of which near-term scenario prevails.",
-      "Hard assets (gold, Bitcoin) are gaining adherents on both sides as portfolio diversifiers in a fiscal dominance regime."
-    ],
-    "buy_side_trades": [
-      "Long gold at 10-15% permanent portfolio allocation [Dalio]",
-      "Long iShares Bitcoin Trust (IBIT) [Tudor Jones]",
-      "Long Micron (AI memory) and SpaceX (AI infrastructure) [Tepper]",
-      "Long broad equities (nearly fully invested), short Palantir and MetLife via puts [Burry]",
-      "Short copper as economic slowdown hedge [Druckenmiller]"
-    ],
-    "sell_side_trades": [
-      "Buy cyclicals + Broadcom and Alphabet [Wilson]",
-      "Stay defensive: short 30-year Treasuries, high quality bonds only (BBB+), low duration [Gundlach]",
-      "Underweight global equities; long defensive/quality assets until three triggers align [Hartnett, Berezin, Bannister]",
-      "Korean and Japanese industrials \u2014 reshoring and defense spending tailwinds [Napier]",
-      "Long Bitcoin as AI deflation + Fed pivot hedge [Visser]"
-    ],
-    "dominant_themes": [
-      "AI cycle bifurcation \u2014 boom vs. bust determines 2027 path for growth, credit, equities, and consumer",
-      "Regime shift to fiscal dominance \u2014 secular bond bear market underway; inflation structurally above target; repression favored",
-      "Late-cycle credit and consumer stress \u2014 delinquencies at Great Recession levels, housing deflation, software sector squeeze"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish"
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   }
 }
