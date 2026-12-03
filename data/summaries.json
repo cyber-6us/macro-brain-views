@@ -1,169 +1,53 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "today": {
-    "date": "2026-12-02",
-    "entries_count": 5,
+    "date": "2026-12-03",
+    "entries_count": 0,
     "buy_side_bullets": [],
-    "sell_side_bullets": [
-      "June-December correction declared complete; rotate to AI beneficiaries (Broadcom, Alphabet) \u2014 S&P targeting 8,700 by end-2027 [Wilson] shift",
-      "December Fed hike = ECB 2011 Trichet error; AI capex cycle showing first cracks via hyperscaler spread widening and falling ROIC \u2014 hold until January [Slok] shift",
-      "Credit card and auto loan delinquencies approaching Great Recession peaks \u2014 K-shaped implosion risk if AI cycle turns [Berezin]",
-      "Crude selloff may be a head-fake; oil complacency leaves markets poorly positioned for sudden Middle East supply shock repricing [Bannister]",
-      "AI superintelligence will drive 3 years of structural deflation \u2014 Bitcoin is a major buy if Fed pivots in response to falling prices [Visser]"
-    ],
-    "whats_new": [
-      "Wilson declares June-December correction over; upgrades 2027 target to 8,700 shift",
-      "Slok: December Fed hike = ECB 2011 error \u2014 new stance flagging AI capex cycle cracks",
-      "Berezin: credit delinquencies at GFC-peak levels warning",
-      "Bannister: oil price complacency alert",
-      "Visser: 3-year AI structural deflation forecast"
-    ],
+    "sell_side_bullets": [],
+    "whats_new": [],
     "vs_market_buy": [],
-    "vs_market_sell": [
-      "Slok argues market's 100% probability on December hike is wrong \u2014 expects Fed to hold until January",
-      "Visser's AI-driven structural deflation forecast is sharply contrarian to consensus stagflation narrative"
-    ],
+    "vs_market_sell": [],
     "buy_vs_sell_divergence": [],
-    "aligned": [
-      "December Fed hike risk flagged by multiple voices \u2014 Slok (ECB 2011 error), Ackman (recession trigger), Bessent (policy mistake); dissenting consensus building against market pricing evolving"
-    ],
+    "aligned": [],
     "buy_side_trades": [],
-    "sell_side_trades": [
-      "Rotate to cyclicals and AI beneficiaries (Broadcom, Alphabet) over concentrated mega-cap names [Wilson]",
-      "Fade December Fed hike probability; cautious on AI infrastructure credit as ROIC deteriorates [Slok]",
-      "Underweight equities given credit stress signals at GFC-peak levels [Berezin]",
-      "Long Bitcoin as AI deflation plus Fed pivot hedge [Visser]"
-    ],
-    "dominant_themes": [
-      "December FOMC hike risk (ECB 2011 error analogy)",
-      "AI capex cycle: first cracks vs. structural deflation thesis",
-      "Market bottom call (Wilson) vs. credit stress warning (Berezin, Bannister)"
-    ],
-    "buy_side_sentiment": "neutral",
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "week": {
-    "period_start": "2026-11-25",
-    "period_end": "2026-12-02",
-    "entries_count": 17,
-    "buy_side_bullets": [
-      "Capital preservation dominant buy-side posture: equities flat (Druckenmiller), SPY cut $2.6B (Dalio), Greenlight closed to new investors (Einhorn) evolving",
-      "December Fed hike = recession trigger \u2014 IG borrowers paying 8.26% secured vs. sub-6% at IPO signals financial conditions already too tight [Ackman]",
-      "AI $600B credit fault line: global AI-related debt issuance approaching $600B risks simultaneous credit and equity shock if capex cycle turns [Marks]"
-    ],
-    "sell_side_bullets": [
-      "Correction complete, S&P 8,700 target by end-2027; rotate to cyclicals and AI beneficiaries [Wilson] shift",
-      "December Fed hike = ECB 2011 Trichet error; AI capex cycle showing first cracks via spread widening and falling ROIC [Slok] shift",
-      "US equities now 75% of developed-market equity value \u2014 cap-weighted 'global portfolio' is a hidden AI megacap bet with amplified drawdown risk [Slok, Napier]",
-      "Credit delinquencies at GFC-peak levels (Berezin); AI deflation 3-year forecast (Visser) \u2014 sharply divergent 2027 outlooks from sell-side",
-      "2027 World Outlook: 'Great Expectations, Risky Business' \u2014 elevated caution after turbulent 2026, further downside plausible before durable bottom [Reid]"
-    ],
-    "whats_new": [
-      "Wilson: correction complete declaration, 8,700 target upgrade",
-      "Slok: December Fed hike = ECB 2011 error (new call)",
-      "Berezin: credit delinquencies at GFC-peak warning",
-      "Visser: AI structural deflation 3-year forecast",
-      "DB 2027 Outlook: 'Great Expectations, Risky Business' (Reid)",
-      "Dalio: Bridgewater cut SPY/IVV by $2.6B in Q3 (pre-November selloff)",
-      "Druckenmiller: 'taking a break' from equities \u2014 unprecedented in 50-year career shift"
-    ],
-    "vs_market_buy": [
-      "Bessent, Ackman, Slok all warn December hike = policy error; fed funds futures at 100% \u2014 contrarian hold view building against market pricing",
-      "Dalio and Druckenmiller de-risking while Wilson (sell-side) declares correction complete \u2014 sharp buy/sell split on market direction"
-    ],
-    "vs_market_sell": [
-      "Wilson bullish S&P 8,700 target while most macro heavyweights are in capital preservation mode",
-      "Slok: December hike risk widely underappreciated; market consensus of 100% probability is wrong"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy side collectively de-risking (Druckenmiller flat, Dalio cutting SPY, Einhorn closed) while sell side is split: Wilson sees bottom, Slok warns policy error ahead"
-    ],
-    "aligned": [
-      "December Fed hike risk \u2014 Bessent, Ackman, Slok all warn against; policy mistake probability rising evolving",
-      "AI capex cycle risks intensifying across both sides: credit fault line (Marks), software distress (Slok), credit delinquencies (Berezin)"
-    ],
-    "buy_side_trades": [
-      "Capital preservation posture \u2014 flat equities until macro visibility returns [Druckenmiller]",
-      "Long gold as fiscal dominance and financial repression hedge [Dalio, Napier]",
-      "Long Micron, SpaceX as AI memory and infrastructure plays [Tepper]"
-    ],
-    "sell_side_trades": [
-      "Rotate to cyclicals and AI beneficiaries (Broadcom, Alphabet) over mega-cap concentration [Wilson]",
-      "Fade December Fed hike probability; cautious on AI infrastructure credit [Slok]",
-      "Underweight cap-weighted global equity ETFs \u2014 disguised US tech concentration [Slok]",
-      "Long banks and EM industrials as financial repression beneficiaries [Napier]"
-    ],
-    "dominant_themes": [
-      "December FOMC hike debate: ECB 2011 error analogy vs. 100% market pricing",
-      "AI capex cycle risks: credit fault lines, software distress, ROIC deterioration",
-      "Capital preservation: buy side collectively de-risking",
-      "2027 outlook divergence: bull (Wilson 8,700) vs. bears (Berezin, Slok, Bannister)"
-    ],
-    "buy_side_sentiment": "bearish",
+    "period_start": "2026-11-26",
+    "period_end": "2026-12-03",
+    "entries_count": 13,
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-02",
-    "period_end": "2026-12-02",
-    "entries_count": 162,
-    "buy_side_bullets": [
-      "Capital preservation became dominant buy-side posture as Fed stopped cutting and credit spreads widened; unprecedented equity sidelines [Druckenmiller, Dalio, Einhorn] evolving",
-      "Defense spending and energy supply chain reshaping long-term investment landscape; $50B precision weapons procurement cycle structurally underfunded [Bass]",
-      "AI market selloffs are hedge fund deleveraging, not bubble burst \u2014 building Micron and AI infrastructure positions on weakness [Tepper, Visser]",
-      "December Fed hike = recession risk; 2% inflation target obsolete in AI/capex era \u2014 calls for 3% target gaining traction [Ackman, Bessent] evolving"
-    ],
-    "sell_side_bullets": [
-      "2027 outlooks flag cautious consensus: 'Great Expectations, Risky Business' (DB), 'Steady Baseline, Downside Risks' (Goldman), S&P 8,700 (Morgan Stanley bullish outlier) [Reid, Hatzius, Wilson]",
-      "AI capex cycle creating systemic credit fault lines: $600B in AI-related debt issuance in 2026 \u2014 credit risk structurally embedded in IG benchmarks [Marks, Slok] evolving",
-      "US equities now 75% of developed-market equity value; global portfolio = hidden AI megacap concentration with amplified drawdown risk [Slok, Napier] shift",
-      "December Fed hike = ECB 2011 Trichet error; credit card/auto delinquencies at GFC peak levels \u2014 dual policy and credit risk building [Slok, Berezin]",
-      "Financial repression regime launched: Warsh 'money matters' comment signals bank-driven money creation \u2014 gold and equities over long bonds [Napier, Dalio]"
-    ],
-    "whats_new": [
-      "September Fed hike to 4.0% delivered \u2014 markets repricing 'higher for longer' regime throughout November",
-      "Midterm elections: Democrats swept Congress \u2014 divided government through 2028 confirmed",
-      "Iran conflict impact: energy supply shock fading but structural Middle East risk priced into oil options",
-      "2027 year-ahead outlooks published by DB (Reid), Goldman (Hatzius), Morgan Stanley (Wilson)",
-      "AI capex cycle: first cracks identified \u2014 hyperscaler spread widening, ROIC deterioration (Slok Dec 1)"
-    ],
-    "vs_market_buy": [
-      "Bessent, Ackman, Slok all warn December hike = policy error; market at 100% hike probability \u2014 significant contrarian divergence",
-      "Druckenmiller: lowest 12-month macro visibility in 50-year career \u2014 contrarian to consensus 'soft landing' narrative"
-    ],
-    "vs_market_sell": [
-      "Wilson: S&P 8,700 target by end-2027 is above-consensus bullish call against capital-preservation wave",
-      "Slok: AI-driven GDP growth of ~65% is real but creating systemic concentration risk \u2014 both bullish on the economy and warning on market structure"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy side de-risking collectively (Druckenmiller, Dalio, Einhorn, Marks all defensive) while sell side divided: Wilson/Yardeni bullish, Slok/Berezin/Bannister/Rosenberg bearish"
-    ],
-    "aligned": [
-      "AI capex cycle systemic risk \u2014 $600B debt issuance, software distress, credit delinquencies, ROIC deterioration: buy and sell side both flagging structural risk",
-      "December Fed hike risk \u2014 multiple voices across buy and sell side warning policy error; hike probability at 100% in futures evolving",
-      "Financial repression as the structural macro exit \u2014 gold, real assets, banks preferred; long nominal bonds as the structural loser [Napier, Dalio, Marks]"
-    ],
-    "buy_side_trades": [
-      "Capital preservation \u2014 flat equities, short copper, macro hedges [Druckenmiller]",
-      "Long gold as fiscal dominance / financial repression hedge [Dalio, Napier, Bass]",
-      "Long US defense and precision weapons contractors [Bass]",
-      "Long Micron and SpaceX as AI infrastructure plays [Tepper]"
-    ],
-    "sell_side_trades": [
-      "Rotate to cyclicals and AI beneficiaries (Broadcom, Alphabet) over mega-cap concentration [Wilson]",
-      "Short 30-year US Treasuries [Gundlach, Ackman]",
-      "Long banks and EM industrials as financial repression beneficiaries [Napier]",
-      "Long gold \u2014 fiscal dominance and repression regime hedge [multiple]",
-      "Fade December Fed hike probability [Slok]",
-      "Commodities: strongest 2026 asset class (+83% YTD); Long Detroit/Short Davos [Hartnett]"
-    ],
-    "dominant_themes": [
-      "AI capex cycle: systemic credit risk building while AI drives ~65% of GDP growth",
-      "Fed policy debate: September hike aftermath and December FOMC hike risk (ECB 2011 analogy)",
-      "Capital preservation: buy side collectively de-risking on lowest macro visibility in decades",
-      "2027 year-ahead outlooks: cautious consensus forming across DB, Goldman; Wilson outlier bull",
-      "Financial repression: US fiscal dominance forcing eventual rate suppression \u2014 gold and real assets favored"
-    ],
-    "buy_side_sentiment": "bearish",
+    "period_start": "2026-11-03",
+    "period_end": "2026-12-03",
+    "entries_count": 150,
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
