@@ -1,162 +1,53 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "today": {
-    "entries_count": 2,
+    "date": "2026-12-04",
+    "entries_count": 0,
     "buy_side_bullets": [],
-    "sell_side_bullets": [
-      "Post-Thanksgiving rebound is a short-term technical bounce, not a durable rally \u2014 market remains in corrective phase [Michael Hartnett]",
-      "Three conditions for major rally: (1) credible Fed pivot signal, (2) meaningful credit spread tightening, (3) U.S. dollar weakening [Michael Hartnett]",
-      "2027 year-end S&P 500 target: 9,000 \u2014 most bullish on Wall Street, topping Goldman Sachs and Morgan Stanley's 8,700 [Ed Yardeni]",
-      "'Roaring 2020s' thesis intact: AI productivity + phenomenal corporate earnings drive bull case through the 2026 correction [Ed Yardeni]"
-    ],
+    "sell_side_bullets": [],
     "whats_new": [],
     "vs_market_buy": [],
-    "vs_market_sell": [
-      "Michael Hartnett bearish on equities, bonds, fx, credit, rates",
-      "Ed Yardeni bullish vs. bearish consensus"
-    ],
+    "vs_market_sell": [],
     "buy_vs_sell_divergence": [],
     "aligned": [],
     "buy_side_trades": [],
-    "sell_side_trades": [
-      "Stay defensive \u2014 reduce equity and credit risk",
-      "Sell rallies until three conditions (Fed pivot, credit spread tightening, USD weakness) materialize",
-      "Long S&P 500 on dips \u2014 2027 path to 9,000 supports buy-the-correction strategy",
-      "Overweight AI-related equities as productivity catalyst driving the 14% EPS growth assumption"
-    ],
-    "dominant_themes": [
-      "equities",
-      "bonds",
-      "rates"
-    ],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "bullish",
-    "date": "2026-12-03"
+    "sell_side_sentiment": "mixed"
   },
   "week": {
+    "period_start": "2026-11-27",
+    "period_end": "2026-12-04",
     "entries_count": 15,
-    "buy_side_bullets": [
-      "Hold 10\u201315% gold as structural demand from central banks replaces lost Treasury appetite [Ray Dalio]",
-      "Bond supply structurally exceeds demand \u2014 yields must rise until growth slows enough to rebalance [Ray Dalio]",
-      "Bitcoin ETF stake nearly doubled to $64.6M as macro/portfolio hedge [Paul Tudor Jones]",
-      "2027 equity-flow backdrop will be worst since 2002 as new share supply floods market [Paul Tudor Jones]",
-      "Shifted to nearly fully long \u2014 largest directional change in recent months [Michael Burry]"
-    ],
-    "sell_side_bullets": [
-      "Thanksgiving technical bounce likely but only a short-term respite, not a trend change [Michael Hartnett]",
-      "Three triggers required for durable recovery: 10yr <4.5%, WTI <$70/barrel, USD peak confirmed [Michael Hartnett]",
-      "Ice Age liquidity backdrop has reversed 180 degrees \u2014 now 'The Great Unwind' [Albert Edwards]",
-      "Bond market is in a long secular bear market, not a temporary yield spike [Albert Edwards]",
-      "Calls for 50bps December hike \u2014 double market expectations \u2014 inflation near 3% leaves no room for timidity [Ed Yardeni]"
-    ],
-    "whats_new": [
-      "John Mauldin: Mauldin's November 20 Global Macro Update flagged the Microsoft Outlook outage that disrupted banking transactions at JP...",
-      "Peter Berezin: BCA Research's Peter Berezin flagged on Nov 30 that US credit card and auto loan delinquency rates are approaching Great..."
-    ],
-    "vs_market_buy": [
-      "Ray Dalio cautious/mixed vs. market consensus",
-      "Paul Tudor Jones cautious/mixed vs. market consensus",
-      "Bill Ackman cautious/mixed vs. market consensus"
-    ],
-    "vs_market_sell": [
-      "Michael Hartnett bearish on equities, bonds, fx, commodities",
-      "Albert Edwards bearish on bonds, equities, rates",
-      "John Mauldin bearish on bonds, equities, credit"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy-side bulls (Michael Burry) vs sell-side bears (Michael Hartnett, Albert Edwards, John Mauldin)"
-    ],
-    "aligned": [
-      "Both sides aligned on bearish stance"
-    ],
-    "buy_side_trades": [
-      "Long gold at 10\u201315% portfolio weight as permanent allocation",
-      "Long iShares Bitcoin Trust (IBIT) \u2014 $64.6M position",
-      "Long broad equities (nearly fully invested)",
-      "Short Palantir via puts",
-      "Short MetLife via puts"
-    ],
-    "sell_side_trades": [
-      "Stay defensive until three macro triggers align",
-      "Buy cyclicals on the dip",
-      "Long Broadcom (AI hardware) and Alphabet (AI applications)",
-      "Underweight global equities",
-      "Long defensive/quality assets ahead of credit deterioration",
-      "Hedge energy risk in equity portfolios"
-    ],
-    "dominant_themes": [
-      "equities",
-      "bonds",
-      "credit"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish",
-    "period_start": "2026-11-26",
-    "period_end": "2026-12-03"
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   },
   "month": {
+    "period_start": "2026-11-04",
+    "period_end": "2026-12-04",
     "entries_count": 152,
-    "buy_side_bullets": [
-      "Fed over-tightening is a 'policy mistake': third warning since Nov 13; pointed to tighter financial conditions over past few months [Scott Bessent]",
-      "Pushes back specifically on 50bp December hike: energy supply shock and declining crude justify restraint over aggression [Scott Bessent]",
-      "In capital-preservation mode: 'taking a break' from stocks, nearly flat on equities \u2014 unprecedented in 50-year career [Stan Druckenmiller]",
-      "Never seen such low 12-month macro visibility; Fed stopped cutting, commodities falling, credit spreads widening [Stan Druckenmiller]",
-      "AI-related debt issuance reached ~$600B globally in 2026 ($400B in US IG alone) \u2014 constitutes a 'fault line' running through portfolios [Howard Marks]"
-    ],
-    "sell_side_bullets": [
-      "'Global Equities' is a US tech bet: US now ~75% of developed-market equity value vs ~50% in 2008; cap-weighted global index = concentrated AI megacap exposure with hidden risk [Torsten Slok]",
-      "Software sector distress worsening: AI disruption + 'higher for longer' rates = double squeeze; software's declining LBO share is early symptom [Torsten Slok]",
-      "US equity inflow reversal risk: persistent inflows that powered the bull market could reverse as valuations falter \u2014 a key inflection point [Russell Napier]",
-      "Financial repression benefits banks: forced to hold government bonds but asset base grows with nominal GDP; structural winners in repression regime [Russell Napier]",
-      "2027 World Outlook titled 'Great Expectations, but Risky Business': cautiously framed following turbulent 2026; 'risky business' implies elevated tail risks persist [Jim Reid]"
-    ],
-    "whats_new": [
-      "George Soros: Soros Fund Management's Q2 2026 13F reveals a notable rotation toward defensive utilities, with the firm trimming its pu...",
-      "Kyle Bass: Bass maintained in April 2026 that US assets will see more capital concentration as global geopolitical risk forces inve...",
-      "Crispin Odey: Odey's European fund has been posting strong returns aided by bearish positions on government debt and equities, though ...",
-      "John Mauldin: Mauldin's November 20 Global Macro Update flagged the Microsoft Outlook outage that disrupted banking transactions at JP...",
-      "Peter Berezin: BCA Research's Peter Berezin flagged on Nov 30 that US credit card and auto loan delinquency rates are approaching Great..."
-    ],
-    "vs_market_buy": [
-      "Scott Bessent cautious/mixed vs. market consensus",
-      "Stan Druckenmiller cautious/mixed vs. market consensus",
-      "David Tepper cautious/mixed vs. market consensus"
-    ],
-    "vs_market_sell": [
-      "Torsten Slok bearish on equities, credit, bonds",
-      "Russell Napier bearish on equities, bonds, credit",
-      "Jim Reid bearish on equities, rates"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy-side bulls (Scott Bessent, David Tepper, David Tepper) vs sell-side bears (Torsten Slok, Russell Napier, Jim Reid)"
-    ],
-    "aligned": [
-      "Both sides aligned on bearish stance"
-    ],
-    "buy_side_trades": [
-      "Implicit short-duration bias: over-tightening risk argues against long-bond shorts",
-      "Nvidia uncertainty: Huang return possibility creates binary outcome for stock",
-      "Short copper",
-      "Flat equities / capital preservation \u2014 not adding new long risk",
-      "AI applications over AI infrastructure",
-      "Underweight AI-heavy credit exposure relative to benchmarks given 'fault line' framing"
-    ],
-    "sell_side_trades": [
-      "Underweight or hedge cap-weighted global equity ETFs (disguised US tech concentration)",
-      "Avoid software sector (AI disruption + rate double squeeze)",
-      "Favor investment-grade credit over equities (6% all-in yield vs 4.5% earnings yield)",
-      "Long banks (financial repression beneficiary: rates capped but asset base grows)",
-      "Long Korean and Japanese industrials (reshoring and defense tailwinds)",
-      "Avoid long nominal government bonds (financial repression destroys real value)"
-    ],
-    "dominant_themes": [
-      "equities",
-      "bonds",
-      "rates"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish",
-    "period_start": "2026-11-03",
-    "period_end": "2026-12-03"
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   }
 }
