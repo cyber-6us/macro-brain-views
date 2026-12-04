@@ -2,52 +2,180 @@
   "generated_at": "2026-12-04",
   "today": {
     "date": "2026-12-04",
-    "entries_count": 0,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "entries_count": 5,
+    "buy_side_bullets": [
+      "Capital preservation over profit \u2014 Duquesne neither long nor short equities [Stan Druckenmiller]",
+      "Fed rate hike on Dec 9 will cause recession if it continues raising rates \u2014 3% inflation is acceptable [Bill Ackman]",
+      "Bear market 'just starting' \u2014 US equities most expensive since Greenlight's inception [David Einhorn]"
+    ],
+    "sell_side_bullets": [
+      "Global GDP growth 3.5% in 2027, up from 3.3% in 2026 \u2014 above-consensus call [Jim Reid]",
+      "S&P 500 peaked Oct 6, 2026 \u2014 current rally is a reflexive bear market bounce, target ~5,500 [David Rosenberg]"
+    ],
+    "whats_new": [
+      "Stan Druckenmiller: At the TomorrowX Summit in Austin (November 2026), Druckenmiller struck a defensively cautious tone,...",
+      "Bill Ackman: In a November 30 post, Ackman warned the Fed is 'about to make another mistake' at its December 9 me...",
+      "David Einhorn: Greenlight Capital's Q3 2026 letter revealed the fund lost money as its bet on Fed rate cuts proved ...",
+      "Jim Reid: Deutsche Bank's World Outlook 2027 (published late November 2026, led by Jim Reid) projects global G...",
+      "David Rosenberg: In a late November 2026 note, Rosenberg argued the S&P 500 peaked on October 6 and the subsequent ra..."
+    ],
+    "vs_market_buy": [
+      "Fed hike path risks \u2014 Ackman warns Dec 9 hike triggers recession [Ackman]"
+    ],
+    "vs_market_sell": [
+      "S&P 500 bear market bounce \u2014 not new bull market [Rosenberg]"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy-side mixed on equities (Ackman bullish near-term, Einhorn/Druckenmiller bearish) vs sell-side Rosenberg firmly bearish"
+    ],
+    "aligned": [
+      "Rate hike risk elevated ahead of Dec 9 Fed decision",
+      "Equities facing headwinds from restrictive monetary policy"
+    ],
+    "buy_side_trades": [
+      "Long equities into year-end",
+      "Short bonds",
+      "Long European equities vs short US equities",
+      "Fade rate hike impact",
+      "Long gold",
+      "Short copper"
+    ],
+    "sell_side_trades": [
+      "Short long-duration bonds given hike path",
+      "Long bonds on disinflation",
+      "Short equities / reduce risk",
+      "Long gold"
+    ],
+    "dominant_themes": [
+      "equities",
+      "commodities",
+      "bonds"
+    ],
+    "buy_side_sentiment": "bearish",
+    "sell_side_sentiment": "neutral"
   },
   "week": {
     "period_start": "2026-11-27",
     "period_end": "2026-12-04",
-    "entries_count": 15,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "entries_count": 20,
+    "buy_side_bullets": [
+      "Capital preservation over profit \u2014 Duquesne neither long nor short equities [Stan Druckenmiller]",
+      "Fed rate hike on Dec 9 will cause recession if it continues raising rates \u2014 3% inflation is acceptable [Bill Ackman]",
+      "Bear market 'just starting' \u2014 US equities most expensive since Greenlight's inception [David Einhorn]",
+      "Hold 10\u201315% gold as structural demand from central banks replaces lost Treasury appetite [Ray Dalio]",
+      "Bitcoin ETF stake nearly doubled to $64.6M as macro/portfolio hedge [Paul Tudor Jones]"
+    ],
+    "sell_side_bullets": [
+      "Global GDP growth 3.5% in 2027, up from 3.3% in 2026 \u2014 above-consensus call [Jim Reid]",
+      "S&P 500 peaked Oct 6, 2026 \u2014 current rally is a reflexive bear market bounce, target ~5,500 [David Rosenberg]",
+      "Post-Thanksgiving rebound is a short-term technical bounce, not a durable rally \u2014 market remains in corrective phase [Michael Hartnett]",
+      "2027 year-end S&P 500 target: 9,000 \u2014 most bullish on Wall Street, topping Goldman Sachs and Morgan Stanley's 8,700 [Ed Yardeni]",
+      "Correction that began in June is now complete \u2014 actively advising clients to add risk; rotate into cyclicals and select AI stocks (Broadcom, Alphabet) [Mike Wilson]"
+    ],
+    "whats_new": [
+      "Stan Druckenmiller (2026-12-04): At the TomorrowX Summit in Austin (November 2026), Druckenmiller struck a defens...",
+      "Bill Ackman (2026-12-04): In a November 30 post, Ackman warned the Fed is 'about to make another mistake' ...",
+      "David Einhorn (2026-12-04): Greenlight Capital's Q3 2026 letter revealed the fund lost money as its bet on F...",
+      "Jim Reid (2026-12-04): Deutsche Bank's World Outlook 2027 (published late November 2026, led by Jim Rei...",
+      "David Rosenberg (2026-12-04): In a late November 2026 note, Rosenberg argued the S&P 500 peaked on October 6 a..."
+    ],
+    "vs_market_buy": [
+      "Fed hike path risks \u2014 Ackman warns Dec 9 hike triggers recession [Ackman]"
+    ],
+    "vs_market_sell": [
+      "S&P 500 bear market bounce \u2014 not new bull market [Rosenberg]"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy-side mixed on equities (Ackman bullish near-term, Einhorn/Druckenmiller bearish) vs sell-side Rosenberg firmly bearish"
+    ],
+    "aligned": [
+      "Rate hike risk elevated ahead of Dec 9 Fed decision",
+      "Equities facing headwinds from restrictive monetary policy"
+    ],
+    "buy_side_trades": [
+      "Long equities into year-end",
+      "Long gold at 10\u201315% portfolio weight as permanent allocation",
+      "Short bonds",
+      "Short MetLife via puts",
+      "Long European equities vs short US equities",
+      "Short Palantir via puts"
+    ],
+    "sell_side_trades": [
+      "Long bonds on disinflation",
+      "Short long-duration bonds given hike path",
+      "Overweight AI-related equities as productivity catalyst driving the 14% EPS growth assumption",
+      "Buy Bitcoin as deflation + Fed pivot trade",
+      "Long gold",
+      "Sell rallies until three conditions (Fed pivot, credit spread tightening, USD weakness) materialize"
+    ],
+    "dominant_themes": [
+      "equities",
+      "bonds",
+      "rates"
+    ],
+    "buy_side_sentiment": "bearish",
+    "sell_side_sentiment": "bearish"
   },
   "month": {
     "period_start": "2026-11-04",
     "period_end": "2026-12-04",
-    "entries_count": 152,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "entries_count": 157,
+    "buy_side_bullets": [
+      "Capital preservation over profit \u2014 Duquesne neither long nor short equities [Stan Druckenmiller]",
+      "Fed rate hike on Dec 9 will cause recession if it continues raising rates \u2014 3% inflation is acceptable [Bill Ackman]",
+      "Bear market 'just starting' \u2014 US equities most expensive since Greenlight's inception [David Einhorn]",
+      "Hold 10\u201315% gold as structural demand from central banks replaces lost Treasury appetite [Ray Dalio]",
+      "Bitcoin ETF stake nearly doubled to $64.6M as macro/portfolio hedge [Paul Tudor Jones]"
+    ],
+    "sell_side_bullets": [
+      "Global GDP growth 3.5% in 2027, up from 3.3% in 2026 \u2014 above-consensus call [Jim Reid]",
+      "S&P 500 peaked Oct 6, 2026 \u2014 current rally is a reflexive bear market bounce, target ~5,500 [David Rosenberg]",
+      "Post-Thanksgiving rebound is a short-term technical bounce, not a durable rally \u2014 market remains in corrective phase [Michael Hartnett]",
+      "2027 year-end S&P 500 target: 9,000 \u2014 most bullish on Wall Street, topping Goldman Sachs and Morgan Stanley's 8,700 [Ed Yardeni]",
+      "Correction that began in June is now complete \u2014 actively advising clients to add risk; rotate into cyclicals and select AI stocks (Broadcom, Alphabet) [Mike Wilson]"
+    ],
+    "whats_new": [
+      "Stan Druckenmiller (2026-12-04): At the TomorrowX Summit in Austin (November 2026), Druckenmiller struck a defens...",
+      "Bill Ackman (2026-12-04): In a November 30 post, Ackman warned the Fed is 'about to make another mistake' ...",
+      "David Einhorn (2026-12-04): Greenlight Capital's Q3 2026 letter revealed the fund lost money as its bet on F...",
+      "Jim Reid (2026-12-04): Deutsche Bank's World Outlook 2027 (published late November 2026, led by Jim Rei...",
+      "David Rosenberg (2026-12-04): In a late November 2026 note, Rosenberg argued the S&P 500 peaked on October 6 a..."
+    ],
+    "vs_market_buy": [
+      "Fed hike path risks \u2014 Ackman warns Dec 9 hike triggers recession [Ackman]"
+    ],
+    "vs_market_sell": [
+      "S&P 500 bear market bounce \u2014 not new bull market [Rosenberg]"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy-side mixed on equities (Ackman bullish near-term, Einhorn/Druckenmiller bearish) vs sell-side Rosenberg firmly bearish"
+    ],
+    "aligned": [
+      "Rate hike risk elevated ahead of Dec 9 Fed decision",
+      "Equities facing headwinds from restrictive monetary policy"
+    ],
+    "buy_side_trades": [
+      "Long equities for Q4 2026 tactical rally, then flip short heading into 2027",
+      "Gold and hard assets as currency-debasement hedge",
+      "Long gold at 10\u201315% portfolio weight as permanent allocation",
+      "No net equity exposure; preserving capital ahead of potential 2027 slowdown",
+      "Avoid concentration in AI-related IG debt at current issuance volumes",
+      "Capitalizing on cross-asset dispersion in geopolitically fragmented environment"
+    ],
+    "sell_side_trades": [
+      "Cautious on risk assets at 5% 10Y yields",
+      "Long European fixed income vs US rates divergence",
+      "Underweight megacap tech, overweight defensive value stocks",
+      "Reduce risk; favour assets resilient to divergent macro outcomes",
+      "Hedge AI/tech exposure with defensive value",
+      "Long Industrials and Healthcare"
+    ],
+    "dominant_themes": [
+      "equities",
+      "bonds",
+      "rates"
+    ],
+    "buy_side_sentiment": "bearish",
+    "sell_side_sentiment": "bearish"
   }
 }
