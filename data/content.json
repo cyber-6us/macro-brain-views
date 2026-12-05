@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "entries": [
     {
       "id": "2026-12-04-8fc60fc5",
@@ -15720,236 +15720,59 @@
       ]
     },
     {
-      "id": "2026-09-05-5f257f1c",
-      "date": "2026-09-05",
-      "published_at": "2026-08-25T07:00:00+00:00",
-      "investor": "Albert Edwards",
-      "side": "sell",
-      "summary": "Albert Edwards warns that a China credit slump poses a significant risk to U.S. stocks, suggesting contagion from Chinese financial stress could negatively impact global equity markets. This reflects his bearish stance on the interconnectedness of credit cycles across major economies.",
-      "key_views": [
-        "China credit slump represents a material downside risk to U.S. equities",
-        "Credit deterioration in China could trigger spillover effects to global markets",
-        "Cross-border credit linkages create vulnerability for U.S. stocks despite domestic conditions"
-      ],
-      "trade_ideas": [
-        "Reduce or hedge long U.S. equity exposure given China credit contagion risk",
-        "Monitor Chinese credit spreads as leading indicator for U.S. equity weakness"
-      ],
-      "asset_classes": [
-        "equities",
-        "credit"
-      ],
-      "sentiment": "bearish",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVi1OcEd1Rnh5cHRuVi1Kbzh1SHNoNkRGUFc2UmV1Y0xES3Z4enU4bXhaZVhJS01CLWhaa19XVUZWSnAxaURvU21aaFpnQy1SWGlWWVM0UTdpUThyekRaaWdwTnFxNEFPUE9JVzY3aE40aEpwSTVhaS1aa3Z5TkJOblBoanB5OFpYU2szLW9MV19xeUk3ajBlZTBkNUt3LTJTRmU1bHlCaW5uXzg4UFlQSTlOVGR6Zw?oc=5"
-      ]
-    },
-    {
-      "id": "2026-09-05-4500a9e4",
-      "date": "2026-09-05",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "investor": "Bill Ackman",
-      "side": "buy",
-      "summary": "Ackman is selectively bullish on large-cap technology and payment infrastructure despite near-term headwinds, betting on Netflix's rebound and Visa's recovery after 5-year underperformance. He is bearish on California's tax policy proposal, warning it could cause insolvency and wage garnishment, suggesting concerns about government fiscal policy and its impact on high-income earners.",
-      "key_views": [
-        "Netflix will rebound despite slowdown trends",
-        "Visa will recover after 5 years of market underperformance",
-        "California's proposed tax policy is economically destructive and could cause insolvency for high earners",
-        "Large-cap tech (Amazon, Alphabet) and fintech/payments infrastructure remain attractive"
-      ],
-      "trade_ideas": [
-        "Long Netflix (3 million share position despite prior $400M loss)",
-        "Long Visa",
-        "Long Amazon, Alphabet, and Uber (appearing across billionaire portfolios)"
-      ],
-      "asset_classes": [
-        "equities"
-      ],
-      "sentiment": "mixed",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmN4OGNjcVo2dV8wc2JaamdrblpKRjFWdVZVOGt4cXNqZjZDcTZOdHpSdjk0SkdyWURwQjZEUlUtb2U4dS1hbGNVNGhjSkRfekZuUDBaSjBRa3M5VV95Z3BHakQtZ2RfMFc2YTh5d0lpT01HaENlQ0dBR0pLTmdBTjVVMEw2SkVfMG5V?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNWhDSWJzWXhsWDdqVVlDNm1KemsxcUdfa3FDM0ttQkJNcmx1eUdHSDhzZ0xtU28yUG5sa1NoMVhDSjJlY1lSbndTM0VaQk1Zbl9LQlBha2hNTjhEV3p6RWxhTGM3eHdlOXhnejVZM3ZjNkZ0T3ZCYlZyNGR3YmJ3WmZxNnNKenFDS1J0Q3RjU0dMNEFySnVWUFJ6Y193amZHLW5uRlI3c084RWwzVDdyYWRJZUk2SU5hNVZlWEVYamlmQWtHSFV4TWo3V0lic21WMVZQZllBVDBnYlRqcHFEdg?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRFgyaEdXOVNBVHZtVHFUSG5haUdNN3Rvbk9lLVVjckQwN2xRVzRWRTdTbUllVVpEOHpQTlZDNTM0S0NwWXRzQnI5T2ZzTGVIQnVKTXhhN0xTX3pQazFIY0FXeGlUcXVqN242UHhGV2Z1eHFKRVFKMnpsRlhfOE5zSWJDNWNQVnR4U1ZZMjJJclpHaG5vN3BaS0JhV3hWT2FvQUNuV2REQV8yeTBIN0lSSk1zZHZTYXo4NDd0ZlQ2T0wzZm1ZMnJyLVpnd081Qi1HX3RMSg?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX25pUk5Fc3QtS0ZCWTF5ZmZEQXpYX0J4ODJ0S3NmRlZxd04tck1zUGNudGtpZVUzaXNKME1zWngwUTByZkdYREVwZXNKZTRONkRoZ1JVNGstOW1sNE13M083WlNxMVhsLUgyZUdkMXVjSHY4TmFwY0h5Q2VPTlBYejJzRWY3VDhEYlFPYi10cC1RenhVcG5leThVd0EwSy1LQzZGZExUQXdzeGJnbzBPSkxydlBDQ2NYQlFlYi1DUXc?oc=5"
-      ]
-    },
-    {
-      "id": "2026-09-05-db94b918",
-      "date": "2026-09-05",
-      "published_at": "2026-09-01T08:50:11+00:00",
-      "investor": "Ed Yardeni",
-      "side": "sell",
-      "summary": "Yardeni maintains a constructive macro outlook, arguing the current AI-driven market rally is fundamentally driven by 'FEMO' (Fear of Expensive Miss Out) rather than speculative FOMO, supported by genuine economic stimulus from AI buildout and a $90 trillion wealth transfer from Boomers creating a 'G-shaped' economy. He views rising bond yields as the market 'working the way it should' and has raised his 2026 S&P 500 target to 8,400, suggesting significant upside remains.",
-      "key_views": [
-        "Current AI rally is driven by 'FEMO' (Fear of Expensive Miss Out), not speculative bubble like 1999 FOMO",
-        "AI buildout is stimulating the economy and generating real fundamental support for equity valuations",
-        "Boomers' $90 trillion wealth transfer is creating a 'G-shaped' economy, not a K-shaped one",
-        "Rising US government bond yields reflect normal market function, not a panic trigger",
-        "S&P 500 price target of 8,400 for 2026 is achievable through continued economic growth"
-      ],
-      "trade_ideas": [
-        "Long equities, particularly AI and technology beneficiaries, targeting 8,400 S&P 500",
-        "Maintain long-duration bond exposure as yield rises reflect healthy market mechanics rather than crisis"
-      ],
-      "asset_classes": [
-        "equities",
-        "bonds",
-        "rates"
-      ],
-      "sentiment": "bullish",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0JXMkIteXozMWI1dXpRMzducmlNaXYwdEdhUVhOZXhnSHlwSkZWX0pzcnA4N0t2dlFCQ3hkdmVVZ3RwZmxIeUkyck1uWGpRZ0c1eW9QQkV6aWRrOTE3QnhmLXFVbXFvRERHR0ljeWZ1cEEtVlozNi10V3RfOFMzc1BQZEVGeDdVT3hfQUZKaTUyc2xvNnVMUllUbw?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNF9GdXFiVzg2MEtHV2NyMGtOLVZOSkQ1V3hPSzNaUnJBZHhVcXVuR2thMWJWbEJUZFpjTlRMbTdhc3h5V0QtRDZObWJ5ZU5nLUdhX2VYRmF4ZEVHa3J5ZTczd3dzVHlzUWNrbjR2SDVjSlk5NWl5STJmVjQ5UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLUFhLVNRYklYZGMyUU1SbVpsdWhrQzhOWmZkZEVlcDJqaGxKWXZPT1dOcDQ0eURSc05wRU1wNkZhRkFVQTI2ZEJJRkNkS3hTTWJxWXRMN0d3ZlhiQVdwdDVNamtZQlk5a19ORVRVMmtyN1hxNkc2bWN4bDlxMEk0RGtR?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFJ4QWF6ZXRKT3NEQzd5U1J5bi1JVGQwZnotbWZGeVNzZEdhdGVGQy00RnJDSUtVZE1VYVR5bFYzcDBKZktkX2xXNVJubmUtZ1VlZDR3RXNHQXVkcVNNVExodkNwcHRQVEV0UzMyZEZjS2Z6bkFQZ3I3Nm9kTTkxOFNaalhnN2FzQTRkcWpVdWpYMVFfa0J0Zi1xRTZHdDhyNVV5V0FtZFlrb0dxUkJ0ZDBKdkJPbGfSAbwBQVVfeXFMTWVadE82UFBkbndVWks0UzdhajNTZlhaVDdnLVhnTlpOQUJqWHBPbFRxMFpZSi1fOXp6em5NalBzSnNfMzY4MW1YVWdMLWwyMUxpNnV4YVd0V09kN1pCWEtYREI0dHMwN2NaQ2NjTm5zWFhNQi12MlZTLXdaLUU3SnRQUmFhbk1KaXpPNHpzNjFiZGk3M0dVOXNUQW1laWRxRXczRFBidW94NGpRbC1ZM01nMGhNSkdyMl84MTk?oc=5"
-      ]
-    },
-    {
-      "id": "2026-09-05-b3fe3662",
-      "date": "2026-09-05",
-      "published_at": "2026-08-23T07:00:00+00:00",
-      "investor": "Howard Marks",
-      "side": "buy",
-      "summary": "Howard Marks views playing it safe as the riskiest move, suggesting a cautious but opportunistic stance. Oaktree's largest position in SPY with bearish undertones indicates skepticism about current equity valuations, while tactical opportunities in beaten-down names like SunOpta and Rocket Lab suggest selective buying on weakness.",
-      "key_views": [
-        "Playing it safe/defensive positioning is the riskiest move\u2014implies risk is being mispriced or markets are complacent",
-        "Bearish undertones on SPY despite it being largest position\u2014suggests overweight on equities but with reservations about valuation",
-        "Market dislocations create opportunities\u2014recent IPO weakness and Rocket Lab delays provide tactical entry points"
-      ],
-      "trade_ideas": [
-        "Overweight SPY (largest position) but with hedged/cautious bias",
-        "Long SunOpta on weakness (-2.7% portfolio impact suggests recent addition)",
-        "Long Rocket Lab on market overreaction to Neutron delay"
-      ],
-      "asset_classes": [
-        "equities"
-      ],
-      "sentiment": "mixed",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVgtVk9acTkxdUtGdG1LODg5eDV5UHBCTUVYZ1ppdVQ1RzhvV2ttSlYwbk9BWlFmeXhVd05RY2lvbjNabC16ejdmZ2NYUTZWRVlfb3laNjJKSmpvcHNlSUQtRERXMG9aN3lLclYxcWRzVy1ObWZmY2taRU5YOXo2RURqTF91V2tocXRDaGtCeW5kMm1yQ0RZR0l5UV80dDRRZk1nakRDV09yV00?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ1d4LTZDX0s1MUdhRXBVeGN1NHJld245ZTc4Q08wSWlWRWp3ZkpuZUJJQWVOaUg2eWIyUXhudnoxblBDd0Z1SlVncldkNXZoSHJ0WmRLVEowYUNteXR6Q3NVcEJDbzltOTRMamYteWc5QThySFRzYVQ0U19zZFFPRS12Z2Z5T1l3Uk1zeFhqdWdWd2xmWDdTUlNMdDRiSEx2OHQ4Nzl6MGhsX0MzUGZQTkNBNXdoVkJEUDhJa1drZG01WXRmTFY4ZEhWbWhvYTliYVNvWHNJaw?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPejliRmhxMEdpZDVPb0ZnUDc0b1hiWnRJNkhCZGl5UDVoa3h4MEQ0amtpdEFldlBpbXpjMGxNMVl5SmJ4Y2ZCaGs2bUprYlVRWW9KX3lXSzFWY0RSY3NvNHdmYnNNQmZOQV9VTnJmeDdvVnY0M3JnZTFxUW9vZTBoQy1rR3hXZGl5NDZDWVoyMVVWUFpE?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTVnNnlvYXdGVThTdmJJa0R1SDVpb3kya2thdFdEVlZrdTRFSHlMS09OM2lWbzFHeFFDSU1tN2ZLWWpoTjJHcW9NazA3dFNSM21fZXAyR3A5dVYzNE55aDFlb0xxbWgwYTQ4MWYtaW9scnB6RDFOX1lYT1M2QVFvbDhOREpKLThnVmQ2NzQyUEVjVnlqWWxlNmpHMjVLblhvWXREekIyQ3BmaXo5UDE2ZkVxQVdLQi1aOXpF?oc=5"
-      ]
-    },
-    {
-      "id": "2026-09-05-6e546460",
-      "date": "2026-09-05",
-      "published_at": "2026-09-03T19:04:00+00:00",
-      "investor": "Jan Hatzius",
-      "side": "sell",
-      "summary": "Hatzius maintains that the economy is performing 'pretty well' and believes markets are too hawkish on Fed rate hike expectations, with a September hike deemed 'unlikely.' He has also flagged concerns about Fed communication opacity creating market 'cacophony,' suggesting policy uncertainty is a headwind despite solid economic fundamentals.",
-      "key_views": [
-        "Economy performing 'pretty well' with solid underlying momentum",
-        "Markets are pricing in too much hawkishness and overestimating likelihood of near-term Fed rate hikes",
-        "September rate hike is unlikely",
-        "Fed communication opacity is creating market confusion and 'cacophony'",
-        "Inflation and employment dynamics remain manageable"
-      ],
-      "trade_ideas": [
-        "Reduce long duration rate bets given market overpricing of hike risk",
-        "Positions benefiting from lower-for-longer rate environment"
-      ],
-      "asset_classes": [
-        "rates",
-        "equities",
-        "bonds"
-      ],
-      "sentiment": "mixed",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcThLQkt0NmlndTJEcEllazlCbktkSEd5VFo4Qzl5eW9teUtxT1F6LVJ5Ui1rdmdabG9ERzVENnpRTUZKMXZ1cVZ1ZnUtc3VtMnU1UFdzd0xPZzQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaE1MaXJmaVEyMmx6U3JIRFdZd3JYSFdrWktWZTF5djd4enRjU01uYXNMU1hRbHlJM1htYUg5aWtLcWJkM1VsdWpIcVg0NnBWV1AyVnVDYzh4MmRwT3JXcE5mUV9KZlBkTHF0YUZzUGZPeUtzQUF0elRibnhReTJ0N0JRMnB1MTBzYW5ucEs2RFZMbzNFWm1SeVB4QjQtNmdIaW5FSVNhNXN6TEhRT0RGYlJWeXU?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUZpNlNJUVl2Z21GdDdScWtXYS1mS3ZBSndjd01QamhYUDJ2YUd6NURwTnQ1YkNHMXVhQzJ1M25UMGRzZDlpVEk3U3BpTnQzUDNualpGUWNzVjEyckoyMVotMHpBY2c1R3RVT3ZqMTdwd0lpZGZ1OS1QWXBmc2NvRHJwZEp6ai1PbkZvUFdhcW5ycGtVaE13WkxRS1VFY3dNbFZZ?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXEwaFJQN0xDblVEa3ZHcHJScDV4Y3NVWTJnX3F2bFRMRHlBRGpmeS1KQjR6endRb1YzTTRfanByY21ndExheW5fQ210Wk53NW12MG1GRThMQmdXb2FaeTlubGRJU2xEd2dzY3kxX2RHVTdNNWhrRVZ3ck50cm53MnZNb0NscllXazRYcGExbHlYZ040?oc=5"
-      ]
-    },
-    {
-      "id": "2026-09-05-3ab9db1a",
-      "date": "2026-09-05",
-      "investor": "John Mauldin",
-      "side": "sell",
-      "summary": "In his latest Frontline Thoughts newsletter 'Big Time Change,' Mauldin pivots from economic analysis to geopolitics, arguing 2026 marks a fundamental global reordering he calls a 'Re-anchoring of the World.' His central forecast is that the U.S. and China will be compelled to set aside their economic and military rivalries in 2026 \u2014 not by choice, but because geopolitical constraints leave both nations no alternative. Drawing on George Friedman, Ian Bremmer, and Ray Dalio's frameworks, he argues this is the year everything changes, with the U.S. and China cementing their status as the only two true global powers while Russia falls back to regional status.",
-      "key_views": [
-        "2026 is the year US and China set aside economic and military rivalries \u2014 both need each other too much for disputes to persist",
-        "Global 'Re-anchoring': US and China are the only two global powers; Russia falls back to a regional power status",
-        "Geopolitics and economics are inseparable \u2014 political leaders' goals defined and constrained by economic trends",
-        "Trump's Greenland tariff threats illustrate how quickly geopolitical actions translate into economic and market impact",
-        "15-year structural shift underway \u2014 investors looking back in 2040 will identify 2026 as the 'moment everything changed'"
-      ],
-      "trade_ideas": [],
-      "asset_classes": [
-        "equities",
-        "fx"
-      ],
-      "sentiment": "mixed",
-      "sources": [
-        "https://www.mauldineconomics.com/frontlinethoughts/big-time-change"
-      ]
-    },
-    {
-      "id": "2026-09-05-2bc6b016",
-      "date": "2026-09-05",
-      "published_at": "2026-09-04T14:53:00+00:00",
+      "id": "2026-12-05-2bc6b016",
+      "date": "2026-12-05",
       "investor": "Michael Hartnett",
       "side": "sell",
-      "summary": "Hartnett warns that extreme investor bullishness and near-historic low cash levels represent a contrarian sell signal, despite Wall Street trading with 'no fear' due to belief in policy backstops. He sees two potential market risk-off triggers: bond intervention failure and a Democratic midterm sweep, while positioning for a weaker dollar and advocating long gold and commodities as hedges against mounting U.S. debt approaching $40 trillion.",
+      "summary": "In his December 2 BofA Flow Show, Hartnett escalated his recession-risk warning, arguing equity markets significantly underprice a hard-landing scenario. His flow data for the week ended Dec. 2 showed money market funds attracted $96.3B while equities still took in $22B and bonds lost $12B \u2014 a divergence he flags as NOT the capitulation pattern (stocks + bonds selling together) seen at market lows in 2018, 2020, and 2022. Three conditions to turn bullish remain unmet: Fed must finish hiking, AI credit-event risk must subside, and a soft landing must come into concrete focus.",
       "key_views": [
-        "Extreme bullishness and minimal cash allocation are contrarian indicators pointing to elevated risk",
-        "Wall Street's 'no fear' sentiment is driven by belief in policy backstops that may not hold",
-        "Bond market dynamics and potential intervention failures could trigger a major market reversal",
-        "U.S. debt trajectory near $40 trillion creates structural headwinds requiring commodity/gold hedges",
-        "Policy panic driving asset prices higher, but sustainability is questionable"
+        "Equity markets underprice hard-landing risk \u2014 no capitulation in stocks despite bond outflows",
+        "Week ended Dec 2 flows: MM funds +$96.3B (institutional safety-seeking); equities +$22B; bonds -$12B \u2014 bond/equity divergence at maximum",
+        "Three conditions to turn bullish: (1) Fed finishes hiking cycle, (2) AI credit-event risks subside, (3) soft landing in concrete view",
+        "Historical parallel: 2018/2020/2022 market lows required BOTH stocks AND bonds selling \u2014 current one-sided bond outflow is not that capitulation signal"
       ],
       "trade_ideas": [
-        "Long gold as optimal solution given debt trajectory and policy uncertainty",
-        "Long commodities as 'policy panic' trade with upside while central bank support remains",
-        "Long bonds as contrarian Q4 play if Democratic midterm sweep occurs",
-        "Position for dollar weakness if bond intervention fails"
+        "Stay risk-off until three macro conditions align (Fed done, AI credit stress normalized, soft landing in view)"
       ],
       "asset_classes": [
-        "bonds",
-        "commodities",
         "equities",
-        "fx",
+        "bonds",
+        "credit",
         "rates"
-      ],
-      "sentiment": "mixed",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDhMb0s1SFB4eURBVDlBYklFaXJUbHZKaHdHUGRIcmstdFNiYVJKeVE2X3ZPV3QzMzZ1QmlFRlB6NzZNZ0tMaFlqZndUaUU5R211cm1tdW1RbFgtaHRubWFMdkc4cEl4b2lib2taSzRyNEtoV010RkJNaFNPTHhhSFZPRkM2Y0E?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSUM4XzhrVWpOZlRoVGZKRVRVcnEzcnlwVUluNEJLN0tqeXg3ejV5b29iYjRXeThacnhabDlVR0dMSm1rMjlReUh6QlRPNDMwUFJQU3MxblZ4TFY4RGFmYXNEUXlLOW1kWG96eS1lNy1HdWZLR0JoNU91YVBlSjBQeUkxRUJobHNoQnlfdS0wVE0zaFFlRE1lZ3NOUm9VTVhHYUlmaEZxc2V5YXJpZFVfdGJZUVotMm5yYkZqTA?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPa0FsdWYyeEg3WWJkTkRJNWlWQkZOTFNsOU9lclV3NnVoOC04QUxCcVRhWDQ5YlFtV2lXQ1ppWlByZ2dkdG1iMV9ieG9mOXpTcjVpQ1VHWXd1RGViOVFfVzVjS3BYNmRZakhQbDF4bzU2M2xkdXY1TzZfMXExVGJMbEl4M2E2a1didkkxMEpuN1l5a2h3UFpKRmYwN1U0UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mRENUQ0tadWxCNF9TZGZFMmQxcFdWNFV2UjN3dHVQNUVsNXBGWG1MMnhJdDh0V0Itc3hJTzdQRlZQOUo3Z2Q2SlFMaEdabjRYSi01THFnZDI1N0NCaFBjNkR4M0FXelFTcjJWNmpVOVZJdG0xZEE?oc=5"
-      ]
-    },
-    {
-      "id": "2026-09-05-33d0e4ad",
-      "date": "2026-09-05",
-      "investor": "Ray Dalio",
-      "side": "buy",
-      "summary": "In a Reddit Q&A on September 4, Dalio warned that if the Fed initiates rate cuts, the U.S. dollar and equities could suffer sharp declines \u2014 contradicting the conventional view that rate cuts are bullish for stocks. He expects short-term rates and the dollar to weaken against gold, long-term rates to rise (steepening the yield curve), and stocks to potentially underperform despite monetary easing, reflecting growing stagflation and debt crisis risks. He also flagged that the U.S. is overspending by roughly 40% with cooling foreign demand for Treasuries, accelerating the path toward a debt crisis.",
-      "key_views": [
-        "Fed rate cuts would weaken the dollar and trigger sharp declines in equities \u2014 a bearish read on easing that runs counter to consensus",
-        "Short-term rates and dollar weaken vs. gold as cuts begin; long-term rates rise, steepening the yield curve",
-        "Stocks could underperform despite monetary easing \u2014 investor caution on debt instruments amid stagflation risk",
-        "U.S. overspending by ~40% ($7T spending vs. $5T revenues) with cooling foreign demand for Treasuries \u2014 debt crisis timeline accelerating",
-        "Capital wars intensifying: China and Europe reducing U.S. bond purchases over sanction/embargo fears"
-      ],
-      "trade_ideas": [
-        "Long gold \u2014 outperforms in both rate-cut (dollar weakness) and rate-hike (inflation hedge) scenarios",
-        "Short U.S. dollar against hard assets (gold, non-dollar currencies)",
-        "Avoid long-term Treasuries \u2014 yields expected to rise even as Fed cuts short rates",
-        "Selective bitcoin exposure alongside gold as hedge against currency debasement"
-      ],
-      "asset_classes": [
-        "commodities",
-        "equities",
-        "bonds",
-        "fx"
       ],
       "sentiment": "bearish",
       "sources": [
-        "https://finance.yahoo.com/news/billionaire-ray-dalio-drops-blunt-173500432.html",
-        "https://www.cnbc.com/2026/08/21/ray-dalio-bessent-debt-crisis-bitcoin-gold.html"
+        "https://www.bloomberg.com/news/articles/2026-12-04/bofa-s-hartnett-says-equity-markets-underprice-risks-to-economy",
+        "https://www.roic.ai/news/bofas-hartnett-stocks-underprice-recession-risk-no-capitulation-yet-12-04-2026",
+        "https://beincrypto.com/hartnett-stocks-underprice-hard-landing-risk/"
+      ]
+    },
+    {
+      "id": "2026-12-05-a6b77afe",
+      "date": "2026-12-05",
+      "investor": "Liz Ann Sonders",
+      "side": "sell",
+      "summary": "In a December 3, 2026 MarketWatch interview, Schwab Chief Investment Strategist Liz Ann Sonders called the economy 'pretty vulnerable' should AI spending decelerate, noting the pace of the Fed's hiking cycle is the most important variable for stock returns in 2027 \u2014 slow hiking cycles have historically delivered +10.5% average equity gains while fast cycles average -3.5%. Her October 2026 research showed AI is boosting corporate profits and productivity more than payrolls, contributing to a K-shaped labor market outcome. The November jobs shock (-6,000 payrolls) released today confirms her view that the labor market's fragility is concentrated beneath headline unemployment.",
+      "key_views": [
+        "Economy 'pretty vulnerable' if AI spending decelerates \u2014 the AI investment boom is the central support for growth and profits",
+        "Pace of Fed hiking cycle is the key market variable: slow cycles average +10.5% equity returns vs. -3.5% for fast cycles",
+        "AI boosting corporate productivity and profits more than payrolls \u2014 reinforces K-shaped labor market and narrow market leadership",
+        "November payrolls fell 6,000 (released today) \u2014 first contraction in months, confirms fragile labor market beneath headline 4.0% unemployment"
+      ],
+      "trade_ideas": [
+        "Favor slow-cycle beneficiaries if Fed signals pace moderation post-December hike",
+        "Cautious on broad equity exposure if AI spending weakens; productivity gains support profits but not breadth"
+      ],
+      "asset_classes": [
+        "equities",
+        "rates",
+        "bonds"
+      ],
+      "sentiment": "bearish",
+      "sources": [
+        "https://longbridge.com/en/news/307649142",
+        "https://khanlist.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-13e615b8",
+        "https://advisorservices.schwab.com/story/jobs-data-fed-patience-ais-next-market-shock"
       ]
     }
   ]
