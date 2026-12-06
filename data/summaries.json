@@ -1,53 +1,184 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "today": {
-    "date": "2026-12-05",
-    "entries_count": 2,
+    "date": "2026-12-06",
+    "entries_count": 4,
     "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
+    "sell_side_bullets": [
+      "Nov payrolls miss forces 50bp hike call dropped to 25bp; Nov 20 correction low seen as the bottom. [Yardeni shift]",
+      "December Fed hike would be a 'big mistake' mirroring ECB's 2011 Trichet error \u2014 plateau here, not higher. [Slok]",
+      "2027 S&P 500 roadmap: 7,900 mid-year then 7,000 year-end \u2014 H1 rally on Fed pause, H2 compression as AI hardware slows. [Bannister]",
+      "2027 global GDP 2.8%, in line with potential; AI investment 'priced for the good case' \u2014 downside risks dominate. [Hatzius]"
+    ],
+    "whats_new": [
+      "Yardeni drops 50bp hike call post-payrolls miss \u2014 first major pivot in his hawkish rate stance since October",
+      "Hatzius 2027 global outlook new since Nov 24 entry: AI earnings divergence from GDP growth as central warning",
+      "Bannister shifts from Dec 1 oil-risk/range-bound call to 2027 H1 bullish/H2 bearish bifurcated outlook"
+    ],
     "vs_market_buy": [],
-    "vs_market_sell": [],
+    "vs_market_sell": [
+      "Slok and Hatzius both push back on market's hawkish Fed pricing \u2014 warning that another hike would be a policy error at current growth trajectory",
+      "Hatzius flags AI equities 'priced for good case' \u2014 implies downside scenario underweighted in current valuations"
+    ],
     "buy_vs_sell_divergence": [],
-    "aligned": [],
+    "aligned": [
+      "December 9 Fed decision is the singular near-term catalyst across all four today entries",
+      "AI investment deceleration is the common risk factor cited by both Hatzius and Bannister",
+      "2027 first half supported by rate plateau \u2014 consensus across Bannister, Slok, and Hatzius"
+    ],
     "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "sell_side_trades": [
+      "Hold cash/short-duration as rates plateau. [Slok]",
+      "Long S&P 500 on dip; Nov 20 low is support. [Yardeni]",
+      "Long consumer stocks and software H1 2027; underweight AI hardware/semiconductors. [Bannister]"
+    ],
+    "dominant_themes": [
+      "December 9 Fed rate decision: 25bp vs hold \u2014 policy mistake risk",
+      "2027 annual outlooks: strong H1, challenging H2",
+      "AI investment cycle \u2014 peak hardware spending, valuation risk"
+    ],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "sell_side_sentiment": "neutral"
   },
   "week": {
-    "period_start": "2026-11-28",
-    "period_end": "2026-12-05",
-    "entries_count": 22,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
+    "period_start": "2026-11-29",
+    "period_end": "2026-12-06",
+    "entries_count": 18,
+    "buy_side_bullets": [
+      "Capital preservation mode \u2014 neutral equities; short copper and bonds as macro uncertainty peaks. [Druckenmiller]",
+      "Fed Dec 9 hike will cause recession if sustained \u2014 but year-end equity bounce expected as hedge funds rebuild. [Ackman]",
+      "Bear market just starting \u2014 US equities most expensive since Greenlight's inception; rotating to Europe. [Einhorn]"
+    ],
+    "sell_side_bullets": [
+      "No equity capitulation despite record money-market inflows \u2014 hard landing underpriced, stay risk-off until Fed done/AI stress/soft-landing confirmed. [Hartnett]",
+      "Correction complete \u2014 add cyclicals and AI stocks (Broadcom, Alphabet); June-December drawdown was a mid-cycle reset. [Wilson]",
+      "Bear market bounce: S&P peaked Oct 6, target ~5,500; 2027 recession call sustained, gold and defensives preferred. [Rosenberg]",
+      "Credit card/auto delinquencies near 2009 peaks \u2014 K-to-L-shaped risk if AI cycle turns. [Berezin]",
+      "Fed pause prevents ECB 2011 repeat; rates higher for longer but not higher from here. [Slok evolving]",
+      "50bp hike call dropped post-payrolls miss \u2014 AI panic attack, Nov 20 low is bottom. [Yardeni shift]"
+    ],
+    "whats_new": [
+      "Yardeni drops 50bp hike call \u2014 biggest sell-side pivot of the week after Nov payrolls miss",
+      "Einhorn most explicitly bearish yet \u2014 calls it the start of a bear market, not a correction",
+      "Slok escalates ECB 2011 comparison language \u2014 moving from 'policy concern' to 'big mistake' framing",
+      "Wilson turned decisively bullish (Dec 1) \u2014 first explicit 'buy the dip' call after months of caution"
+    ],
+    "vs_market_buy": [
+      "Druckenmiller more defensive than market implies \u2014 neutral equities vs. market pricing continued bull case",
+      "Einhorn sees bear market start while market consensus still treats this as a correction"
+    ],
+    "vs_market_sell": [
+      "Rosenberg's 5,500 S&P target is 20%+ below current levels \u2014 far more bearish than consensus",
+      "Wilson's buy-the-dip call is more bullish than current institutional positioning suggests",
+      "Hartnett says hard landing is underpriced \u2014 consensus still pricing soft landing"
+    ],
+    "buy_vs_sell_divergence": [
+      "Einhorn (bear market starting, reduce US equities) vs. Wilson (correction complete, add risk aggressively) \u2014 direct market call contradiction",
+      "Druckenmiller (capital preservation, neither long nor short) vs. Ackman (year-end rally, buy equities) \u2014 buy-side divided on near-term direction",
+      "Rosenberg (5,500 S&P target, 2027 recession) vs. Jim Reid (2027 GDP growth 3.5%, above consensus bullish)"
+    ],
+    "aligned": [
+      "December 9 Fed decision is the near-term pivot point for markets \u2014 unanimous across all entries this week",
+      "AI spending deceleration is the primary macro tail risk \u2014 cited by both buy- and sell-side across the week",
+      "Rates to stay elevated \u2014 no meaningful cut expectations from any participant this week"
+    ],
+    "buy_side_trades": [
+      "Short copper",
+      "Short bonds",
+      "Long equities into year-end",
+      "Fade rate hike impact",
+      "Long European equities vs short US equities",
+      "Long gold"
+    ],
+    "sell_side_trades": [
+      "Short long-duration bonds given hike path",
+      "Short equities / reduce risk",
+      "Long gold",
+      "Long bonds on disinflation",
+      "Stay defensive \u2014 reduce equity and credit risk",
+      "Sell rallies until three conditions (Fed pivot, credit spread tightening, USD weakness) materialize",
+      "Long S&P 500 on dips \u2014 2027 path to 9,000 supports buy-the-correction strategy",
+      "Overweight AI-related equities as productivity catalyst driving the 14% EPS growth assumption"
+    ],
+    "dominant_themes": [
+      "Fed December 9 hike decision \u2014 policy mistake risk vs. inflation fight",
+      "AI hardware spending slowdown \u2014 first signs of capex deceleration",
+      "Bull market correction vs. bear market beginning \u2014 the central debate"
+    ],
+    "buy_side_sentiment": "bearish",
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-05",
-    "entries_count": 144,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-06",
+    "entries_count": 148,
+    "buy_side_bullets": [
+      "Capital preservation dominant theme \u2014 Duquesne neutral equities, Einhorn rotating to Europe, Dalio holding 10-15% gold as structural allocation. [Druckenmiller, Einhorn, Dalio]",
+      "AI hardware spending at or near peak \u2014 Tepper adding Micron/SpaceX while Howard Marks warns of $600B AI credit fault line. [Tepper, Marks]",
+      "Fed over-tightening risk flagged repeatedly \u2014 Ackman's recession warning on Dec 9 hike echoes Bessent's earlier 'policy mistake' calls. [Ackman, Bessent]",
+      "2027 equity flow backdrop worst since 2002: massive new share supply, rising rates, maturing buy-backs \u2014 structural headwind. [Tudor Jones]",
+      "Bitcoin/crypto as macro hedge gaining traction \u2014 Tudor Jones doubled IBIT stake, Bass bullish on BTC as reserve hedge. [Tudor Jones, Bass]"
+    ],
+    "sell_side_bullets": [
+      "Bear market or mid-cycle correction \u2014 the month's central debate: Rosenberg/Einhorn say bear, Wilson/Yardeni say reset complete. [Rosenberg, Einhorn, Wilson, Yardeni]",
+      "AI investment as the economy's load-bearing wall \u2014 multiple analysts warn AI deceleration would remove primary growth support. [Sonders, Berezin, Hatzius, Hartnett]",
+      "Consumer credit stress at multi-decade extremes \u2014 delinquency rates near 2009 peaks across cards and autos. [Berezin]",
+      "Secular bond bear market underway \u2014 30-year yields structurally higher; Gundlach, Edwards, Napier all running short-duration or outright bond shorts. [Gundlach, Edwards, Napier]",
+      "2027 global GDP 2.7-3.5% with risks asymmetrically to downside \u2014 energy and AI cycle are swing factors. [Hatzius, Reid]"
+    ],
+    "whats_new": [
+      "Yardeni Dec 6 hike pivot is the month's most concrete view change: 50bp \u2192 25bp post-payrolls",
+      "Wilson turned bullish Dec 1 after months of caution \u2014 largest intra-month stance shift",
+      "Einhorn's 'bear market just starting' (Dec 4) is more explicit than any prior month framing",
+      "Slok's ECB 2011 comparison language sharpened materially over the month \u2014 from 'concern' to 'big mistake'"
+    ],
+    "vs_market_buy": [
+      "Dalio and Einhorn both more bearish on US equities than current index levels imply",
+      "Druckenmiller's neutral-to-defensive positioning stands in contrast to still-elevated institutional long allocations",
+      "Tudor Jones 2027 share-supply warning is structurally more bearish than consensus 2027 equity outlooks"
+    ],
+    "vs_market_sell": [
+      "Rosenberg's 5,500 S&P target vs. current levels \u2014 most extreme bearish call vs. market",
+      "Gundlach short 30-year Treasuries against market consensus of eventual long-bond rally",
+      "Hartnett's 'no capitulation yet' framing implies selloff is incomplete vs. positioning data suggesting investors already cautious"
+    ],
+    "buy_vs_sell_divergence": [
+      "Howard Marks (neutral/cautious on AI credit, avoid concentration) vs. Wilson/Yardeni (buy the dip, AI still the driver) \u2014 AI risk assessment divergence",
+      "Dalio (structural gold allocation, bonds underowned) vs. Gundlach/Napier/Edwards (secular bond bear, avoid long duration) \u2014 both bearish on bonds but different alternatives",
+      "Ackman (year-end equity bounce, 3% inflation acceptable) vs. Hartnett/Rosenberg (no capitulation, 2027 recession) \u2014 timing and severity of correction"
+    ],
+    "aligned": [
+      "AI investment cycle is the dominant macro variable for 2027 \u2014 unanimous concern about what happens if capex slows",
+      "Fed rates staying elevated ('higher for longer') is the consensus \u2014 no meaningful cut expectations anywhere",
+      "Gold as portfolio hedge gaining buy-side adoption across the month \u2014 Dalio, Einhorn, Rosenberg all adding",
+      "Energy supply risk (Middle East) as the most underpriced macro tail risk"
+    ],
+    "buy_side_trades": [
+      "Short copper",
+      "Short bonds",
+      "Long equities into year-end",
+      "Fade rate hike impact",
+      "Long European equities vs short US equities",
+      "Long gold",
+      "Long gold at 10\u201315% portfolio weight as permanent allocation",
+      "Long iShares Bitcoin Trust (IBIT) \u2014 $64.6M position"
+    ],
+    "sell_side_trades": [
+      "Short long-duration bonds given hike path",
+      "Short equities / reduce risk",
+      "Long gold",
+      "Long bonds on disinflation",
+      "Stay defensive \u2014 reduce equity and credit risk",
+      "Sell rallies until three conditions (Fed pivot, credit spread tightening, USD weakness) materialize",
+      "Long S&P 500 on dips \u2014 2027 path to 9,000 supports buy-the-correction strategy",
+      "Overweight AI-related equities as productivity catalyst driving the 14% EPS growth assumption"
+    ],
+    "dominant_themes": [
+      "AI investment cycle \u2014 peak, plateau, or deceleration",
+      "Fed rate path \u2014 December hike risk and policy mistake fears",
+      "Bear market vs. mid-cycle correction \u2014 the defining bull/bear debate"
+    ],
+    "buy_side_sentiment": "bearish",
+    "sell_side_sentiment": "bearish"
   }
 }
