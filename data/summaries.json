@@ -20,144 +20,34 @@
     "period_start": "2026-12-02",
     "period_end": "2026-12-09",
     "entries_count": 27,
-    "buy_side_bullets": [
-      "Near-zero net equity exposure; capital preservation is the sole goal — taking a break from stocks amid Fed tightening and commodities topping. [Druckenmiller]",
-      "US equities most expensive since Greenlight inception; bear market 'just starting' — rotating out of US into European equities and gold. [Einhorn]",
-      "US deficit at ~6.5% GDP must be cut to 3% to avoid depression-like 'economic heart attack'; greatest risk window is 2026–2028; 15% portfolio allocation to gold. [Dalio]",
-      "$600B in AI-related debt issuance in 2026 creates correlated risk across tech stocks, data center loans and investment-grade bonds — no sustainable path to lower long-term rates. [Howard Marks]",
-      "Year-end equity bull run expected as hedge fund net leverage fell from 80%+ to ~48%; long equities into Fed Dec 9 decision. [Ackman]"
-    ],
-    "sell_side_bullets": [
-      "Three conditions for sustained rally still unmet — Fed pivot, credit spread tightening, USD weakness; equity markets significantly underprice hard-landing risk. Stay defensive. [Hartnett]",
-      "S&P 500 peaked Oct 6, 2026; current rally is a reflexive bear market bounce, not a new bull market — target ~5,500 and 2027 recession call sustained. [Rosenberg]",
-      "Ice Age of structurally falling rates and disinflation is definitively over; double-digit inflation in the offing from fiscal dominance and deficit spending. [Edwards]",
-      "June-to-November correction is over; stock bottom confirmed Dec 7 — raised S&P 500 target to 8,500 by mid-2027, prefer quality cyclicals: industrials, semiconductors, AI infrastructure. [Mike Wilson]",
-      "2027 S&P 500 target of 9,000 — most bullish on Wall Street; Roaring 2020s thesis intact despite near-term setback, AI productivity driving 14% EPS growth. [Yardeni]"
-    ],
-    "whats_new": [
-      "Druckenmiller moved to near-zero equity exposure (from cautious long/short stance), marking the most decisive risk-off signal from buy-side this year",
-      "Albert Edwards formally declared Ice Age thesis over — a major philosophical inflection after decades as the arch-deflationist",
-      "Mike Wilson turned bullish, declaring the correction over — a notable reversal from his prolonged cautious stance",
-      "Einhorn Q3 letter shifted from rate-cut bet thesis to 'bear market just starting' framing after macro book losses mounted",
-      "Yardeni added 2027 S&P target of 9,000 — highest on Wall Street, raising the bull case ceiling materially"
-    ],
-    "vs_market_buy": [
-      "More bearish on US equities than market consensus: Druckenmiller (near-zero exposure), Einhorn (most expensive ever), Dalio (depression risk) all more cautious than current S&P 500 pricing near highs",
-      "More bullish on gold and hard assets as reserve-currency hedge: Dalio (15% gold), Einhorn (long gold), Tudor Jones (hard assets preferred) — structurally above market positioning"
-    ],
-    "vs_market_sell": [
-      "Rosenberg S&P target ~5,500 is roughly 25% below current levels — far more bearish than consensus Street targets",
-      "Edwards double-digit inflation thesis is well above market inflation pricing and Fed projections",
-      "Yardeni/Wilson 2027 targets of 9,000/8,500 are materially above current prices and Street consensus, implying large upside"
-    ],
-    "buy_vs_sell_divergence": [
-      "Druckenmiller (buy, near-zero equities) vs. Mike Wilson (sell, correction is over — buy quality cyclicals): polar opposite on whether the equity downturn has ended",
-      "Dalio/Einhorn (buy, bearish recession + depression risk) vs. Yardeni/Jordi Visser (sell, Roaring 2020s intact, AI selloff was buying opportunity)",
-      "Bessent (buy, bullish: GDP 3%+, soft landing) vs. Rosenberg/Berezin (sell, 2027 recession, credit stress building)"
-    ],
-    "aligned": [
-      "Gold as macro hedge: bullish across both sides (Dalio buy; Rosenberg, Napier, Edwards sell)",
-      "Federal Reserve hiking cycle nearing its end — consensus is 1-2 more hikes at most before pause",
-      "AI is the dominant macro narrative for 2026, reshaping earnings, yields, and capital allocation regardless of bull or bear stance",
-      "Fiscal deficit concern: US deficit trajectory is a structural risk flagged by both buy-side (Dalio, Marks) and sell-side (Napier, Mauldin)"
-    ],
-    "buy_side_trades": [
-      "Short copper (Druckenmiller x2 — commodities topping)",
-      "Short 30-year Treasury (Gundlach — next recession could break bond hedge)",
-      "Long European equities vs. short US equities (Einhorn — most expensive valuation)",
-      "Long gold (Dalio, Einhorn — deficit/currency hedge)",
-      "Long equities into year-end (Ackman x2 — hedge fund re-entry post-Dec 9 Fed)",
-      "Long SpaceX (Tepper — sovereign AI infrastructure bet)"
-    ],
-    "sell_side_trades": [
-      "Stay risk-off until Fed done/AI credit stress normalized/soft landing confirmed (Hartnett)",
-      "Short equities / reduce risk; long gold and bonds on disinflation (Rosenberg)",
-      "Long S&P 500 on dips; Nov 20 is support (Yardeni)",
-      "Long industrials, semiconductors, small-cap under-owned sectors (Mike Wilson)",
-      "Long gold; buy equity dips on financial repression onset (Napier)",
-      "Long Ethereum over Bitcoin for AI-era payments (Jordi Visser)"
-    ],
-    "dominant_themes": [
-      "Federal Reserve policy path: final hikes vs. pause — most consequential near-term variable",
-      "AI bull market durability vs. AI credit/valuation bust risk",
-      "Capital preservation vs. year-end rally: buy-side withdrawing while sell-side divided"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-11-09",
     "period_end": "2026-12-09",
     "entries_count": 137,
-    "buy_side_bullets": [
-      "Capital preservation mode as Fed reverses from cutting to hiking; near-zero or reduced equity exposure as commodities top and credit spreads widen. [Druckenmiller]",
-      "US deficit at 6.5% GDP risks 'economic heart attack'; 2026–2028 is the greatest risk window; 15% portfolio gold allocation as geopolitical 'capital war' escalates. [Dalio]",
-      "Bear market 'just starting' — US equities most expensive since Greenlight inception; Fed rate-cut bet backfired; rotating to European equities and gold. [Einhorn shift]",
-      "AI bull market has 1–2 more years but 30–35% correction risk on valuation reversion; hard assets and currency markets best opportunities. [Paul Tudor Jones]",
-      "Defense sector is the most compelling investment theme of 2026 as $50B precision weapons procurement bill structurally underfunds US vs. adversaries. [Kyle Bass]"
-    ],
-    "sell_side_bullets": [
-      "Three conditions for sustained equity rally remain unmet — Fed pivot, credit spread tightening, USD weakness; equity markets significantly underprice hard-landing risk. [Hartnett]",
-      "S&P 500 peaked Oct 6, 2026; bear market bounce thesis maintained; 2027 recession call intact, credit delinquencies and breadth divergence are warning signs. [Rosenberg]",
-      "Ice Age of structurally falling rates definitively over; fiscal dominance driving double-digit inflation — structural macro regime change is confirmed. [Edwards shift]",
-      "Credit card and auto loan delinquencies near Great Recession peak; AI bust could turn K-shaped economy into L-shaped one. [Berezin]",
-      "Stagflation 'Stage 3' — slower growth with persistently high yields; financial repression arriving 'with a bang' as US deficit could hit 8% of GDP. [Napier]"
-    ],
-    "whats_new": [
-      "Albert Edwards declared Ice Age thesis definitively over (May 2026) — arch-deflationist pivoting to double-digit inflation call",
-      "Druckenmiller moved to near-zero equity exposure by December — one of the most decisive risk-off positioning shifts from a major buy-side macro investor in years",
-      "Einhorn pivoted from rate-cut bet to 'bear market just starting' framing after Q3 macro book losses — philosophical shift not tactical",
-      "Jim Reid shifted Deutsche Bank's official view to three consecutive Fed hikes (Dec/Jan/Mar) after previously projecting a pause",
-      "Liz Ann Sonders flagged November payrolls contraction (first in months) as confirmation of labor market fragility beneath the 4.0% headline rate",
-      "Michael Burry made largest directional shift — moved to nearly fully long in late November after selling half of Nasdaq 100 put positions"
-    ],
-    "vs_market_buy": [
-      "More bearish on US equities: Druckenmiller (near-zero), Einhorn (most expensive ever), Dalio (depression risk) — all more cautious than current pricing implies",
-      "More bullish on gold and hard assets as reserve-currency and deficit hedge: Dalio, Einhorn, Tudor Jones, Bass — structurally overweight relative to typical institutional positioning",
-      "More bearish on long-duration bonds: Gundlach (next recession may break bond-as-hedge), Marks ($600B AI debt systemic risk) — positioning against typical defensive playbook"
-    ],
-    "vs_market_sell": [
-      "Rosenberg S&P 500 target ~5,500 is materially below current market levels — most bearish sell-side view",
-      "Edwards double-digit inflation thesis is well above market pricing and central bank projections — contrarian inflation call",
-      "Yardeni/Mike Wilson 2027 targets of 9,000/8,500 are the most bullish sell-side calls, implying 20–30% upside from December 2026 levels",
-      "Jim Reid forecasting three more Fed hikes is more hawkish than current market pricing implies"
-    ],
-    "buy_vs_sell_divergence": [
-      "Druckenmiller/Einhorn/Dalio (buy, bear case: recession/depression) vs. Yardeni/Wilson/Jordi Visser (sell, bull case: correction over, Roaring 2020s intact)",
-      "Bessent (buy, bullish: 3%+ GDP, 2% inflation, soft landing) vs. Rosenberg/Berezin (sell, bearish: 2027 recession, labor deterioration)",
-      "Gundlach (buy, bonds as inflation/recession risk — next downturn could break bond hedge) vs. Rosenberg (sell, long bonds on disinflation) — opposite bond trades",
-      "Burry (buy, shifted to nearly fully long in November) vs. Hartnett (sell, stay defensive, three conditions for rally not met)"
-    ],
-    "aligned": [
-      "Gold is the consensus hedge across both sides — Dalio, Einhorn, Tudor Jones (buy); Rosenberg, Napier, Edwards, Russell (sell) all advocate gold exposure",
-      "Federal Reserve hiking cycle is approaching its end — broad consensus for 1–2 more hikes before pause, though timeline differs",
-      "AI is the defining macro narrative of 2026 — reshaping earnings, credit, yields and capital allocation regardless of bull or bear stance",
-      "Fiscal deficit trajectory is a long-run structural risk flagged by both sides (Dalio, Marks on buy; Napier, Mauldin, Edwards on sell)",
-      "K-shaped economy: divergence between asset-owner prosperity and wage/consumer stress is a consistent cross-side observation"
-    ],
-    "buy_side_trades": [
-      "Short copper (Druckenmiller — commodities topping, capital preservation mode)",
-      "Short 30-year Treasury (Gundlach — next recession could break bond-as-hedge)",
-      "Long gold (Dalio 15% portfolio, Einhorn, Tudor Jones — reserve currency/deficit hedge)",
-      "Long European equities vs. short US equities (Einhorn — valuation divergence)",
-      "Long defense/precision weapons stocks (Kyle Bass — $50B procurement bill)",
-      "Long SpaceX (Tepper — sovereign AI infrastructure rotation out of AMD/Broadcom)",
-      "Long equities into year-end (Ackman — hedge fund re-entry after Dec 9 Fed)"
-    ],
-    "sell_side_trades": [
-      "Stay risk-off until three macro conditions align: Fed done, AI credit stress normalized, soft landing in view (Hartnett)",
-      "Short equities / reduce risk; long gold and long bonds on disinflation (Rosenberg)",
-      "Long S&P 500 on dips — Nov 20 lows as support, 2027 targets 9,000 (Yardeni) / 8,500 (Mike Wilson)",
-      "Long industrials, semiconductors, AI infrastructure; underweight AI hardware in H2 2027 (Mike Wilson, Bannister)",
-      "Long gold; buy equity dips on financial repression onset (Napier)",
-      "Long Ethereum over Bitcoin for AI-era payments (Jordi Visser)"
-    ],
-    "dominant_themes": [
-      "Federal Reserve policy path: hiking cycle end and what comes next — the central near-term variable for all asset classes",
-      "AI bull market vs. AI bust risk: capex durability, credit exposure, and valuation sustainability debated across all investors",
-      "Fiscal dominance and debt crisis: US deficit trajectory forcing choice between financial repression, inflation, or austerity"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
