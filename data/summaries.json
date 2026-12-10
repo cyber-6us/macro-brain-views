@@ -3,38 +3,16 @@
   "today": {
     "date": "2026-12-10",
     "entries_count": 2,
-    "buy_side_bullets": [
-      "Tactical long pivot confirmed but AI bubble thesis intact \u2014 portfolio fully long for first time in years [Burry]"
-    ],
-    "sell_side_bullets": [
-      "S&P 500 target 8,400 pushed to mid-2027 after Fed Dec 9 hike \u2014 rising yields compressing near-term valuations [Yardeni]",
-      "10-year Treasury could reach 5.5%+ \u2014 a new yield ceiling warning beyond prior 5.0-5.2% range [Yardeni]"
-    ],
-    "whats_new": [
-      "Burry shift: first fully-long portfolio stance in years, departure from pure AI bear positioning",
-      "Yardeni shift: 8,400 mid-2027 target acknowledges near-term yield headwind, moderating near-term bullishness"
-    ],
-    "vs_market_buy": [
-      "Burry's 'tactical long' contrasts with bearish AI consensus positioning from other buy-side managers"
-    ],
-    "vs_market_sell": [
-      "Yardeni remains bullish vs. Hartnett/Rosenberg recession bears, but acknowledges 5.5%+ yield scenario"
-    ],
-    "buy_vs_sell_divergence": [
-      "Burry (buy) tactically long while sell-side bears (Hartnett, Rosenberg, Berezin) warn of recession and further downside"
-    ],
-    "aligned": [
-      "Both acknowledge rising yield pressure as near-term headwind for equities"
-    ],
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
     "buy_side_trades": [],
-    "sell_side_trades": [
-      "Long S&P 500 on dips as earnings growth catches up [Yardeni]"
-    ],
-    "dominant_themes": [
-      "AI bubble vs. tactical positioning",
-      "Yield ceiling risk (10yr 5.5%+)",
-      "Post-Fed-hike equity re-entry"
-    ],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
@@ -42,137 +20,34 @@
     "period_start": "2026-12-03",
     "period_end": "2026-12-10",
     "entries_count": 29,
-    "buy_side_bullets": [
-      "Neutral/zero equity exposure, short copper \u2014 capital preservation mode ahead of likely 2027 slowdown [Druckenmiller]",
-      "Economic 'heart attack' risk in 2026-2028; US deficit must be cut from 6.5% to 3% GDP [Dalio]",
-      "$600B AI-related debt issuance creates correlated systemic risk across tech stocks, loans, and IG bonds [Marks]",
-      "Fed hike further mistake \u2014 3% inflation acceptable; year-end equity bull run from deleveraged hedge funds re-entering [Ackman]",
-      "SpaceX now top holding; pivoting from semiconductor foundry to space/AI infrastructure [Tepper]",
-      "Bearish US equities \u2014 most expensive since inception; macro book losses offset all 2026 gains; gold and inflation longs [Einhorn]",
-      "Tactical long portfolio first time in years \u2014 but AI bubble thesis intact [Burry]"
-    ],
-    "sell_side_bullets": [
-      "Stocks significantly underprice hard-landing risk \u2014 no capitulation yet; $96.3B MM inflows week of Dec 2 [Hartnett]",
-      "S&P 500 peaked Oct 6; current rally a bear market bounce; S&P target 5,500 and 2027 recession call sustained [Rosenberg]",
-      "Ice Age of disinflation definitively over \u2014 double-digit inflation in the offing via fiscal dominance [Edwards]",
-      "Stage 3 of Shock of '26: stagflation \u2014 slower growth plus persistently high yields; financial repression imminent [Napier]",
-      "Credit card and auto loan delinquencies near Great Recession peak \u2014 consumer stress real and intensifying [Berezin]",
-      "December correction over; S&P 500 target 8,700; quality cyclicals and AI infrastructure preferred [Wilson]",
-      "S&P 500 target 8,400 by mid-2027; 10yr yield could hit 5.5%+ \u2014 near-term headwind, long-run bull case intact [Yardeni]",
-      "Three 25bp Fed hikes ahead: Dec 2026, Jan 2027, Mar 2027 \u2014 global GDP 3.5% in 2027, 'feels like 1999 meets 1990' [Reid]"
-    ],
-    "whats_new": [
-      "Druckenmiller shift: moved from modest net short to fully neutral ('taking a break from stocks')",
-      "Einhorn shift: acknowledged macro book losses in Q3 have offset full 2026 gains \u2014 first meaningful drawdown",
-      "Edwards shift: declared Ice Age over \u2014 a historic abandonment of his 25-year deflation thesis",
-      "Burry shift: tactical long portfolio for first time in years",
-      "Yardeni evolving: 8,400 mid-2027 target acknowledges yield headwinds in revised near-term framing"
-    ],
-    "vs_market_buy": [
-      "Dalio/Marks systemic risk warnings contrast with market's AI-driven multiple expansion",
-      "Druckenmiller neutral while market consensus still positioned long equities"
-    ],
-    "vs_market_sell": [
-      "Rosenberg/Hartnett recession calls diverge sharply from Wilson/Yardeni bullish base cases",
-      "Edwards' inflation thesis (double digits) contradicts Fed's near-term 2% goal and market pricing"
-    ],
-    "buy_vs_sell_divergence": [
-      "Ackman (buy) expects year-end equity rally vs. Hartnett/Rosenberg (sell) warning stocks underprice recession",
-      "Bessent (buy) projects 3%+ GDP growth vs. Berezin/Napier (sell) calling stagflation and consumer stress",
-      "Tudor Jones (buy) still sees 1-2 more years of AI bull market vs. Edwards (sell) calling for major inflation regime shift"
-    ],
-    "aligned": [
-      "Rising 10-year yields (4.7-5.2% range) are a headwind for equity multiples \u2014 consensus across buy and sell side",
-      "Fed rate hike path uncertain: both sides debate whether December hike was last or precursor to more",
-      "AI concentration risk acknowledged on both sides \u2014 debate is magnitude, not existence"
-    ],
-    "buy_side_trades": [
-      "Short copper [Druckenmiller]",
-      "Long SpaceX/space infrastructure [Tepper]",
-      "Long gold and long-duration inflation swaps [Einhorn]",
-      "Long SK hynix (Korean memory), Iridium satellite [Tudor Jones]"
-    ],
-    "sell_side_trades": [
-      "Long quality cyclicals: industrials, semiconductors, AI infrastructure [Wilson]",
-      "Long gold, value and capex stocks, commercial banks [Napier]",
-      "Long S&P 500 dips as earnings catch up [Yardeni]"
-    ],
-    "dominant_themes": [
-      "Fed rate path and 10yr yield trajectory",
-      "AI bubble vs. productivity boom divergence",
-      "US recession vs. soft-landing debate"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-11-10",
     "period_end": "2026-12-10",
     "entries_count": 139,
-    "buy_side_bullets": [
-      "Capital preservation now primary goal \u2014 neutral equities, short copper; 2027 economic disappointment risk elevated [Druckenmiller]",
-      "Debt crisis 'heart attack' risk intensifying \u2014 2026-2028 greatest risk window; non-US diversification imperative [Dalio]",
-      "Fed rate hike path is policy error; 3% inflation acceptable; tactical year-end equity rally expected [Ackman]",
-      "US equities most expensive since inception \u2014 macro book losses exceed 2026 gains; gold and inflation longs retained [Einhorn]",
-      "AI bubble thesis intact \u2014 Palantir, Nvidia puts were structurally correct; now tactically long for first time in years [Burry]",
-      "AI-related debt issuance $600B creates systemic correlated risk; tech debt, IG bonds exposed to same AI compute demand [Marks]",
-      "SpaceX top holding; rotating from semiconductor foundry to space/AI infrastructure; AI bull 1-2 more years [Tepper/Tudor Jones]"
-    ],
-    "sell_side_bullets": [
-      "Stocks severely underprice recession risk; no capitulation; MM inflows surging \u2014 bearish until Fed pivot [Hartnett]",
-      "S&P 500 peaked Oct 6; bear market bounce; consumer delinquencies near GFC peak; 2027 recession base case [Rosenberg/Berezin]",
-      "Ice Age of falling yields definitively over \u2014 fiscal dominance creates double-digit inflation threat [Edwards]",
-      "Stagflation Stage 3 (slower growth + high yields) underway; financial repression via government bank control imminent [Napier]",
-      "AI investment boom peak approaching \u2014 cracks in thesis; risks shift from inflation to growth deceleration [Slok]",
-      "December correction over; buy quality cyclicals; S&P 500 target 8,700; Fed as sole risk to bull case [Wilson]",
-      "Global GDP 2.7-2.8% in 2027; 3 more 25bp Fed hikes ahead; 'feels like 1999 meets 1990' [Reid/Hatzius]"
-    ],
-    "whats_new": [
-      "Druckenmiller shift: fully neutral from modest net short \u2014 most defensive stance since 2020",
-      "Edwards shift: declared Ice Age officially over after 25+ year deflation thesis \u2014 now inflationary secular regime",
-      "Burry shift: tactical long portfolio for first time in years, contradicting consistent AI bear positioning",
-      "Yardeni evolving: 8,400 target pushed to mid-2027 amid yield headwinds \u2014 moderating near-term bullishness",
-      "Napier evolving: moved from financial repression prediction to 'Stage 3 Shock of 26' stagflation framing"
-    ],
-    "vs_market_buy": [
-      "Dalio/Einhorn valuation warnings vs. market's continued multiple expansion in AI-adjacent names",
-      "Druckenmiller neutral contrasts with consensus equity positioning",
-      "Tudor Jones' 30-35% correction risk vs. market's bullish base case"
-    ],
-    "vs_market_sell": [
-      "Hartnett/Rosenberg/Berezin recession warnings vs. Goldman/Wilson/Yardeni soft-landing consensus",
-      "Edwards double-digit inflation call sharply at odds with 2-3% market inflation pricing",
-      "Napier financial repression timing (imminent) vs. market treating it as long-run risk"
-    ],
-    "buy_vs_sell_divergence": [
-      "Ackman/Tepper/Bessent (buy) bullish on AI-driven growth vs. Hartnett/Rosenberg/Berezin (sell) flagging recession risk",
-      "Dalio/Marks (buy) warn of systemic risk vs. Wilson/Hatzius (sell) projecting orderly GDP deceleration",
-      "Tudor Jones (buy) sees 1-2 more AI bull years vs. Slok (sell) sees cracks developing in AI investment thesis"
-    ],
-    "aligned": [
-      "10-year Treasury yield trajectory (4.7-5.5% range) is the pivotal macro variable \u2014 consensus across both sides",
-      "AI concentration risk in equities is real \u2014 debate is timing and magnitude of correction, not existence",
-      "K-shaped economy deepening: housing, education, healthcare diverging from services/AI sectors [Mauldin, Sonders]"
-    ],
-    "buy_side_trades": [
-      "Short copper [Druckenmiller]",
-      "Long SpaceX/space infrastructure, long SK hynix, Iridium [Tepper, Tudor Jones]",
-      "Long gold and long-duration inflation swaps [Einhorn]",
-      "Long US growth, deregulation beneficiaries [Bessent]"
-    ],
-    "sell_side_trades": [
-      "Long quality cyclicals: industrials, semis, AI infrastructure [Wilson]",
-      "Long gold, value stocks, capex stocks, commercial banks [Napier]",
-      "Short US defensive stocks on stretched valuations [Wilson]",
-      "Long S&P 500 on dips toward 8,000-8,100 [Yardeni]",
-      "Short long-duration bonds; long commodities as hedge [Hartnett]"
-    ],
-    "dominant_themes": [
-      "AI bubble vs. productivity boom divergence",
-      "US recession vs. soft-landing divergence",
-      "10yr yield trajectory as macro pivot variable"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
