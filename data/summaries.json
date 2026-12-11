@@ -4,158 +4,50 @@
     "date": "2026-12-11",
     "entries_count": 1,
     "buy_side_bullets": [],
-    "sell_side_bullets": [
-      "2027 US recession imminent as AI capex and fiscal stimulus peak simultaneously \u2014 Fed forced into deep rate cuts. [Rosenberg]"
-    ],
-    "whats_new": [
-      "Rosenberg sharpens recession timeline to 2027, explicitly adding AI capex peak as new co-trigger alongside fiscal rolloff [Rosenberg evolving]"
-    ],
+    "sell_side_bullets": [],
+    "whats_new": [],
     "vs_market_buy": [],
-    "vs_market_sell": [
-      "Rosenberg's 2027 recession scenario materially more severe than consensus \u2014 bond markets deeply under-pricing coming Fed pivot"
-    ],
+    "vs_market_sell": [],
     "buy_vs_sell_divergence": [],
     "aligned": [],
     "buy_side_trades": [],
-    "sell_side_trades": [
-      "Long US Treasuries as 2027 Fed rate-cut play. [Rosenberg]",
-      "Underweight US equities heading into 2027. [Rosenberg]"
-    ],
-    "dominant_themes": [
-      "AI capex cycle peak as 2027 recession catalyst",
-      "Fed forced rate cuts in 2027",
-      "Fiscal stimulus rolloff compounding economic slowdown"
-    ],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "bearish"
+    "sell_side_sentiment": "mixed"
   },
   "week": {
     "period_start": "2026-12-04",
     "period_end": "2026-12-11",
     "entries_count": 28,
-    "buy_side_bullets": [
-      "Taking break from all equity exposure \u2014 no net long or short; macro uncertainty at 15-year high. [Druckenmiller]",
-      "US faces 'economic heart attack' driven by $40.6 trillion debt \u2014 gold and hard assets the core long-term hedge. [Dalio]",
-      "Fed tightening is a policy mistake \u2014 further hikes risk triggering bond selloff and hard landing; short long bonds. [Gundlach]",
-      "Year-end bull run in stocks: hedge fund leverage washout complete, earnings resilient, December Fed clarifies policy path. [Ackman shift, Tepper]",
-      "AI names face selective risk \u2014 Microsoft ranked strong (2nd), Nvidia weak (44th), Palantir lowest (55th) in first annual stock ranking. [Burry]"
-    ],
-    "sell_side_bullets": [
-      "Stocks significantly underprice recession risk \u2014 $96bn into money markets; credit capitulating but equity capitulation absent. [Hartnett]",
-      "75bp Fed hike cycle extending into 2027; US growth holds at 2.3% but global inflation remains persistent. [Reid, Hatzius]",
-      "2027 US recession expected to be very significant \u2014 AI capex and fiscal stimulus peaking together, Fed forced into deep cuts. [Rosenberg]",
-      "December 9 Fed hike confirmed \u2014 10-year could reach 5.5%; S&P 8,400 target pushed to mid-2027 from year-end 2026. [Yardeni shift]",
-      "Credit cycle turning: auto and credit-card delinquencies approaching GFC levels \u2014 elevated recession probability. [Berezin, Sonders]"
-    ],
-    "whats_new": [
-      "Druckenmiller exits all long equity positions \u2014 zero-gross-exposure stance unprecedented in Duquesne history [Druckenmiller shift]",
-      "Rosenberg adds AI capex peak as new 2027 recession trigger beyond prior fiscal-only framing [Rosenberg evolving]",
-      "Ackman reverses from Fed critic to year-end rally caller after December 9 hike \u2014 'uncertainty removed' catalyst [Ackman shift]",
-      "Yardeni drops 50bp hike call and extends 8,400 S&P target to mid-2027 following December decision [Yardeni shift]"
-    ],
-    "vs_market_buy": [
-      "Druckenmiller's zero gross exposure runs counter to seasonally bullish Q4 market positioning",
-      "Dalio and Gundlach more bearish on US macro than consensus \u2014 consensus still expects 2027 soft landing"
-    ],
-    "vs_market_sell": [
-      "Rosenberg sees 2027 recession far more severe and Fed cuts far deeper than consensus forecasts",
-      "Hartnett sees no capitulation signal despite $96bn money-market inflow \u2014 market not at washout yet",
-      "Wilson and Visser diverge from bearish sell-side majority \u2014 calling bottom confirmed and next equity leg up"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy-side majority (Druckenmiller, Dalio, Gundlach) bearish vs. sell-side bulls (Wilson, Visser, Yardeni) calling next leg up",
-      "Tepper and Ackman bullish on year-end rally vs. Hartnett's 'no capitulation yet' recession warning",
-      "On bonds: Gundlach short long-dated Treasuries, Rosenberg long Treasuries \u2014 diametrically opposed rate views"
-    ],
-    "aligned": [
-      "Federal Reserve policy path is the central risk \u2014 both sides warn December hike could be a mistake or catalytic event",
-      "AI investment cycle is the key swing factor for 2027 \u2014 sustainability debate intensifying",
-      "Bond market stress is real \u2014 10-year near 5% cited as headwind across both buy and sell side"
-    ],
-    "buy_side_trades": [
-      "Short long-dated US Treasuries. [Gundlach]",
-      "Long SpaceX, Micron, AI infrastructure names. [Tepper]",
-      "Gold as core fiscal hedge. [Dalio]",
-      "Long S&P 500 for year-end rally. [Ackman]"
-    ],
-    "sell_side_trades": [
-      "Long US Treasuries as 2027 Fed rate-cut play. [Rosenberg]",
-      "Long commodities as inflation hedge \u2014 'Anything but bonds.' [Hartnett]",
-      "Long S&P 500 on dips; add cyclicals. [Wilson, Visser]",
-      "S&P 500 targets 7,900 to 9,000 by end-2027. [Yardeni, Bannister]"
-    ],
-    "dominant_themes": [
-      "Federal Reserve December hike confirmed \u2014 2027 path and policy error risk now the focus",
-      "AI investment cycle inflection: peak approaching (bears) vs. acceleration continuing (bulls)",
-      "2027 recession probability rising \u2014 credit stress and dual stimulus rolloff converging"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-11-11",
     "period_end": "2026-12-11",
     "entries_count": 138,
-    "buy_side_bullets": [
-      "Equities at or near bubble levels \u2014 multiple senior macro investors reducing to minimal exposure ahead of 2027 risk. [Druckenmiller, Einhorn, Dalio]",
-      "Structural US debt crisis building \u2014 $40.6 trillion national debt is an 'economic heart attack' waiting to happen within two years. [Dalio]",
-      "Fed tightening is a policy mistake \u2014 real rates already restrictive; risk of engineering unnecessary recession to hit 2% target. [Gundlach, Ackman]",
-      "AI names face peak-multiple risk as competition intensifies and ROI remains unproven \u2014 selective shorts materializing. [Burry evolving, Einhorn]",
-      "Gold and hard assets are the core multi-year macro hedge as fiscal dominance erodes bond purchasing power. [Dalio, Bass]"
-    ],
-    "sell_side_bullets": [
-      "Recession probability elevated and rising \u2014 credit card/auto delinquencies near GFC levels, labor demand softening, consumer stretched. [Berezin, Sonders, Hartnett]",
-      "AI cycle at inflection point \u2014 structural productivity bull case (Wilson, Visser, Yardeni) vs. peak-capex-risk-recession case (Rosenberg, Hartnett) is the defining macro debate.",
-      "Financial repression 2.0 underway \u2014 governments engineering negative real rates to manage debt; real assets structurally favored over nominal bonds. [Napier]",
-      "Fed hiking 75bp into 2027 \u2014 sticky services inflation prevents easing despite growing credit stress. [Reid, Hatzius]",
-      "Albert Edwards abandons Ice Age deflation thesis after 30 years \u2014 now warning of entrenched inflation. [Edwards shift]"
-    ],
-    "whats_new": [
-      "Albert Edwards officially abandons Ice Age deflation thesis \u2014 30-year framework scrapped, now warning of persistent inflation [Edwards shift]",
-      "Druckenmiller announces complete equity exit \u2014 zero gross exposure unprecedented in Duquesne history [Druckenmiller shift]",
-      "Torsten Slok pivots from stagflation framing to 'Fed policy mistake' \u2014 sees over-tightening as the primary risk [Slok evolving]",
-      "Rosenberg adds AI capex peak as new co-trigger for 2027 recession \u2014 sharpens and hardens prior fiscal/labor arguments [Rosenberg evolving]"
-    ],
-    "vs_market_buy": [
-      "Dalio and Druckenmiller at zero/minimal equity exposure vs. typical institutional long-only positioning \u2014 most extreme buy-side bearishness of the year",
-      "Gundlach betting on hikes when market recently priced cuts \u2014 most contrarian rates call on the Street"
-    ],
-    "vs_market_sell": [
-      "Rosenberg forecasts more severe 2027 recession and materially larger Fed rate cuts than Wall Street consensus",
-      "Napier projects decade of financial repression \u2014 consensus still expects normal monetary policy normalization within 2-3 years",
-      "Wilson and Yardeni project S&P 500 at 8,400-9,000 by mid-to-late 2027 \u2014 most bullish sell-side outlooks"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy-side bears (Druckenmiller, Dalio, Einhorn) exiting equities; sell-side bulls (Wilson, Visser, Yardeni) calling next leg up \u2014 irreconcilable near-term directional views",
-      "On AI: buy-side skeptical of unproven ROI (Burry, Einhorn, Marks); sell-side split between AI-structural-bull (Wilson, Visser) and AI-peak-risk (Hartnett, Rosenberg)",
-      "On Fed policy: buy-side wants pause or cuts (Ackman, Gundlach, Bessent); sell-side projects hikes extending into 2027 (Reid, Slok, Hatzius)"
-    ],
-    "aligned": [
-      "Bond market stress is real \u2014 10-year yields near 5% are acknowledged as a valuation headwind by both buy and sell side",
-      "AI investment is the defining economic driver of this cycle \u2014 disagreement is on sustainability, not importance",
-      "K-shaped economy / bifurcated consumer is a persistent structural condition reducing recession resilience [Mauldin, Sonders, Hartnett, Dalio]",
-      "December Fed hike confirmed \u2014 both sides now focused on 2027 path as the central policy question"
-    ],
-    "buy_side_trades": [
-      "Short long-dated US Treasuries. [Gundlach]",
-      "Long gold as fiscal/inflation hedge. [Dalio, Bass]",
-      "Long SpaceX, Micron, AI infrastructure. [Tepper]",
-      "Long S&P year-end rally. [Ackman]",
-      "Long oil. [Tudor Jones]"
-    ],
-    "sell_side_trades": [
-      "Long US Treasuries as 2027 Fed rate-cut play. [Rosenberg]",
-      "Long commodities as inflation hedge \u2014 'next year's hottest trade.' [Hartnett]",
-      "Long S&P 500 on dips; add cyclicals and AI names. [Wilson, Visser, Yardeni]",
-      "Real assets over nominal bonds for multi-year hold. [Napier]",
-      "Defensive positioning: healthcare, gold, software as recession hedge. [Bannister, Sonders]"
-    ],
-    "dominant_themes": [
-      "AI investment cycle inflection \u2014 peak approaching vs. continued acceleration: the central macro debate of late 2026",
-      "Federal Reserve policy path \u2014 December hike confirmed, 2027 course deeply uncertain, policy error risk elevated",
-      "2027 recession risk building \u2014 credit stress signals, labor market softening, and dual fiscal/AI stimulus rolloff converging"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
