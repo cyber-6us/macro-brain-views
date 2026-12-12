@@ -1,188 +1,53 @@
 {
   "generated_at": "2026-12-12",
   "today": {
+    "date": "2026-12-12",
     "entries_count": 7,
-    "buy_side_bullets": [
-      "Fully neutral equities \u2014 capital preservation mode; short copper and bonds. [Druckenmiller]",
-      "Year-end equity rally expected post-Dec 9 Fed hike as deleveraged hedge funds return as buyers; valuations 'pretty cheap.' [Ackman]",
-      "Fed rate-cut macro bet was wrong \u2014 reduced by third; still sees market over-pricing hike path. [Einhorn shift]"
-    ],
-    "sell_side_bullets": [
-      "Fed repeating ECB's 2011 mistake \u2014 hiking into AI capex boom that itself reduces inflation; peak data-center growth may be behind us. [Slok]",
-      "$96.3B into money markets in one week; no capitulation signal yet \u2014 recession risk underpriced, not at contrarian buy levels. [Hartnett]",
-      "DB calls 75bp Fed hike cycle (Dec/Jan/Mar); Euro area growth only 0.5% in 2027 vs US at 2.3% \u2014 severe divergence. [Jim Reid]",
-      "Raised S&P target to 8,700 (+15%); December Fed dip is entry point; new cyclical bull market began November. [Mike Wilson]"
-    ],
-    "whats_new": [
-      "Druckenmiller shifts to neutral equities \u2014 first fully defensive posture publicly disclosed in 2026 cycle.",
-      "Ackman pivots to bullish year-end view, calling equities cheap and flagging Dec 9 Fed as a catalyst.",
-      "Slok explicitly compares current Fed policy to ECB's 2011 rate hike error \u2014 a sharper critique than prior months."
-    ],
-    "vs_market_buy": [
-      "Ackman bullish on year-end equities while consensus fears further Fed tightening drag.",
-      "Druckenmiller short copper against market's AI-demand-driven copper bull case."
-    ],
-    "vs_market_sell": [
-      "Slok argues Fed is hiking into a supply-side boom \u2014 contrarian to market view that hikes are warranted by demand-side inflation."
-    ],
-    "buy_vs_sell_divergence": [
-      "Equities year-end: Bill Ackman bullish on equities into year-end vs Torsten Slok, Michael Hartnett warning recession is underpriced.",
-      "Fed path: Sell-side (Jim Reid, Torsten Slok) expect continued hikes damaging growth; buy-side Ackman sees hike as clearing event for rally."
-    ],
-    "aligned": [
-      "AI capex cycle is at or near peak \u2014 consensus across buy and sell side. [Stan Druckenmiller, David Einhorn, Jim Reid]"
-    ],
-    "buy_side_trades": [
-      "Short copper [Stan Druckenmiller]",
-      "Short bonds [Stan Druckenmiller]",
-      "Long equities into year-end after Dec 9 Fed decision [Bill Ackman]",
-      "Residual long duration / rate-cut trade (reduced) [David Einhorn]"
-    ],
-    "sell_side_trades": [
-      "Long S&P 500 on December Fed dip [Mike Wilson]",
-      "Long cyclicals / industrials within US equities [Mike Wilson]"
-    ],
-    "dominant_themes": [
-      "Fed rate-hike cycle continuity vs. AI-capex supply-side case for pause",
-      "AI capex cycle peak: when does the data center build-out plateau?",
-      "2027 recession risk: buy-side neutral/defensive vs. sell-side recession calls"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish",
-    "date": "2026-12-12"
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   },
   "week": {
-    "entries_count": 30,
-    "buy_side_bullets": [
-      "Fully neutral equities \u2014 capital preservation mode; short copper and bonds. [Druckenmiller]",
-      "Year-end equity rally expected post-Dec 9 Fed hike as deleveraged hedge funds return as buyers; valuations 'pretty cheap.' [Ackman]",
-      "Fed rate-cut macro bet was wrong \u2014 reduced by third; still sees market over-pricing hike path. [Einhorn shift]",
-      "Exited AMD/Broadcom; SpaceX now top-5 holding at $557M \u2014 rotating to sovereign AI infrastructure. [Tepper]",
-      "Cut Microsoft 93.9%; opened SK hynix and Iridium positions; large IWM puts held as macro tail hedge. [Tudor Jones]"
-    ],
-    "sell_side_bullets": [
-      "'Very significant' US recession expected in 2027 as AI capex and fiscal impulse both peak simultaneously; Fed forced to cut sharply. [Rosenberg]",
-      "Fed repeating ECB's 2011 mistake \u2014 hiking into AI capex boom that itself reduces inflation; peak data-center growth may be behind us. [Slok]",
-      "$96.3B into money markets in one week; no capitulation signal yet \u2014 recession risk underpriced, not at contrarian buy levels. [Hartnett]",
-      "DB calls 75bp Fed hike cycle (Dec/Jan/Mar); Euro area growth only 0.5% in 2027 vs US at 2.3% \u2014 severe divergence. [Jim Reid]",
-      "Raised S&P target to 8,700 (+15%); December Fed dip is entry point; new cyclical bull market began November. [Mike Wilson]"
-    ],
-    "whats_new": [
-      "Druckenmiller shifts to neutral equities \u2014 first fully defensive posture publicly disclosed in 2026 cycle.",
-      "Ackman pivots to bullish year-end view, calling equities cheap and flagging Dec 9 Fed as a catalyst.",
-      "Slok explicitly compares current Fed policy to ECB's 2011 rate hike error \u2014 a sharper critique than prior months."
-    ],
-    "vs_market_buy": [
-      "Ackman bullish on year-end equities while consensus fears further Fed tightening drag.",
-      "Druckenmiller short copper against market's AI-demand-driven copper bull case."
-    ],
-    "vs_market_sell": [
-      "Slok argues Fed is hiking into a supply-side boom \u2014 contrarian to market view that hikes are warranted by demand-side inflation.",
-      "Rosenberg sees 2027 recession as most underpriced risk on Wall Street \u2014 far more severe than consensus 'soft landing' view."
-    ],
-    "buy_vs_sell_divergence": [
-      "Equities year-end: Scott Bessent, Bill Ackman bullish on equities into year-end vs Michael Hartnett, Liz Ann Sonders warning recession is underpriced.",
-      "Fed path: Sell-side (Torsten Slok, Jim Reid, Torsten Slok) expect continued hikes damaging growth; buy-side Ackman sees hike as clearing event for rally."
-    ],
-    "aligned": [
-      "AI capex cycle is at or near peak \u2014 consensus across buy and sell side. [Stan Druckenmiller, Howard Marks, Jeffrey Gundlach]",
-      "Higher-for-longer rates / yield headwinds are a shared concern. [Stan Druckenmiller, Howard Marks, Jeffrey Gundlach]"
-    ],
-    "buy_side_trades": [
-      "Short copper [Stan Druckenmiller]",
-      "Long USD (small) [Stan Druckenmiller]",
-      "Long gold [Ray Dalio]",
-      "Short 30-year Treasury [Jeffrey Gundlach]",
-      "Long BBB-rated short-duration bonds [Jeffrey Gundlach]",
-      "Long equities into year-end [Bill Ackman]",
-      "Long SpaceX (SPCX) [David Tepper]",
-      "Long Micron [David Tepper]"
-    ],
-    "sell_side_trades": [
-      "Stay risk-off until three macro conditions align (Fed done, AI credit stress normalized, soft landing in view) [Michael Hartnett]",
-      "Favor slow-cycle beneficiaries if Fed signals pace moderation post-December hike [Liz Ann Sonders]",
-      "Cautious on broad equity exposure if AI spending weakens; productivity gains support profits but not breadth [Liz Ann Sonders]",
-      "Hold cash/short-duration as rates plateau at current levels [Torsten Slok]",
-      "Long S&P 500 on dip; Nov 20 low is support [Ed Yardeni]",
-      "Long consumer-related stocks and software (H1 2027) [Barry Bannister]",
-      "Underweight AI hardware / semiconductors [Barry Bannister]",
-      "Long industrials [Mike Wilson]"
-    ],
-    "dominant_themes": [
-      "Fed rate-hike cycle continuity vs. AI-capex supply-side case for pause",
-      "AI capex cycle peak: when does the data center build-out plateau?",
-      "2027 recession risk: buy-side neutral/defensive vs. sell-side recession calls"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish",
     "period_start": "2026-12-05",
-    "period_end": "2026-12-12"
+    "period_end": "2026-12-12",
+    "entries_count": 30,
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   },
   "month": {
-    "entries_count": 142,
-    "buy_side_bullets": [
-      "Fully neutral equities \u2014 capital preservation mode; short copper and bonds. [Druckenmiller]",
-      "Year-end equity rally expected post-Dec 9 Fed hike as deleveraged hedge funds return as buyers; valuations 'pretty cheap.' [Ackman]",
-      "Fed rate-cut macro bet was wrong \u2014 reduced by third; still sees market over-pricing hike path. [Einhorn shift]",
-      "Exited AMD/Broadcom; SpaceX now top-5 holding at $557M \u2014 rotating to sovereign AI infrastructure. [Tepper]",
-      "Cut Microsoft 93.9%; opened SK hynix and Iridium positions; large IWM puts held as macro tail hedge. [Tudor Jones]"
-    ],
-    "sell_side_bullets": [
-      "'Very significant' US recession expected in 2027 as AI capex and fiscal impulse both peak simultaneously; Fed forced to cut sharply. [Rosenberg]",
-      "Fed repeating ECB's 2011 mistake \u2014 hiking into AI capex boom that itself reduces inflation; peak data-center growth may be behind us. [Slok]",
-      "$96.3B into money markets in one week; no capitulation signal yet \u2014 recession risk underpriced, not at contrarian buy levels. [Hartnett]",
-      "DB calls 75bp Fed hike cycle (Dec/Jan/Mar); Euro area growth only 0.5% in 2027 vs US at 2.3% \u2014 severe divergence. [Jim Reid]",
-      "Raised S&P target to 8,700 (+15%); December Fed dip is entry point; new cyclical bull market began November. [Mike Wilson]"
-    ],
-    "whats_new": [
-      "Druckenmiller shifts to neutral equities \u2014 first fully defensive posture publicly disclosed in 2026 cycle.",
-      "Ackman pivots to bullish year-end view, calling equities cheap and flagging Dec 9 Fed as a catalyst.",
-      "Slok explicitly compares current Fed policy to ECB's 2011 rate hike error \u2014 a sharper critique than prior months."
-    ],
-    "vs_market_buy": [
-      "Ackman bullish on year-end equities while consensus fears further Fed tightening drag.",
-      "Druckenmiller short copper against market's AI-demand-driven copper bull case."
-    ],
-    "vs_market_sell": [
-      "Slok argues Fed is hiking into a supply-side boom \u2014 contrarian to market view that hikes are warranted by demand-side inflation.",
-      "Rosenberg sees 2027 recession as most underpriced risk on Wall Street \u2014 far more severe than consensus 'soft landing' view."
-    ],
-    "buy_vs_sell_divergence": [
-      "Equities year-end: Scott Bessent, David Tepper bullish on equities into year-end vs David Rosenberg, Jim Reid warning recession is underpriced.",
-      "Fed path: Sell-side (Jim Reid, Torsten Slok, Jim Reid, Torsten Slok, Jim Reid, Torsten Slok, Jim Reid, Torsten Slok, Torsten Slok, Jim Reid, Torsten Slok, Jim Reid, Torsten Slok, Jim Reid, Torsten Slok) expect continued hikes damaging growth; buy-side Ackman sees hike as clearing event for rally."
-    ],
-    "aligned": [
-      "AI capex cycle is at or near peak \u2014 consensus across buy and sell side. [George Soros, Howard Marks, Alan Howard]",
-      "Higher-for-longer rates / yield headwinds are a shared concern. [Howard Marks, Alan Howard, Stan Druckenmiller]"
-    ],
-    "buy_side_trades": [
-      "Long utilities as defensive rotation in stagflationary environment [George Soros]",
-      "Maintain elevated put overlay \u2014 downside protection not yet removed [George Soros]",
-      "Underweight consumer discretionary given real wage erosion [George Soros]",
-      "Selective in AI-related investments \u2014 valuation discipline required despite transformational potential [Howard Marks]",
-      "Recalibrate return expectations downward in an era of financial repression and high debt [Howard Marks]",
-      "Private credit remains more attractive than public bonds but selectivity critical [Howard Marks]",
-      "Long digital assets as part of strategic firm pivot \u2014 increasing allocation [Alan Howard]",
-      "Macro rates and sovereign credit as core PM capacity expansion area [Alan Howard]"
-    ],
-    "sell_side_trades": [
-      "Long US Treasuries as 2027 recession hedge [David Rosenberg]",
-      "Short or underweight S&P 500 mega-cap concentration names [David Rosenberg]",
-      "Long defensive sectors: utilities, healthcare, consumer staples [David Rosenberg]",
-      "Short 10-year US Treasury \u2014 fiscal risk premium expanding, higher-for-longer locked in [Jim Reid]",
-      "Cautious on US equities \u2014 multiple compression risk from rate and fiscal pressure [Jim Reid]",
-      "Watch for AI capex to earnings gap closing as the key inflection trigger [Jim Reid]",
-      "Long energy infrastructure and electrical grid build-out stocks \u2014 Physical World Upgrade beneficiaries [Jordi Visser]",
-      "Long crypto/bitcoin as AI agents create genuine utility demand for programmable money [Jordi Visser]"
-    ],
-    "dominant_themes": [
-      "Fed rate-hike cycle continuity vs. AI-capex supply-side case for pause",
-      "AI capex cycle peak: when does the data center build-out plateau?",
-      "2027 recession risk: buy-side neutral/defensive vs. sell-side recession calls"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish",
     "period_start": "2026-11-12",
-    "period_end": "2026-12-12"
+    "period_end": "2026-12-12",
+    "entries_count": 142,
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   }
 }
