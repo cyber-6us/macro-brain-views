@@ -1,53 +1,154 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "today": {
-    "date": "2026-12-12",
-    "entries_count": 7,
+    "date": "2026-12-13",
+    "entries_count": 3,
     "buy_side_bullets": [],
-    "sell_side_bullets": [],
+    "sell_side_bullets": [
+      "December 9 Fed hike confirmed at 25bp (4.0%-4.25%); one more hike expected in March 2027 \u2014 then cycle ends [Hatzius]",
+      "S&P could rally 35% in 2027 on 1994-analog logic \u2014 but Edwards says this would be a blow-off top, not a durable recovery [Edwards]",
+      "December 9 Fed 25bp hike = 'pivot': tone was less hawkish than feared, triggering pain trade for under-positioned hedge funds [Visser]"
+    ],
     "whats_new": [],
     "vs_market_buy": [],
     "vs_market_sell": [],
     "buy_vs_sell_divergence": [],
     "aligned": [],
     "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "sell_side_trades": [
+      "Duration extension opportunity as final hike approaches \u2014 rates near terminal",
+      "Avoid deep cyclicals; prefer quality growth as labor market softens gradually",
+      "Fade any 2027 AI-driven equity rally \u2014 use it as a blow-off exit opportunity",
+      "Long inflation protection: fiscal dominance keeps structurally elevated inflation in medium term",
+      "Long AI mega-cap tech (Nvidia, Microsoft, etc.) \u2014 pivot removes the main headwind"
+    ],
+    "dominant_themes": [
+      "Fed rate cycle near terminal: December hike delivered, March 2027 hike likely last",
+      "Equity market split: AI/tech bulls expect pain trade rally vs. macro bears on valuation/debt concerns",
+      "AI investment cycle: mega-capex boom driving data center construction, yield elevation, and market concentration"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "week": {
-    "period_start": "2026-12-05",
-    "period_end": "2026-12-12",
-    "entries_count": 30,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "period_start": "2026-12-06",
+    "period_end": "2026-12-13",
+    "entries_count": 31,
+    "buy_side_bullets": [
+      "Fully neutral equities \u2014 neither long nor short at family office Duquesne; capital preservation now priority [Druckenmiller evolving]",
+      "Fed to hike 25bp Dec 9 to 4.0%-4.25% range; Warsh tone will be dovish enough to spark relief rally [Ackman evolving]",
+      "Macro bet on Fed rate cuts was wrong; Fed hiked instead \u2014 reduced position by one third [Einhorn]",
+      "Published December 3 Cassandra Unchained annual ranking of all 60 stocks covered in first year of newsletter [Burry]",
+      "Near-zero net equity exposure; capital preservation is now the sole goal [Druckenmiller]"
+    ],
+    "sell_side_bullets": [
+      "December 9 Fed hike confirmed at 25bp (4.0%-4.25%); one more hike expected in March 2027 \u2014 then cycle ends [Hatzius]",
+      "S&P could rally 35% in 2027 on 1994-analog logic \u2014 but Edwards says this would be a blow-off top, not a durable recovery [Edwards]",
+      "December 9 Fed 25bp hike = 'pivot': tone was less hawkish than feared, triggering pain trade for under-positioned hedge funds [Visser]",
+      "Fed hikes 75bp over Dec/Jan/Mar cycle \u2014 above-target inflation + steady labor market justify continued tightening [Reid]",
+      "Fed repeating ECB's 2011 mistake: hiking into an AI/data-center investment boom that itself reduces inflation pressure [Slok shift]"
+    ],
+    "whats_new": [
+      "Torsten Slok: neutral \u2192 bearish (2026-12-06 \u2192 2026-12-12)"
+    ],
+    "vs_market_buy": [
+      "Macro bet on Fed rate cuts was wrong; Fed hiked instead \u2014 reduced position by one third [Einhorn]"
+    ],
+    "vs_market_sell": [
+      "AI investment boom has outsize effect on earnings and market values vs. GDP growth \u2014 'priced for the good case' [Hatzius]",
+      "Recession risk remains materially underpriced in current market positioning [Hartnett]"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy side bullish [Bessent, Ackman, Tepper] vs. sell side bearish [Edwards, Berezin, Rosenberg] on equities/risk",
+      "Buy side cautious [Druckenmiller, Dalio, Gundlach] vs. sell side constructive [Wilson, Visser, Wilson] on market outlook"
+    ],
+    "aligned": [
+      "Rising yields / Fed hikes are the dominant headwind \u2014 acknowledged by both sides [Druckenmiller, Dalio, Gundlach, Edwards]"
+    ],
+    "buy_side_trades": [
+      "Short copper",
+      "Long USD (small)",
+      "Long gold",
+      "Short 30-year Treasury",
+      "Long BBB-rated short-duration bonds"
+    ],
+    "sell_side_trades": [
+      "Hold cash/short-duration as rates plateau at current levels",
+      "Long S&P 500 on dip; Nov 20 low is support",
+      "Long consumer-related stocks and software (H1 2027)",
+      "Underweight AI hardware / semiconductors",
+      "Long industrials"
+    ],
+    "dominant_themes": [
+      "Fed rate cycle near terminal: December hike delivered, March 2027 hike likely last",
+      "Equity market split: AI/tech bulls expect pain trade rally vs. macro bears on valuation/debt concerns",
+      "AI investment cycle: mega-capex boom driving data center construction, yield elevation, and market concentration"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-12",
-    "entries_count": 142,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-13",
+    "entries_count": 139,
+    "buy_side_bullets": [
+      "Fully neutral equities \u2014 neither long nor short at family office Duquesne; capital preservation now priority [Druckenmiller evolving]",
+      "Fed to hike 25bp Dec 9 to 4.0%-4.25% range; Warsh tone will be dovish enough to spark relief rally [Ackman evolving]",
+      "Macro bet on Fed rate cuts was wrong; Fed hiked instead \u2014 reduced position by one third [Einhorn shift]",
+      "Published December 3 Cassandra Unchained annual ranking of all 60 stocks covered in first year of newsletter [Burry shift]",
+      "Near-zero net equity exposure; capital preservation is now the sole goal [Druckenmiller evolving]"
+    ],
+    "sell_side_bullets": [
+      "December 9 Fed hike confirmed at 25bp (4.0%-4.25%); one more hike expected in March 2027 \u2014 then cycle ends [Hatzius]",
+      "S&P could rally 35% in 2027 on 1994-analog logic \u2014 but Edwards says this would be a blow-off top, not a durable recovery [Edwards]",
+      "December 9 Fed 25bp hike = 'pivot': tone was less hawkish than feared, triggering pain trade for under-positioned hedge funds [Visser]",
+      "Fed hikes 75bp over Dec/Jan/Mar cycle \u2014 above-target inflation + steady labor market justify continued tightening [Reid]",
+      "Fed repeating ECB's 2011 mistake: hiking into an AI/data-center investment boom that itself reduces inflation pressure [Slok]"
+    ],
+    "whats_new": [
+      "Torsten Slok: mixed \u2192 bearish (2026-11-13 \u2192 2026-12-12)",
+      "Russell Napier: bearish \u2192 mixed (2026-11-13 \u2192 2026-12-07)",
+      "Howard Marks: mixed \u2192 neutral (2026-11-14 \u2192 2026-12-07)",
+      "Liz Ann Sonders: mixed \u2192 bearish (2026-11-13 \u2192 2026-12-05)",
+      "Michael Burry: bearish \u2192 mixed (2026-11-13 \u2192 2026-12-10)"
+    ],
+    "vs_market_buy": [
+      "Fed rate-cut thesis was wrong \u2014 macro book lost ~6% over nine months betting on cuts that didn't materialise [Einhorn]",
+      "Elevated inflation and recession risk not fully priced into equities or rates [Einhorn]",
+      "September CPI at 3.7% YoY driven by energy/geopolitics, not demand \u2014 wrong tool for the job [Ackman]"
+    ],
+    "vs_market_sell": [
+      "US 2.6% real GDP growth for 2026 \u2014 above consensus; driven by tax cuts and fading tariff drag [Hatzius]",
+      "Global growth 2.8% in 2026, above 2.5% consensus; China at 4.8% via export strength [Hatzius]",
+      "S&P 500 forward P/E at 17.7 \u2014 equity risk premium now negative, implying stocks priced as risk-free [Rosenberg]"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy side bullish [Bessent, Tepper, Tepper] vs. sell side bearish [Hartnett, Edwards, Napier] on equities/risk",
+      "Buy side cautious [Druckenmiller, Dalio, Gundlach] vs. sell side constructive [Yardeni, Hatzius, Wilson] on market outlook"
+    ],
+    "aligned": [
+      "Rising yields / Fed hikes are the dominant headwind \u2014 acknowledged by both sides [Druckenmiller, Dalio, Gundlach, Burry]"
+    ],
+    "buy_side_trades": [
+      "Short long-duration U.S. Treasuries",
+      "Long copper (supply squeeze + AI demand)",
+      "Long gold",
+      "Long Japanese and Korean equities (AI theme)",
+      "Diversify away from USD-denominated assets"
+    ],
+    "sell_side_trades": [
+      "Long European bonds relative to US (diverging central bank paths)",
+      "Long AI-capex beneficiaries for 2027 recovery trade",
+      "Long small/mid-cap equities vs short Magnificent 7",
+      "Long European and Japanese equities vs US",
+      "Long tech investment-grade bonds vs tech equities"
+    ],
+    "dominant_themes": [
+      "Fed rate cycle near terminal: December hike delivered, March 2027 hike likely last",
+      "Equity market split: AI/tech bulls expect pain trade rally vs. macro bears on valuation/debt concerns",
+      "AI investment cycle: mega-capex boom driving data center construction, yield elevation, and market concentration"
+    ],
+    "buy_side_sentiment": "bearish",
     "sell_side_sentiment": "mixed"
   }
 }
