@@ -3,187 +3,51 @@
   "today": {
     "date": "2026-12-15",
     "entries_count": 7,
-    "buy_side_bullets": [
-      "US deficit path unsustainable \u2014 'economic heart attack' risk if no fiscal correction; gold is core hedge. [Dalio]",
-      "AI investing is 'largely a matter of faith' \u2014 beware crowding and false certainty in momentum trades. [Marks]",
-      "Brevan Howard 13F shows >51% in options ($13.6B portfolio) \u2014 Brevan is positioned for asymmetric macro outcomes. [A. Howard]",
-      "3-3-3 framework on track: manufacturing renaissance driving strong GDP, with housing as sole weak spot. [Bessent]"
-    ],
-    "sell_side_bullets": [
-      "2027 US GDP forecast cut to 2.0% \u2014 market turmoil cooling AI investment; Goldman 0.5pp below Fed's projection. [Hatzius shift]",
-      "Market pricing ~7% 2027 EPS contraction \u2014 Wilson says buy the dip, +14% EPS base case, 8,700 S&P target by June 2027. [Wilson]",
-      "One more Fed hike in January 2027; Yardeni less hawkish than FOMC on full 2027 path \u2014 bull case intact on earnings. [Yardeni]"
-    ],
-    "whats_new": [
-      "Dalio escalates fiscal warning: now framing deficit path as 'economic heart attack' risk, up from generic sustainability concern",
-      "Hatzius shifts: GDP cut from 2.3% to 2.0% citing AI investment cooling \u2014 a new and specific catalyst vs. prior labor market focus",
-      "Wilson pivots to buy signal: declaring new cyclical bull market started in Nov 2026, reversal from cautious mid-2026 stance"
-    ],
-    "vs_market_buy": [
-      "Dalio's fiscal doom scenario is more severe than market consensus \u2014 market not pricing a depression-risk outcome",
-      "Marks skeptical of AI valuations while market continues to price in AI productivity gains at premium multiples"
-    ],
-    "vs_market_sell": [
-      "Wilson's 8,700 S&P target by June 2027 is above most Wall Street estimates \u2014 more bullish than consensus",
-      "Yardeni's January 2027 hike forecast aligns with futures pricing \u2014 no divergence from market"
-    ],
-    "buy_vs_sell_divergence": [
-      "Marks (buy) warns AI investing is 'largely a matter of faith' and crowds are taking uncompensated risk \u2014 contrasts with Wilson (sell) who is bullish on AI-driven earnings rebound",
-      "Dalio (buy) warns of fiscal-driven higher rates and depression risk \u2014 Hatzius (sell) acknowledges growth slowdown but maintains no-recession base case"
-    ],
-    "aligned": [
-      "Fed rate cycle near terminal: both buy-side (Bessent) and sell-side (Hatzius, Yardeni, Wilson) expect at most 1 more hike",
-      "Housing is the economy's weakest link: Bessent explicitly names it as the main drag"
-    ],
-    "buy_side_trades": [
-      "Long gold as hedge against dollar/currency devaluation driven by fiscal excess"
-    ],
-    "sell_side_trades": [
-      "Long US equities over bonds as Fed pivot approaches",
-      "Underweight deep cyclicals; risk/reward in quality growth improving as growth slows",
-      "Long US equities on earnings strength despite valuation compression",
-      "Long S&P 500 \u2014 buy earnings-pessimism dip, target 8,700 by June 2027",
-      "Rotate into cyclicals and higher-beta equities over defensive names"
-    ],
-    "dominant_themes": [
-      "Fed terminal rate / January 2027 hike",
-      "2027 earnings outlook (bull vs. bear)",
-      "AI investment sentiment turning"
-    ],
-    "buy_side_sentiment": "neutral",
-    "sell_side_sentiment": "bullish"
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   },
   "week": {
     "period_start": "2026-12-08",
     "period_end": "2026-12-15",
     "entries_count": 24,
-    "buy_side_bullets": [
-      "US deficit path is 'economic heart attack' risk \u2014 fiscal excess to force currency devaluation; long gold. [Dalio]",
-      "AI is 'largely a matter of faith' \u2014 investors taking uncompensated risk in momentum trades. [Marks]",
-      "Fed at or near terminal rate \u2014 manufacturing renaissance and 3-3-3 framework driving resilient growth. [Bessent]",
-      "Defense tech and USD dominance are primary 2027 investment themes; China avoids currency war. [Bass]",
-      "Brevan Howard positioned for asymmetric macro outcomes \u2014 >51% of 13F in options structures. [A. Howard]"
-    ],
-    "sell_side_bullets": [
-      "Goldman cuts 2027 GDP to 2.0% \u2014 market turmoil cooling AI investment enthusiasm below Fed projection. [Hatzius shift]",
-      "New cyclical bull market began Nov 2026 \u2014 market pricing 7% EPS drop vs. Wilson's +14% forecast; buy dip for 8,700 target. [Wilson]",
-      "One more Fed hike in Jan 2027; Yardeni less hawkish than FOMC \u2014 bull case intact on earnings strength. [Yardeni]",
-      "1994-analog equity bull case would be a blow-off top, not durable recovery \u2014 fiscal dominance keeps real rates elevated. [Edwards]",
-      "December 9 Fed meeting is a 'pivot' event \u2014 AI stocks and crypto to lead Q1 2027 recovery as positioning reverses. [Visser]"
-    ],
-    "whats_new": [
-      "Hatzius (Dec 15): GDP cut driven by AI investment cooling \u2014 first explicit AI-capex deceleration risk from Goldman",
-      "Wilson (Dec 15): New cyclical bull market call \u2014 reversal from his cautious mid-2026 stance",
-      "Dalio (Dec 15): Escalates fiscal risk framing to 'economic heart attack' level language",
-      "Bass (Dec 14): Defense tech emerges as top 2027 theme \u2014 geopolitical pivot in portfolio framing"
-    ],
-    "vs_market_buy": [
-      "Dalio's fiscal doom scenario is more severe than market consensus \u2014 bond market not pricing depression risk",
-      "Marks skeptical of AI valuations while market continues to price AI productivity gains at premium multiples"
-    ],
-    "vs_market_sell": [
-      "Wilson's 8,700 S&P target by June 2027 is above most Wall Street estimates \u2014 more bullish than consensus",
-      "Edwards warns 1994-analog bull case leads to blow-off top \u2014 market more sanguine on AI-driven re-rating"
-    ],
-    "buy_vs_sell_divergence": [
-      "Marks (buy) warns AI is 'faith-based investing' vs. Visser (sell) who is aggressively long AI on Fed pivot",
-      "Dalio (buy) warns fiscal excess forces higher rates vs. Hatzius (sell) who projects inflation near 2% and cycle ending",
-      "Bass (buy) is bullish on USD dominance vs. Visser (sell) who is short dollar on Fed pivot narrative"
-    ],
-    "aligned": [
-      "Fed rate cycle near terminal: buy-side (Bessent) and sell-side (Hatzius, Yardeni, Wilson) all expect at most 1 more hike",
-      "Housing is the US economy's weakest link (Bessent)",
-      "Equities have more upside in base case: buy-side (Bessent) and sell-side (Wilson, Yardeni) broadly bullish"
-    ],
-    "buy_side_trades": [
-      "Long defense technology stocks (offensive and defensive)",
-      "Long equities into year-end after Dec 9 Fed decision",
-      "Short bonds",
-      "Residual long duration / rate-cut trade (reduced)",
-      "Long gold as hedge against dollar/currency devaluation driven by fiscal excess"
-    ],
-    "sell_side_trades": [
-      "Long US equities \u2014 earnings-driven upside over multiple-expansion",
-      "Underweight US equities heading into 2027 recession",
-      "Short dollar \u2014 Fed near terminal rate removes USD carry advantage",
-      "Cautious duration in fixed income given yield upside risk",
-      "Avoid deep cyclicals; prefer quality growth as labor market softens gradually"
-    ],
-    "dominant_themes": [
-      "Fed terminal rate and January 2027 hike",
-      "2027 earnings outlook bull/bear divide",
-      "AI investment cycle inflection"
-    ],
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "bullish"
+    "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-11-15",
     "period_end": "2026-12-15",
     "entries_count": 125,
-    "buy_side_bullets": [
-      "US deficit path unsustainable \u2014 'economic heart attack' risk; gold is core hedge against currency devaluation. [Dalio]",
-      "Fed rate cycle nearing terminal \u2014 manufacturing renaissance and 3-3-3 framework driving resilient US growth. [Bessent]",
-      "AI is 'largely a matter of faith' \u2014 beware crowding and uncompensated risk in momentum trades. [Marks]",
-      "Defense tech is premier 2027 investment; USD dominance durable; brief recession may still be needed. [Bass]",
-      "Bearish on 2027 equities \u2014 sidelined, short copper, capital preservation mode. [Druckenmiller]",
-      "Currency debasement and fiscal dominance keep gold and hard assets structurally attractive. [Tudor Jones]"
-    ],
-    "sell_side_bullets": [
-      "Goldman cuts 2027 GDP to 2.0% \u2014 AI investment cooling is new headwind vs. prior labor-market slowdown narrative. [Hatzius shift]",
-      "New cyclical bull market began Nov 2026 \u2014 market pricing 7% EPS drop vs. Wilson's +14% forecast; target 8,700 by June 2027. [Wilson]",
-      "1994-analog bull case would be blow-off top \u2014 fiscal dominance keeps real rates elevated unlike 1994 resolution. [Edwards]",
-      "December 9 Fed meeting is pivot event \u2014 AI stocks and crypto to lead Q1 2027 recovery. [Visser]",
-      "Supercore services inflation sticky; 60/40 portfolios under structural pressure from inflation-regime bond-stock dynamics. [Sonders]",
-      "G-Shaped Economy deepening: AI/tech outperformers pulling away as 20 structural US imbalances compound. [Mauldin]"
-    ],
-    "whats_new": [
-      "Hatzius (Dec 15): GDP cut to 2.0% driven by AI investment cooling \u2014 first Goldman note framing AI capex as growth risk",
-      "Wilson (Dec 15): Declares new cyclical bull market \u2014 marked reversal from cautious mid-2026 equity stance",
-      "Dalio (Dec 15): 'Economic heart attack' language represents escalation in fiscal risk framing",
-      "Bass (Dec 14): Defense tech pivots to top 2027 theme \u2014 geopolitical framing now primary",
-      "Visser (Dec 13): 'Pivot' framing of Dec 9 meeting \u2014 AI stocks/crypto positioned for sharp recovery"
-    ],
-    "vs_market_buy": [
-      "Druckenmiller and Tudor Jones are more bearish than consensus on 2027 equities \u2014 both defensively positioned",
-      "Dalio's fiscal doom scenario is more severe than market consensus pricing",
-      "Marks skeptical of AI valuations while market prices in AI productivity premium"
-    ],
-    "vs_market_sell": [
-      "Wilson's 8,700 S&P target is above most Wall Street estimates \u2014 more bullish than consensus",
-      "Edwards warns 1994-analog rally is a blow-off top \u2014 market more constructive on durable recovery",
-      "Mauldin warns 20 structural US imbalances are compounding \u2014 market discounting tail risks"
-    ],
-    "buy_vs_sell_divergence": [
-      "Druckenmiller/Tudor Jones (buy) in capital preservation/risk-off mode vs. Wilson/Yardeni (sell) in buy-the-dip mode",
-      "Dalio (buy) warns fiscal excess forces higher rates and currency debasement vs. Hatzius (sell) who expects inflation near 2% and cycle ending",
-      "Marks (buy) skeptical of AI as 'faith-based investing' vs. Visser (sell) aggressively long AI on Fed pivot"
-    ],
-    "aligned": [
-      "Fed rate cycle near terminal: broad consensus expects at most 1-2 more hikes across buy and sell side",
-      "Housing is the US economy's weakest link (Bessent, Sonders)",
-      "AI is the dominant market theme \u2014 disagreement is on magnitude and timing, not relevance"
-    ],
-    "buy_side_trades": [
-      "Long gold at 10\u201315% portfolio weight as permanent allocation",
-      "Long BBB-rated short-duration bonds",
-      "Cautious on AI-linked investment-grade credit",
-      "Long SpaceX (SPCX)",
-      "Short AI/semiconductor names (NVIDIA, SMH vs SOXX)"
-    ],
-    "sell_side_trades": [
-      "Buy AI-linked equities on selloffs \u2014 dips are buying opportunities",
-      "Avoid software sector (AI disruption + rate double squeeze)",
-      "Long gold as primary financial repression hedge",
-      "Underweight AI hardware / semiconductors",
-      "Hedge energy risk in equity portfolios"
-    ],
-    "dominant_themes": [
-      "Fed terminal rate / hiking cycle end",
-      "AI investment cycle inflection point",
-      "2027 earnings / equity outlook bull-bear divide"
-    ],
-    "buy_side_sentiment": "bearish",
-    "sell_side_sentiment": "bearish"
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
+    "sell_side_sentiment": "mixed"
   }
 }
