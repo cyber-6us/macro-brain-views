@@ -1,53 +1,169 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "today": {
-    "date": "2026-12-15",
-    "entries_count": 7,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "entries_count": 3,
+    "buy_side_bullets": [
+      "Fed made a mistake hiking again \u2014 AI-driven productivity and energy demand don't respond to rate hikes like traditional inflation drivers [Bill Ackman]"
+    ],
+    "sell_side_bullets": [
+      "Two exogenous shocks needed to push equities sustainably higher from current elevated levels: either a Fed pivot to cuts or a confirmed recession that triggers capitulation selling [Michael Hartnett]",
+      "December Fed hike to 4.0%-4.25% confirmed his forecast; rate hikes more likely than cuts in current regime [Jeffrey Gundlach]"
+    ],
+    "whats_new": [
+      "No material stance shifts detected in this window"
+    ],
+    "vs_market_buy": [
+      "Buy-side views broadly consistent with market pricing"
+    ],
+    "vs_market_sell": [
+      "Sell-side views broadly consistent with market pricing"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy-side more constructive on equities (1 bullish/mixed); sell-side more cautious (2 bearish) on sustainability of current rally"
+    ],
+    "aligned": [
+      "Majority bearish on rate-sensitive assets given Fed hiking cycle",
+      "Fed policy trajectory is the dominant near-term risk for all asset classes"
+    ],
+    "buy_side_trades": [
+      "Long equities into year-end on reduced positioning and strong earnings [Bill Ackman]"
+    ],
+    "sell_side_trades": [
+      "Wait for Fed pivot or recession confirmation before adding meaningful risk [Michael Hartnett]",
+      "Favor tech bonds over tech stocks in current AI concentration unwind [Michael Hartnett]",
+      "Long money market / short equities until exogenous shock clears [Michael Hartnett]",
+      "Short long-dated Treasuries / avoid 30-year bonds [Jeffrey Gundlach]",
+      "Long low-duration bonds to shield against rate volatility [Jeffrey Gundlach]"
+    ],
+    "dominant_themes": [
+      "rates",
+      "bonds",
+      "equities"
+    ],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "sell_side_sentiment": "bearish",
+    "date": "2026-12-16"
   },
   "week": {
-    "period_start": "2026-12-08",
-    "period_end": "2026-12-15",
-    "entries_count": 24,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "entries_count": 27,
+    "buy_side_bullets": [
+      "Fed made a mistake hiking again \u2014 AI-driven productivity and energy demand don't respond to rate hikes like traditional inflation drivers [Bill Ackman]",
+      "US deficit at ~6.5% of GDP must cut to ~3% or risk an 'economic heart attack' resembling a depression [Ray Dalio]",
+      "AI investing is 'largely a matter of faith' \u2014 most consequential but least predictable development for investors in a generation [Howard Marks]",
+      "Brevan Howard's Q3 13F shows $13.6B in reported positions with >51% in options \u2014 signaling macro hedging via asymmetric structures [Alan Howard]",
+      "Forecasts strong GDP growth through end of Trump term driven by manufacturing renaissance and 3-3-3 framework [Scott Bessent]"
+    ],
+    "sell_side_bullets": [
+      "Two exogenous shocks needed to push equities sustainably higher from current elevated levels: either a Fed pivot to cuts or a confirmed recession that triggers capitulation selling [Michael Hartnett]",
+      "December Fed hike to 4.0%-4.25% confirmed his forecast; rate hikes more likely than cuts in current regime [Jeffrey Gundlach]",
+      "One more Fed hike expected in January 2027; Yardeni less hawkish than the FOMC on 2027 path [Ed Yardeni]",
+      "2027 US GDP forecast cut to 2.0% (from ~2.3%) \u2014 market turmoil cooling AI investment is cited [Jan Hatzius]",
+      "Market pricing ~7% 2027 earnings contraction vs. Wilson's +14% EPS growth forecast \u2014 gap is a buy signal [Mike Wilson]"
+    ],
+    "whats_new": [
+      "Ed Yardeni shifted from mixed to bullish",
+      "Bill Ackman shifted from bullish to mixed"
+    ],
+    "vs_market_buy": [
+      "Stan Druckenmiller bearish despite market",
+      "Ray Dalio bearish despite market"
+    ],
+    "vs_market_sell": [
+      "Mike Wilson bullish despite headwinds",
+      "Jordi Visser bullish despite headwinds",
+      "Ed Yardeni bullish despite headwinds"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy-side more constructive on equities (6 bullish/mixed); sell-side more cautious (6 bearish) on sustainability of current rally"
+    ],
+    "aligned": [
+      "Fed policy trajectory is the dominant near-term risk for all asset classes"
+    ],
+    "buy_side_trades": [
+      "Short copper [Stan Druckenmiller]",
+      "Short bonds [Stan Druckenmiller]",
+      "Long equities into year-end after Dec 9 Fed decision [Bill Ackman]",
+      "Residual long duration / rate-cut trade (reduced) [David Einhorn]",
+      "Long defense technology stocks (offensive and defensive) [Kyle Bass]"
+    ],
+    "sell_side_trades": [
+      "Long S&P 500 on dips as earnings growth catches up with higher yield-adjusted multiples [Ed Yardeni]",
+      "Long US Treasuries as a 2027 Fed rate-cut play [David Rosenberg]",
+      "Underweight US equities heading into 2027 recession [David Rosenberg]",
+      "Long S&P 500 on December Fed dip [Mike Wilson]",
+      "Long cyclicals / industrials within US equities [Mike Wilson]"
+    ],
+    "dominant_themes": [
+      "equities",
+      "rates",
+      "bonds"
+    ],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "sell_side_sentiment": "bearish",
+    "period_start": "2026-12-09",
+    "period_end": "2026-12-16"
   },
   "month": {
-    "period_start": "2026-11-15",
-    "period_end": "2026-12-15",
-    "entries_count": 125,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed"
+    "entries_count": 114,
+    "buy_side_bullets": [
+      "Fed made a mistake hiking again \u2014 AI-driven productivity and energy demand don't respond to rate hikes like traditional inflation drivers [Bill Ackman]",
+      "US deficit at ~6.5% of GDP must cut to ~3% or risk an 'economic heart attack' resembling a depression [Ray Dalio]",
+      "AI investing is 'largely a matter of faith' \u2014 most consequential but least predictable development for investors in a generation [Howard Marks]",
+      "Brevan Howard's Q3 13F shows $13.6B in reported positions with >51% in options \u2014 signaling macro hedging via asymmetric structures [Alan Howard]",
+      "Forecasts strong GDP growth through end of Trump term driven by manufacturing renaissance and 3-3-3 framework [Scott Bessent]"
+    ],
+    "sell_side_bullets": [
+      "Two exogenous shocks needed to push equities sustainably higher from current elevated levels: either a Fed pivot to cuts or a confirmed recession that triggers capitulation selling [Michael Hartnett]",
+      "December Fed hike to 4.0%-4.25% confirmed his forecast; rate hikes more likely than cuts in current regime [Jeffrey Gundlach]",
+      "One more Fed hike expected in January 2027; Yardeni less hawkish than the FOMC on 2027 path [Ed Yardeni]",
+      "2027 US GDP forecast cut to 2.0% (from ~2.3%) \u2014 market turmoil cooling AI investment is cited [Jan Hatzius]",
+      "Market pricing ~7% 2027 earnings contraction vs. Wilson's +14% EPS growth forecast \u2014 gap is a buy signal [Mike Wilson]"
+    ],
+    "whats_new": [
+      "Stan Druckenmiller shifted from mixed to bearish",
+      "Liz Ann Sonders shifted from neutral to mixed",
+      "Scott Bessent shifted from mixed to bullish",
+      "Jim Reid shifted from bearish to mixed",
+      "Liz Ann Sonders shifted from mixed to bearish"
+    ],
+    "vs_market_buy": [
+      "Howard Marks bearish despite market",
+      "Ray Dalio bearish despite market",
+      "Stan Druckenmiller bearish despite market"
+    ],
+    "vs_market_sell": [
+      "Ed Yardeni bullish despite headwinds",
+      "Mike Wilson bullish despite headwinds",
+      "Jordi Visser bullish despite headwinds"
+    ],
+    "buy_vs_sell_divergence": [
+      "Buy-side more constructive on equities (22 bullish/mixed); sell-side more cautious (31 bearish) on sustainability of current rally"
+    ],
+    "aligned": [
+      "Fed policy trajectory is the dominant near-term risk for all asset classes"
+    ],
+    "buy_side_trades": [
+      "Long Natera (top holding, ~20% of book) [Stan Druckenmiller]",
+      "Long Hyperliquid/digital assets (endorsed Oct 29) [Stan Druckenmiller]",
+      "Long MercadoLibre, TSMC, Seagate (Q2 positions) [Stan Druckenmiller]",
+      "Short long-duration Treasuries (30yr) [Bill Ackman]",
+      "Long US equities on a 2027 geopolitical de-escalation scenario [Bill Ackman]"
+    ],
+    "sell_side_trades": [
+      "Long S&P 500 on dips toward current levels (target 7,900) [Ed Yardeni]",
+      "Cautious on semiconductor equipment stocks near-term [Ed Yardeni]",
+      "Post-midterm seasonal strength historically positive for equities (tactical long) [Liz Ann Sonders]",
+      "Defensive posture into 2027 on valuation and concentration risks [Liz Ann Sonders]",
+      "Long US equities vs. short European energy-exposed equities [Jim Reid]"
+    ],
+    "dominant_themes": [
+      "equities",
+      "bonds",
+      "rates"
+    ],
+    "buy_side_sentiment": "bearish",
+    "sell_side_sentiment": "bearish",
+    "period_start": "2026-11-16",
+    "period_end": "2026-12-16"
   }
 }
