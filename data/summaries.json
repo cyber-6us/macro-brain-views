@@ -1,52 +1,216 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "today": {
-    "date": "2026-12-16",
-    "entries_count": 3,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "date": "2026-12-17",
+    "entries_count": 8,
+    "buy_side_bullets": [
+      "No rate cuts in 2026; Fed more likely to hike - markets pricing cuts are wrong. [Tudor Jones, Bass]",
+      "Bear market 'just starting' - U.S. equities at most expensive valuations since fund inception. [Einhorn]",
+      "AI portfolio concentration at extremes; Appaloosa now >75% in AI stocks. [Tepper]",
+      "Dollar dominance structural; BRICS and Europe offer no credible reserve currency alternative. [Bass]",
+      "Unprecedented lack of market clarity signals institutional caution at multi-decade high. [Druckenmiller]"
+    ],
+    "sell_side_bullets": [
+      "Global GDP edging up 3.3% (2026) to 3.5% (2027); Europe near-stagnation at 0.5% is a persistent drag. [Jim Reid]",
+      "AI capacity coming online enables faster non-inflationary growth; rate hikes counterproductive. [Slok]",
+      "AI superintelligence is structurally deflationary; December Fed pivot expected creates Bitcoin opportunity. [Visser]"
+    ],
+    "whats_new": [
+      "Einhorn bear case intensifying - macro losses confirmed at ~6% for 9 months as rate-cut bet failed. [Einhorn shift]",
+      "Druckenmiller unusual low-conviction stance: 'can't remember a period of less clarity' - distinct from his prior bearish certainty. [Druckenmiller shift]",
+      "Deutsche Bank publishes 2027 World Outlook forecasting stagnant Europe at 0.5% growth. [Jim Reid]"
+    ],
+    "vs_market_buy": [
+      "Tudor Jones: 'no chance' rate cuts despite market still pricing some probability - more hawkish than consensus",
+      "Einhorn: calling bear market at record market levels - sharply more bearish than current pricing"
+    ],
+    "vs_market_sell": [
+      "Slok: arguing against rate hikes when consensus expects Fed to remain on hold",
+      "Visser: positioning Bitcoin as a macro/deflation trade - unconventional for a sell-side economist"
+    ],
+    "buy_vs_sell_divergence": [
+      "Rate hike risk: Tudor Jones (hawkish, no cuts possible) vs Slok (against hikes, would choke AI investment)",
+      "Bear vs bull: Einhorn (bear market starting) vs Jim Reid (benign 3.5% global growth, stable prices)",
+      "AI framing: Tepper (AI concentration = bullish) vs Visser (AI is deflationary, creates risks for some assets)"
+    ],
+    "aligned": [
+      "AI is the defining macro force reshaping growth, inflation, and asset allocation across all sectors",
+      "Fed policy at a critical inflection point with high uncertainty over direction",
+      "Europe significantly underperforming U.S. on growth, fiscal health, and competitiveness"
+    ],
+    "buy_side_trades": [
+      "Long Japan and Korea equities",
+      "Long copper (supply tightness over 8 years)",
+      "Short bonds (hedge)",
+      "Long cloud software (MSFT, Salesforce)",
+      "Long Bitcoin as inflation hedge",
+      "Long AI stocks despite valuation concern",
+      "Cautious on broad equity market",
+      "Long AI stocks (concentrated)"
+    ],
+    "sell_side_trades": [
+      "Underweight European assets vs U.S.",
+      "Watch AI productivity uplift in U.S. vs Europe divergence",
+      "Long credit (AI investment theme)",
+      "Cautious on rate hike impact on growth",
+      "Long Bitcoin on Fed pivot thesis",
+      "Monitor AI capex flows vs liquid asset drawdown"
+    ],
+    "dominant_themes": [
+      "Fed rate hike risk vs. cut expectations",
+      "AI concentration and structural deflation",
+      "U.S. equity valuation extremes amid bear/bull divergence"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "week": {
-    "period_start": "2026-12-09",
-    "period_end": "2026-12-16",
-    "entries_count": 27,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "period_start": "2026-12-10",
+    "period_end": "2026-12-17",
+    "entries_count": 35,
+    "buy_side_bullets": [
+      "Bear market just starting - U.S. equities most expensive since fund inceptions; macro book losses mounting. [Einhorn, Dalio]",
+      "No Fed rate cuts in 2026; hike more likely than cut - hawkish consensus among buy-side macro investors. [Tudor Jones, Gundlach, Ackman]",
+      "AI portfolio concentration at extremes while bubble risk acknowledged; music still playing but increasingly fragile. [Tepper, Tudor Jones evolving]",
+      "Dollar structural strength; defense tech named top 2027 theme amid geopolitical reordering. [Bass]",
+      "Stagflation confirmed: U.S. 'certainly in a stagflationary period'; fiscal brink within 2 years. [Dalio, Druckenmiller]"
+    ],
+    "sell_side_bullets": [
+      "Peak AI equity concentration reached; tech bonds now preferred over tech stocks after midterm elections. [Hartnett shift]",
+      "No rate cuts in 2026; global inflation revision higher; Middle East energy shock reduces growth modestly. [Gundlach, Jim Reid]",
+      "Equities still up for 2026-2027 on earnings growth; S&P 7,800-8,700 targets maintained by bulls. [Yardeni, Wilson, Slok]",
+      "Ice Age deflationary era ending; double-digit inflation possible in a regime change; AI bubble risk. [Edwards evolving]",
+      "AI is structurally deflationary (superintelligence); December Fed pivot expected; Bitcoin is a buy. [Visser]"
+    ],
+    "whats_new": [
+      "Hartnett calling peak AI concentration post-midterms - rotation from tech stocks to tech bonds is new stance. [Hartnett shift]",
+      "Einhorn macro losses -6% year-to-date confirmed - rate cut thesis definitively failed, bear case strengthening. [Einhorn shift]",
+      "Edwards explicitly abandoning Ice Age thesis in favor of double-digit inflation scenario. [Edwards shift]",
+      "Druckenmiller unusual agnosticism: 'can't remember less clarity' - stark departure from prior high conviction. [Druckenmiller shift]",
+      "Deutsche Bank 2027 outlook: Europe at 0.5% growth, US at 2.3% - stark divergence highlighted explicitly. [Jim Reid]"
+    ],
+    "vs_market_buy": [
+      "Tudor Jones, Gundlach: 'no chance' rate cuts despite market pricing residual probability",
+      "Einhorn, Dalio: calling bear market or brink of crisis at current elevated valuations",
+      "Druckenmiller: unusual agnosticism at record market levels - historically a warning signal"
+    ],
+    "vs_market_sell": [
+      "Edwards: calling end of deflationary regime and return to double-digit inflation - far outside consensus",
+      "Visser: AI is deflationary force and creates Bitcoin trade - non-consensus framing",
+      "Hartnett: 'peak AI' call after record tech inflows - contrarian to momentum"
+    ],
+    "buy_vs_sell_divergence": [
+      "Rate direction: buy-side (Tudor Jones, Gundlach) hawkish vs Slok (against hikes)",
+      "Market level: Einhorn/Dalio (bear market) vs Yardeni/Wilson (S&P 8,250-8,700)",
+      "Inflation future: Edwards (double-digit return) vs Hatzius (core PCE falling to 2% by year-end)",
+      "AI impact: Tepper (bullish concentration) vs Hartnett (peak concentration, rotate) vs Visser (deflationary)"
+    ],
+    "aligned": [
+      "AI is the dominant macro and market theme for 2026-2027",
+      "No Fed rate cuts in 2026 - this view now holds across both buy-side and sell-side",
+      "Europe significantly lagging U.S. on growth, fiscal metrics, and competitiveness",
+      "Equity market concentration at historically elevated levels creates tail risk"
+    ],
+    "buy_side_trades": [
+      "Long Japan and Korea equities",
+      "Long copper (supply tightness over 8 years)",
+      "Short bonds (hedge)",
+      "Long cloud software (MSFT, Salesforce)",
+      "Long Bitcoin as inflation hedge",
+      "Long AI stocks despite valuation concern",
+      "Cautious on broad equity market",
+      "Long AI stocks (concentrated)"
+    ],
+    "sell_side_trades": [
+      "Underweight European assets vs U.S.",
+      "Watch AI productivity uplift in U.S. vs Europe divergence",
+      "Long credit (AI investment theme)",
+      "Cautious on rate hike impact on growth",
+      "Long Bitcoin on Fed pivot thesis",
+      "Monitor AI capex flows vs liquid asset drawdown",
+      "Wait for Fed pivot or recession confirmation before adding meaningful risk",
+      "Favor tech bonds over tech stocks in current AI concentration unwind"
+    ],
+    "dominant_themes": [
+      "Fed rate hike risk and no-cut consensus",
+      "AI concentration and peak vs. ongoing cycle debate",
+      "U.S.-Europe growth divergence and fiscal sustainability"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-16",
-    "period_end": "2026-12-16",
-    "entries_count": 114,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
+    "period_start": "2026-11-17",
+    "period_end": "2026-12-17",
+    "entries_count": 118,
+    "buy_side_bullets": [
+      "Stagflation risk rising: U.S. 'certainly in a stagflationary period'; fiscal day of reckoning within 2 years. [Dalio, Druckenmiller]",
+      "Equity bear market underway or imminent: valuations at multi-decade highs; macro hedge funds losing on wrong bets. [Einhorn, Burry, Dalio]",
+      "No rate cuts in 2026; fiscal excess undermining the bond market's disciplining role. [Tudor Jones, Gundlach, Ackman]",
+      "AI trade bifurcated: some managers concentrating aggressively in AI while others see bubble conditions similar to 1999. [Tepper bullish, Tudor Jones cautious]",
+      "Dollar structural strength persists; defense technology named as top 2027 theme. [Bass]"
+    ],
+    "sell_side_bullets": [
+      "Soft landing base case intact but eroding: U.S. GDP 2.3-2.6% but jobless rate rising; economy growing but job market stagnant. [Hatzius, Jim Reid]",
+      "Equities can still deliver 2026-2027 gains on earnings; S&P targets 7,800-8,700 among bulls, with rate volatility as main risk. [Yardeni, Wilson, Slok]",
+      "Peak AI equity concentration post-midterms; fund flows shifting from tech stocks to tech bonds. [Hartnett shift]",
+      "Ice Age deflationary era ending; fiscal dominance, government spending driving structural inflation shift. [Edwards evolving]",
+      "AI is both growth engine and deflationary force; capex slowdown signals emerging in credit markets. [Slok, Visser]"
+    ],
+    "whats_new": [
+      "Edwards abandoning 25-year Ice Age thesis for double-digit inflation scenario - historic stance reversal. [Edwards shift]",
+      "Hartnett calling peak AI equity concentration and advocating rotation to tech bonds - new from prior 'stay long AI' stance. [Hartnett shift]",
+      "Einhorn macro losses -6% year-to-date, bear call intensifying as rate-cut thesis failed completely. [Einhorn shift]",
+      "Druckenmiller historically high-conviction now unable to find clarity on market direction. [Druckenmiller shift]",
+      "Bessent publishing 2027 Outlook with Europe at near-stagnation - most pessimistic Europe forecast from sell-side. [Jim Reid]"
+    ],
+    "vs_market_buy": [
+      "Dalio, Druckenmiller: fiscal crisis within 2 years at current debt trajectory - far more urgent than market pricing",
+      "Einhorn, Burry: bear market already underway or imminent despite S&P near record highs",
+      "Tudor Jones: 35% correction risk in 'over-equitized' economy - market pricing only modest downside"
+    ],
+    "vs_market_sell": [
+      "Edwards: return to double-digit inflation possible - far outside any official forecast",
+      "Hartnett: peak AI concentration call when tech funds still drawing record inflows",
+      "Rosenberg: 2027 recession vs consensus of continued expansion"
+    ],
+    "buy_vs_sell_divergence": [
+      "Growth trajectory: buy-side (Dalio, Einhorn) see crisis risk vs sell-side bulls (Yardeni, Wilson, Slok) projecting S&P 8,000+",
+      "Inflation: Edwards (double-digit possible), Dalio (stagflation) vs Hatzius (core PCE to 2%), Yardeni (contained)",
+      "AI: buy-side Tepper concentrating aggressively while sell-side Hartnett calling peak; Visser bridging with deflation thesis",
+      "Fed: near consensus on no cuts but divergence on hike risk (Tudor Jones hawkish) vs against-hikes (Slok)"
+    ],
+    "aligned": [
+      "No Fed rate cuts in 2026 - broadest consensus held by both buy-side and sell-side this month",
+      "AI is the defining macro and market force for 2026-2027 - universal acknowledgment of AI's centrality",
+      "Europe significantly lagging U.S. - shared view across buy and sell side on growth divergence",
+      "Equity market concentration at historically elevated risk levels - acknowledged even by bulls"
+    ],
+    "buy_side_trades": [
+      "Long Japan and Korea equities",
+      "Long copper (supply tightness over 8 years)",
+      "Short bonds (hedge)",
+      "Long cloud software (MSFT, Salesforce)",
+      "Long Bitcoin as inflation hedge",
+      "Long AI stocks despite valuation concern",
+      "Cautious on broad equity market",
+      "Long AI stocks (concentrated)"
+    ],
+    "sell_side_trades": [
+      "Underweight European assets vs U.S.",
+      "Watch AI productivity uplift in U.S. vs Europe divergence",
+      "Long credit (AI investment theme)",
+      "Cautious on rate hike impact on growth",
+      "Long Bitcoin on Fed pivot thesis",
+      "Monitor AI capex flows vs liquid asset drawdown",
+      "Wait for Fed pivot or recession confirmation before adding meaningful risk",
+      "Favor tech bonds over tech stocks in current AI concentration unwind"
+    ],
+    "dominant_themes": [
+      "No Fed rate cuts / rate hike risk in 2026",
+      "AI - concentration, bubble risk, and deflationary implications",
+      "Fiscal sustainability and debt crisis risk within 2 years"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
