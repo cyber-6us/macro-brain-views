@@ -20,59 +20,16 @@
     "period_start": "2026-12-11",
     "period_end": "2026-12-18",
     "entries_count": 33,
-    "buy_side_bullets": [
-      "Fed hiking into an AI-driven productivity/energy boom is a policy mistake risking recession - but equities cheap enough for a year-end rally on light positioning. [Ackman]",
-      "Fiscal dominance: ~6.5% deficit and ~$1T interest burden force higher rates or currency devaluation - own hard assets. [Dalio, Gundlach, Bass]",
-      "Equity risk elevated and unclear: neutral/defensive stance, 35% drawdown risk from 'over-equitized' economy, AI 'a matter of faith'. [Druckenmiller shift, Tudor Jones, Marks, Einhorn]",
-      "Rate-cut bets have failed - Fed hiked, no cuts under Warsh; macro books hurt. [Einhorn, Tudor Jones, Gundlach]",
-      "Dollar dominance persists and defense technology is the top 2027 theme. [Bass]"
-    ],
-    "sell_side_bullets": [
-      "2027 recession risk as AI capex and fiscal impulse peak together; Fed forced to cut more than priced. [Rosenberg, Slok, Hatzius cutting 2027 GDP]",
-      "Fed near terminal: one more hike (Jan/Mar 2027), then duration becomes attractive - though hikes into an AI boom may be counterproductive. [Hatzius, Yardeni, Slok, Reid]",
-      "New cyclical bull market underway; S&P 8,700/8,400 targets with earnings-pessimism priced in. [Wilson, Yardeni evolving]",
-      "Any 2027 rally likely a blow-off top; fiscal dominance keeps real rates down. [Edwards]",
-      "Defensive positioning until Fed pivot or recession capitulation; bond 'doom threshold' is key tail risk. [Hartnett]"
-    ],
-    "whats_new": [
-      "Hatzius cut 2027 US GDP to 2.0% (from ~2.3%) on cooling AI investment. [Hatzius shift]",
-      "Slok argues peak AI capex growth may already be behind us and hikes are counterproductive. [Slok shift]",
-      "Druckenmiller now fully neutral equities, capital preservation priority. [Druckenmiller shift]",
-      "Einhorn cut his rate-cut macro bet by a third after the Fed hiked. [Einhorn shift]"
-    ],
-    "vs_market_buy": [
-      "Ackman and Einhorn both think market pricing of further hikes is excessive; Tudor Jones/Gundlach think cuts priced for 2026 are wrong."
-    ],
-    "vs_market_sell": [
-      "Wilson sees market pricing ~7% 2027 EPS contraction vs his +14%; Rosenberg sees Fed cuts in 2027 far beyond pricing."
-    ],
-    "buy_vs_sell_divergence": [
-      "Equities: Wilson/Yardeni bullish (cyclical bull) vs Druckenmiller/Einhorn/Tudor Jones defensive or bearish.",
-      "Fed: Ackman/Slok call hikes a mistake; Reid expects 75bp of hikes; Gundlach sees hikes over cuts."
-    ],
-    "aligned": [
-      "Fed has hiked to 4.0-4.25% and cuts are not imminent.",
-      "AI capex is the key swing factor for growth, inflation and valuations.",
-      "Fiscal/rates tail risk: 10-year near 5%+ is a headwind for equities."
-    ],
-    "buy_side_trades": [
-      "Short bonds / short long-dated Treasuries [Druckenmiller, Gundlach]",
-      "Long gold and hard assets [Dalio]",
-      "Long equities into year-end [Ackman]",
-      "Long Japan, Korea, copper [Druckenmiller]",
-      "Long defense tech, long USD [Bass]"
-    ],
-    "sell_side_trades": [
-      "Long S&P 500 on dip, rotate to cyclicals [Wilson]",
-      "Long Treasuries for 2027 cuts / extend duration at terminal [Rosenberg, Hatzius]",
-      "Fade 2027 rally; inflation protection [Edwards]",
-      "Long AI mega-cap tech and Bitcoin [Visser]"
-    ],
-    "dominant_themes": [
-      "Fed tightening vs AI productivity boom",
-      "2027 recession risk / AI capex peak",
-      "Fiscal dominance and bond yields"
-    ],
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
@@ -80,60 +37,16 @@
     "period_start": "2026-11-18",
     "period_end": "2026-12-18",
     "entries_count": 114,
-    "buy_side_bullets": [
-      "Fed hiking into an AI-driven productivity/energy boom is a policy mistake risking recession - but equities cheap enough for a year-end rally on light positioning. [Ackman]",
-      "Fiscal dominance: ~6.5% deficit and ~$1T interest burden force higher rates or currency devaluation - own hard assets. [Dalio, Gundlach, Bass]",
-      "Equity risk elevated and unclear: neutral/defensive stance, 35% drawdown risk from 'over-equitized' economy, AI 'a matter of faith'. [Druckenmiller shift, Tudor Jones, Marks, Einhorn]",
-      "Rate-cut bets have failed - Fed hiked, no cuts under Warsh; macro books hurt. [Einhorn, Tudor Jones, Gundlach]",
-      "Dollar dominance persists and defense technology is the top 2027 theme. [Bass]"
-    ],
-    "sell_side_bullets": [
-      "2027 recession risk as AI capex and fiscal impulse peak together; Fed forced to cut more than priced. [Rosenberg, Slok, Hatzius cutting 2027 GDP]",
-      "Fed near terminal: one more hike (Jan/Mar 2027), then duration becomes attractive - though hikes into an AI boom may be counterproductive. [Hatzius, Yardeni, Slok, Reid]",
-      "New cyclical bull market underway; S&P 8,700/8,400 targets with earnings-pessimism priced in. [Wilson, Yardeni evolving]",
-      "Any 2027 rally likely a blow-off top; fiscal dominance keeps real rates down. [Edwards]",
-      "Defensive positioning until Fed pivot or recession capitulation; bond 'doom threshold' is key tail risk. [Hartnett]"
-    ],
-    "whats_new": [
-      "Hatzius cut 2027 US GDP to 2.0% (from ~2.3%) on cooling AI investment. [Hatzius shift]",
-      "Slok argues peak AI capex growth may already be behind us and hikes are counterproductive. [Slok shift]",
-      "Druckenmiller now fully neutral equities, capital preservation priority. [Druckenmiller shift]",
-      "Einhorn cut his rate-cut macro bet by a third after the Fed hiked. [Einhorn shift]",
-      "Tudor Jones cut Microsoft ~94%, pivoting to Korean chips and satellite; Tepper rotated into SpaceX. [Tudor Jones evolving, Tepper]"
-    ],
-    "vs_market_buy": [
-      "Ackman and Einhorn both think market pricing of further hikes is excessive; Tudor Jones/Gundlach think cuts priced for 2026 are wrong."
-    ],
-    "vs_market_sell": [
-      "Wilson sees market pricing ~7% 2027 EPS contraction vs his +14%; Rosenberg sees Fed cuts in 2027 far beyond pricing."
-    ],
-    "buy_vs_sell_divergence": [
-      "Equities: Wilson/Yardeni bullish (cyclical bull) vs Druckenmiller/Einhorn/Tudor Jones defensive or bearish.",
-      "Fed: Ackman/Slok call hikes a mistake; Reid expects 75bp of hikes; Gundlach sees hikes over cuts."
-    ],
-    "aligned": [
-      "Fed has hiked to 4.0-4.25% and cuts are not imminent.",
-      "AI capex is the key swing factor for growth, inflation and valuations.",
-      "Fiscal/rates tail risk: 10-year near 5%+ is a headwind for equities."
-    ],
-    "buy_side_trades": [
-      "Short bonds / short long-dated Treasuries [Druckenmiller, Gundlach]",
-      "Long gold and hard assets [Dalio]",
-      "Long equities into year-end [Ackman]",
-      "Long Japan, Korea, copper [Druckenmiller]",
-      "Long defense tech, long USD [Bass]"
-    ],
-    "sell_side_trades": [
-      "Long S&P 500 on dip, rotate to cyclicals [Wilson]",
-      "Long Treasuries for 2027 cuts / extend duration at terminal [Rosenberg, Hatzius]",
-      "Fade 2027 rally; inflation protection [Edwards]",
-      "Long AI mega-cap tech and Bitcoin [Visser]"
-    ],
-    "dominant_themes": [
-      "Fed hikes and fiscal dominance",
-      "AI boom/bubble and capex peak",
-      "K/G-shaped economy and 2027 recession risk"
-    ],
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
