@@ -1,53 +1,155 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "today": {
-    "date": "2026-12-19",
-    "entries_count": 0,
+    "date": "2026-12-20",
+    "entries_count": 1,
     "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
+    "sell_side_bullets": [
+      "2027 seen as disruption-driven, no return to calm low-volatility markets [Sonders]"
+    ],
+    "whats_new": [
+      "Schwab 2027 outlook released Dec 17 [Sonders]"
+    ],
     "vs_market_buy": [],
     "vs_market_sell": [],
     "buy_vs_sell_divergence": [],
     "aligned": [],
     "buy_side_trades": [],
     "sell_side_trades": [],
-    "dominant_themes": [],
+    "dominant_themes": [
+      "Volatility regime",
+      "Policy and technology disruption",
+      "Inflation stickiness"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "week": {
-    "period_start": "2026-12-12",
-    "period_end": "2026-12-19",
-    "entries_count": 32,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
+    "period_start": "2026-12-13",
+    "period_end": "2026-12-20",
+    "entries_count": 26,
+    "buy_side_bullets": [
+      "Fed hiking into an AI boom seen as a policy mistake; rate-cut bets are wrong in both directions [Ackman, Tudor Jones, Einhorn]",
+      "US fiscal deficit (~6.5% of GDP) is the core long-run risk; gold and Bitcoin as hedges [Dalio, Tudor Jones]",
+      "Equity valuations stretched; bear case building, 35% correction risk if Fed tightens into an over-equitized economy [Einhorn, Tudor Jones, Druckenmiller]",
+      "AI is a faith-based trade with crowding risk; Tepper stays >75% AI [Marks, Tepper]",
+      "Dollar dominance persists; no credible reserve alternative [Bass]"
+    ],
+    "sell_side_bullets": [
+      "Fed near terminal after Dec hike; one more hike expected, then duration extension [Hatzius, Yardeni, Reid]",
+      "Equities need a Fed pivot or recession shock to sustainably rise; 10-year yield threshold is the tail risk [Hartnett]",
+      "Bull camp: earnings strength and 2027 EPS pessimism priced too low, S&P targets 8,400-8,700 [Wilson, Yardeni, Visser]",
+      "AI capex both disinflationary and a funding/peak-growth risk; hikes counterproductive [Slok, Visser, Hatzius]",
+      "Any 2027 rally seen as blow-off top; fiscal dominance and sticky services inflation [Edwards, Sonders, Mauldin]"
+    ],
+    "whats_new": [
+      "Sonders: Schwab 2027 outlook sees no return to a calm, low-volatility regime [Sonders]",
+      "Gundlach: longshot bet on US debt restructuring [Gundlach shift]",
+      "Druckenmiller: fully neutral equities, capital preservation priority [Druckenmiller shift]"
+    ],
+    "vs_market_buy": [
+      "Tudor Jones sees no 2026 cuts while markets price them [Tudor Jones]",
+      "Ackman expects a year-end rally on low positioning [Ackman]",
+      "Einhorn calls the bear market just starting [Einhorn]"
+    ],
+    "vs_market_sell": [
+      "Wilson says market prices ~7% EPS contraction vs his +14% [Wilson]",
+      "Hartnett says stocks underprice recession risk [Hartnett]",
+      "Yardeni less hawkish than FOMC on 2027 [Yardeni, Hatzius]"
+    ],
+    "buy_vs_sell_divergence": [
+      "Einhorn/Tudor Jones bearish equities vs Wilson/Yardeni/Visser bullish [Einhorn, Wilson]",
+      "Ackman calls Fed hikes a mistake; Hatzius/Reid see tightening as justified [Ackman, Reid]"
+    ],
+    "aligned": [
+      "Fed cuts unlikely in 2026; hikes more likely than cuts [Gundlach, Tudor Jones, Hatzius]",
+      "AI is the dominant market driver and bubble risk [Marks, Edwards, Slok]",
+      "Elevated US fiscal and rates risk [Dalio, Gundlach, Mauldin]"
+    ],
+    "buy_side_trades": [
+      "Long gold (fiscal hedge) [Dalio]",
+      "Long Bitcoin as inflation hedge [Tudor Jones]",
+      "Short US equities [Einhorn]",
+      "Long Japan/Korea equities, short copper [Druckenmiller]",
+      "Long USD [Bass]"
+    ],
+    "sell_side_trades": [
+      "Duration extension near terminal rate [Hatzius]",
+      "Short long-dated Treasuries [Gundlach]",
+      "Long S&P 500 dip, target 8,700 [Wilson]",
+      "Fade 2027 AI rally [Edwards]",
+      "Long AI mega-cap tech [Visser]"
+    ],
+    "dominant_themes": [
+      "Fed hikes vs AI-driven disinflation",
+      "Equity valuation and AI bubble risk",
+      "US fiscal dominance and debt"
+    ],
+    "buy_side_sentiment": "bearish",
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-19",
-    "period_end": "2026-12-19",
-    "entries_count": 110,
-    "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
-    "vs_market_buy": [],
-    "vs_market_sell": [],
-    "buy_vs_sell_divergence": [],
-    "aligned": [],
-    "buy_side_trades": [],
-    "sell_side_trades": [],
-    "dominant_themes": [],
-    "buy_side_sentiment": "mixed",
+    "period_start": "2026-11-20",
+    "period_end": "2026-12-20",
+    "entries_count": 100,
+    "buy_side_bullets": [
+      "Fed hiking into an AI boom seen as a policy mistake; rate-cut bets are wrong in both directions [Ackman, Tudor Jones, Einhorn]",
+      "US fiscal deficit (~6.5% of GDP) is the core long-run risk; gold and Bitcoin as hedges [Dalio, Tudor Jones]",
+      "Equity valuations stretched; bear case building, 35% correction risk if Fed tightens into an over-equitized economy [Einhorn, Tudor Jones, Druckenmiller]",
+      "AI is a faith-based trade with crowding risk; Tepper stays >75% AI [Marks, Tepper]",
+      "Dollar dominance persists; no credible reserve alternative [Bass]"
+    ],
+    "sell_side_bullets": [
+      "Fed near terminal after Dec hike; one more hike expected, then duration extension [Hatzius, Yardeni, Reid]",
+      "Equities need a Fed pivot or recession shock to sustainably rise; 10-year yield threshold is the tail risk [Hartnett]",
+      "Bull camp: earnings strength and 2027 EPS pessimism priced too low, S&P targets 8,400-8,700 [Wilson, Yardeni, Visser]",
+      "AI capex both disinflationary and a funding/peak-growth risk; hikes counterproductive [Slok, Visser, Hatzius]",
+      "Any 2027 rally seen as blow-off top; fiscal dominance and sticky services inflation [Edwards, Sonders, Mauldin]"
+    ],
+    "whats_new": [
+      "Sonders: Schwab 2027 outlook sees no return to a calm, low-volatility regime [Sonders]",
+      "Gundlach: longshot bet on US debt restructuring [Gundlach shift]",
+      "Druckenmiller: fully neutral equities, capital preservation priority [Druckenmiller shift]"
+    ],
+    "vs_market_buy": [
+      "Tudor Jones sees no 2026 cuts while markets price them [Tudor Jones]",
+      "Ackman expects a year-end rally on low positioning [Ackman]",
+      "Einhorn calls the bear market just starting [Einhorn]"
+    ],
+    "vs_market_sell": [
+      "Wilson says market prices ~7% EPS contraction vs his +14% [Wilson]",
+      "Hartnett says stocks underprice recession risk [Hartnett]",
+      "Yardeni less hawkish than FOMC on 2027 [Yardeni, Hatzius]"
+    ],
+    "buy_vs_sell_divergence": [
+      "Einhorn/Tudor Jones bearish equities vs Wilson/Yardeni/Visser bullish [Einhorn, Wilson]",
+      "Ackman calls Fed hikes a mistake; Hatzius/Reid see tightening as justified [Ackman, Reid]"
+    ],
+    "aligned": [
+      "Fed cuts unlikely in 2026; hikes more likely than cuts [Gundlach, Tudor Jones, Hatzius]",
+      "AI is the dominant market driver and bubble risk [Marks, Edwards, Slok]",
+      "Elevated US fiscal and rates risk [Dalio, Gundlach, Mauldin]"
+    ],
+    "buy_side_trades": [
+      "Long gold (fiscal hedge) [Dalio]",
+      "Long Bitcoin as inflation hedge [Tudor Jones]",
+      "Short US equities [Einhorn]",
+      "Long Japan/Korea equities, short copper [Druckenmiller]",
+      "Long USD [Bass]"
+    ],
+    "sell_side_trades": [
+      "Duration extension near terminal rate [Hatzius]",
+      "Short long-dated Treasuries [Gundlach]",
+      "Long S&P 500 dip, target 8,700 [Wilson]",
+      "Fade 2027 AI rally [Edwards]",
+      "Long AI mega-cap tech [Visser]"
+    ],
+    "dominant_themes": [
+      "Fed hikes vs AI-driven disinflation",
+      "Equity valuation and AI bubble risk",
+      "US fiscal dominance and debt"
+    ],
+    "buy_side_sentiment": "bearish",
     "sell_side_sentiment": "mixed"
   }
 }
