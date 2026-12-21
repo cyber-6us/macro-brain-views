@@ -20,125 +20,34 @@
     "period_start": "2026-12-14",
     "period_end": "2026-12-21",
     "entries_count": 23,
-    "buy_side_bullets": [
-      "Fed hiking into an AI capex boom is a policy error; rates may not bite on AI-driven demand. [Ackman, Tudor Jones evolving]",
-      "Fiscal path unsustainable (~6.5% deficit, ~$1T interest bill) - 'economic heart attack' risk; hold gold. [Dalio]",
-      "Equities structurally expensive; bear cycle 'just starting' and a 'breathtaking' correction possible. [Einhorn, Tudor Jones]",
-      "Long-dated Treasuries to be avoided; tail hedge on US debt restructuring, low-duration preferred. [Gundlach]",
-      "Dollar dominance persists with no credible rival bloc; defense tech top 2027 idea. [Bass]",
-      "Low conviction on direction - 'less clarity than ever'; AI investing 'a matter of faith'. [Druckenmiller, Marks]"
-    ],
-    "sell_side_bullets": [
-      "Earnings strength keeps the bull case intact: S&P 8,400-8,700 targets, 2027 EPS pessimism overdone. [Wilson, Yardeni]",
-      "Hikes are counterproductive as AI capacity lowers inflation; Fed near terminal after one more hike. [Slok, Hatzius, Yardeni]",
-      "Stocks need a Fed pivot or recession confirmation before durable upside; 10-yr yield break is the risk. [Hartnett]",
-      "2027 growth lowered on cooling AI enthusiasm (US GDP 2.0%); Europe stagnates at ~0.5%. [Hatzius, Reid]",
-      "Supercore inflation and K/G-shaped divergence mean 2027 stays volatile, no return to calm. [Sonders, Mauldin]"
-    ],
-    "whats_new": [
-      "AI breaking the Fed's inflation model - hikes not rate-sensitive for AI capex. [Ackman evolving]",
-      "Longshot bet on US debt restructuring disclosed. [Gundlach evolving]",
-      "Goldman cuts 2027 US GDP to 2.0% from 2.3% on AI investment cooling. [Hatzius shift]"
-    ],
-    "vs_market_buy": [
-      "Market prices further hikes while Ackman/Slok-style views say hiking will break growth or backfire. [Ackman]",
-      "Einhorn/Tudor Jones see equities far too expensive vs market complacency. [Einhorn, Tudor Jones]"
-    ],
-    "vs_market_sell": [
-      "Wilson says market prices a 7% 2027 EPS contraction versus his +14% base case. [Wilson]",
-      "Hatzius sees growth 0.5pt below Fed median. [Hatzius]"
-    ],
-    "buy_vs_sell_divergence": [
-      "Equity valuation: Einhorn/Tudor Jones bearish vs Wilson/Yardeni bullish on earnings. [Einhorn, Wilson]",
-      "Fed: Ackman/Slok say hikes a mistake; Gundlach expects more tightening pressure on duration. [Ackman, Gundlach]"
-    ],
-    "aligned": [
-      "Fed hike cycle near its end and hikes risky for growth. [Ackman, Slok, Hatzius]",
-      "AI capex is the central macro driver and risk. [Marks, Slok, Hartnett, Visser]",
-      "Dollar stays strong/resilient. [Bass, Reid]"
-    ],
-    "buy_side_trades": [
-      "Long gold vs fiscal excess",
-      "Short long-dated Treasuries / low duration",
-      "Long defense tech; long USD",
-      "Long Japan, Korea, copper",
-      "Short US equities (structural)",
-      "Long Bitcoin"
-    ],
-    "sell_side_trades": [
-      "Long S&P 500 toward 8,700 by mid-2027",
-      "Rotate to cyclicals",
-      "Duration extension near terminal rate",
-      "Tech bonds over tech stocks",
-      "Underweight Europe vs US"
-    ],
-    "dominant_themes": [
-      "Fed over-tightening vs AI capex",
-      "Fiscal/debt sustainability",
-      "Equity valuation vs earnings strength"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-11-21",
     "period_end": "2026-12-21",
     "entries_count": 100,
-    "buy_side_bullets": [
-      "Fed hikes (to 4.0-4.25%) viewed as mistake; AI is breaking the inflation transmission model. [Ackman, Einhorn evolving]",
-      "Capital preservation: Druckenmiller 'taking a break' from stocks, neutral equities. [Druckenmiller shift]",
-      "Fiscal 'heart attack' risk and 10-15% gold allocation case. [Dalio]",
-      "Tail-risk and concentrated AI bets coexist: Tepper >75% AI, Burry swung long then published rankings. [Tepper, Burry shift]",
-      "Long-end Treasuries to avoid; debt-restructuring hedge. [Gundlach]",
-      "Dollar dominance and defense tech. [Bass]"
-    ],
-    "sell_side_bullets": [
-      "Corrections over, bull intact: Wilson 8,700, Yardeni 9,000 YE27. [Wilson, Yardeni]",
-      "Fed hikes a policy error amid AI capex boom (ECB 2011 analogy). [Slok, Reid, Hatzius]",
-      "Recession and equity downside risk: delinquencies near GFC peaks, bear-market bounce. [Berezin, Rosenberg, Edwards, Hartnett]",
-      "Money-market inflows record; strong dollar tightening global liquidity. [Hartnett]",
-      "Financial repression and 'Shock of '26' persistent high yields. [Napier]"
-    ],
-    "whats_new": [
-      "Wilson declared correction over [Wilson evolving]",
-      "Druckenmiller moved to neutral [Druckenmiller shift]",
-      "Yardeni dropped 50bp-hike call after weak payrolls [Yardeni shift]",
-      "Edwards: Ice Age ended, inflation risk [Edwards shift]"
-    ],
-    "vs_market_buy": [
-      "Ackman/Einhorn differ from pricing on hikes and equity value. [Ackman, Einhorn]"
-    ],
-    "vs_market_sell": [
-      "Wilson sees earnings pessimism overdone; Rosenberg sees recession 2027 not priced. [Wilson, Rosenberg]"
-    ],
-    "buy_vs_sell_divergence": [
-      "Equities: Einhorn/Druckenmiller cautious vs Wilson/Yardeni bullish. [Einhorn, Wilson]"
-    ],
-    "aligned": [
-      "Fed hiking cycle is a risk to growth. [Ackman, Slok, Bessent]",
-      "AI capex dominates macro. [Marks, Visser, Slok]",
-      "Elevated yields and fiscal strain. [Dalio, Napier, Gundlach]"
-    ],
-    "buy_side_trades": [
-      "Long gold",
-      "Short long-dated Treasuries",
-      "Long Bitcoin",
-      "Long AI (Tepper)",
-      "Long defense tech",
-      "Short US equities (Einhorn)"
-    ],
-    "sell_side_trades": [
-      "Long S&P/cyclicals",
-      "Duration extension at terminal",
-      "Tech bonds over stocks",
-      "Defensive value (Bannister)"
-    ],
-    "dominant_themes": [
-      "Fed hikes vs AI boom",
-      "Fiscal and yield stress",
-      "Valuation vs earnings resilience"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
