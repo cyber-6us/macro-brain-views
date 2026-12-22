@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "today": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "entries_count": 0,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
@@ -17,9 +17,9 @@
     "sell_side_sentiment": "mixed"
   },
   "week": {
-    "period_start": "2026-12-14",
-    "period_end": "2026-12-21",
-    "entries_count": 23,
+    "period_start": "2026-12-15",
+    "period_end": "2026-12-22",
+    "entries_count": 19,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
     "whats_new": [],
@@ -34,9 +34,9 @@
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-21",
-    "entries_count": 100,
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-22",
+    "entries_count": 98,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
     "whats_new": [],
