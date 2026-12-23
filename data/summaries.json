@@ -20,55 +20,16 @@
     "period_start": "2026-12-16",
     "period_end": "2026-12-23",
     "entries_count": 12,
-    "buy_side_bullets": [
-      "Fed hiking into an AI-driven supply boom is a policy mistake; AI productivity and energy demand are not rate-sensitive. [Ackman]",
-      "Capital preservation and no clarity on direction: Druckenmiller neutral equities, long Japan/Korea/copper, short bonds as hedge. [Druckenmiller]",
-      "Fed cannot cut in 2026 and rate hikes are likelier than cuts; hedge US debt-restructuring tail risk. [Tudor Jones, Gundlach]",
-      "US equities at record valuations, bear market 'just starting'; Greenlight macro book -6% on the wrong-way rate-cut bet. [Einhorn]",
-      "Dollar dominance persists (no credible BRICS/Europe alternative); defense tech the 2027 theme. [Bass]"
-    ],
-    "sell_side_bullets": [
-      "Equities need an exogenous shock (Fed pivot or confirmed recession) before sustainably rising; a bond-market 'doom threshold' is the key risk. [Hartnett]",
-      "AI capacity coming online allows non-inflationary growth, so hikes are counterproductive (ECB-2011 analogy). [Slok]",
-      "2027 global growth edges up to 3.5% with US 2.3% and Europe near-stagnant at 0.5%. [Reid]",
-      "2027 will not return to calm, low-volatility markets: 'between disruption and equilibrium'. [Sonders]",
-      "AI is structurally deflationary; the Dec 9 hike read as a 'pivot' and a Bitcoin opportunity if the Fed turns. [Visser]"
-    ],
-    "whats_new": [
-      "No new investor entries today; most recent stances are Ackman/Hartnett/Gundlach (Dec 16) and Druckenmiller, Tudor Jones, Tepper, Bass, Einhorn, Reid, Slok, Visser (Dec 17), Sonders (Dec 20)."
-    ],
-    "vs_market_buy": [
-      "Markets still price cuts; Tudor Jones and Gundlach see none (Gundlach sees hikes). [Tudor Jones, Gundlach]",
-      "Ackman sees a year-end rally on low hedge fund exposure, against Druckenmiller's flat equity stance. [Ackman, Druckenmiller]"
-    ],
-    "vs_market_sell": [
-      "Hartnett says equities underprice hard-landing risk, while Slok argues hikes are the bigger error. [Hartnett, Slok]"
-    ],
-    "buy_vs_sell_divergence": [
-      "Gundlach wants tighter policy while Slok and Ackman call hikes a mistake. [Gundlach vs Slok, Ackman]",
-      "Ackman expects a year-end equity rally; Hartnett needs a shock before equities can rise. [Ackman vs Hartnett]"
-    ],
-    "aligned": [
-      "The AI capex cycle is the main support for growth and profits, and financing risk is rising. [Tepper, Slok, Sonders, Visser]",
-      "Volatility stays elevated into 2027. [Druckenmiller, Hartnett, Sonders]"
-    ],
-    "buy_side_trades": [
-      "Short long-dated Treasuries, long low duration. [Gundlach]",
-      "Long Japan, Korea, copper. [Druckenmiller]",
-      "Long Bitcoin as inflation hedge. [Tudor Jones]",
-      "Long defense technology and USD. [Bass]",
-      "Long AI stocks (concentrated), plus Boeing and American Airlines. [Tepper]"
-    ],
-    "sell_side_trades": [
-      "Wait for a Fed pivot or recession confirmation before adding risk; prefer tech bonds over tech stocks. [Hartnett]",
-      "Underweight Europe vs US. [Reid]",
-      "Long Bitcoin on a Fed pivot. [Visser]"
-    ],
-    "dominant_themes": [
-      "Fed hikes vs AI-driven disinflation",
-      "AI capex dependence and financing risk",
-      "Elevated valuations and 2027 volatility"
-    ],
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
@@ -76,66 +37,17 @@
     "period_start": "2026-11-23",
     "period_end": "2026-12-23",
     "entries_count": 92,
-    "buy_side_bullets": [
-      "Capital preservation: Duquesne flat equities, no clarity, short bonds as a hedge. [Druckenmiller]",
-      "Deficit near 6.5% of GDP must fall to 3% or risk a 'heart attack'; hold 10-15% gold; Bridgewater cut S&P exposure. [Dalio]",
-      "AI debt (~$600B issued in 2026) is a correlated fault line; AI investing is 'largely a matter of faith'. [Marks]",
-      "Fed hikes are a mistake in an AI era, yet a year-end rally is expected as hedge funds re-enter. [Ackman evolving, Bessent]",
-      "US equities most expensive on record; bear market 'just starting'; rate-cut bet lost ~6%. [Einhorn]",
-      "Fed cannot cut under Warsh; hikes likelier than cuts. [Tudor Jones, Gundlach]"
-    ],
-    "sell_side_bullets": [
-      "Fed hiking into AI capacity build repeats ECB 2011; AI drives ~65% of GDP growth. [Slok]",
-      "Ice Age disinflation is over; stagflation phase; the S&P could blow off 35% in 2027. [Edwards, Napier]",
-      "Correction complete; S&P target 8,700 with 2027 EPS +14% vs market pricing -7%. [Wilson]",
-      "S&P peaked Oct 6; very significant 2027 recession as AI capex peaks. [Rosenberg]",
-      "Consumer credit delinquencies near Great Recession peaks; K/G-shaped economy deepening. [Berezin, Mauldin]",
-      "2027 global GDP 2.8-3.5%, with downside risks; Hatzius cut US 2027 GDP to 2.0%. [Hatzius, Reid]",
-      "Most bullish target 9,000 for 2027; Roaring 2020s thesis. [Yardeni]"
-    ],
-    "whats_new": [
-      "Druckenmiller shifted from long to neutral equities. [Druckenmiller shift]",
-      "Burry shifted to nearly fully long. [Burry shift]",
-      "Yardeni dropped his 50bp hike call and pushed the 8,400 target to mid-2027. [Yardeni shift]",
-      "Hatzius cut US 2027 growth to 2.0%. [Hatzius shift]",
-      "Dec 9 Fed hike confirmed at 4.0-4.25%, with a further March hike expected. [Hatzius, Reid]"
-    ],
-    "vs_market_buy": [
-      "Tudor Jones and Gundlach see hikes or no cuts vs priced easing. [Tudor Jones, Gundlach]",
-      "Ackman expects a rally while Druckenmiller and Einhorn stay defensive. [Ackman, Druckenmiller, Einhorn]"
-    ],
-    "vs_market_sell": [
-      "Wilson: market underprices 2027 earnings; Rosenberg and Hartnett: market underprices recession. [Wilson, Rosenberg, Hartnett]"
-    ],
-    "buy_vs_sell_divergence": [
-      "Gundlach wants hikes while Slok and Ackman say hikes err. [Gundlach vs Slok, Ackman]",
-      "Einhorn and Rosenberg bearish vs Wilson and Yardeni bullish. [Einhorn, Rosenberg vs Wilson, Yardeni]"
-    ],
-    "aligned": [
-      "The Fed hike is a headwind and policy-error risk. [Ackman, Bessent, Slok]",
-      "AI financing and concentration risk is a key vulnerability. [Marks, Slok, Sonders]",
-      "Higher-for-longer inflation near 3%. [Gundlach, Edwards, Sonders]"
-    ],
-    "buy_side_trades": [
-      "Short long Treasuries. [Gundlach, Druckenmiller]",
-      "Long gold 10-15%. [Dalio]",
-      "Long copper, Japan, Korea. [Druckenmiller]",
-      "Long Bitcoin. [Tudor Jones]",
-      "Long AI/semis rotation to space. [Tepper]"
-    ],
-    "sell_side_trades": [
-      "Add risk, rotate to cyclicals. [Wilson]",
-      "Defensives/value; wait for a shock. [Bannister, Hartnett]",
-      "Long Bitcoin on a Fed pivot; buy AI dips. [Visser]",
-      "Underweight Europe. [Reid]",
-      "Gold, value, banks, EM ex-China. [Napier]"
-    ],
-    "dominant_themes": [
-      "Fed hike vs AI disinflation debate",
-      "AI capex concentration and debt",
-      "Valuation and 2027 recession risk"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
