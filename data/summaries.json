@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "today": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "entries_count": 0,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
@@ -17,26 +17,34 @@
     "sell_side_sentiment": "mixed"
   },
   "week": {
-    "period_start": "2026-12-17",
-    "period_end": "2026-12-24",
-    "entries_count": 9,
+    "period_start": "2026-12-18",
+    "period_end": "2026-12-25",
+    "entries_count": 1,
     "buy_side_bullets": [],
-    "sell_side_bullets": [],
-    "whats_new": [],
+    "sell_side_bullets": [
+      "2027 unlikely to return to a calm, low-volatility regime as policy shifts, tech disruption and rolling dislocations persist. [Sonders]"
+    ],
+    "whats_new": [
+      "Schwab's 2027 outlook frames markets as caught between disruption and equilibrium. [Sonders]"
+    ],
     "vs_market_buy": [],
     "vs_market_sell": [],
     "buy_vs_sell_divergence": [],
     "aligned": [],
     "buy_side_trades": [],
     "sell_side_trades": [],
-    "dominant_themes": [],
+    "dominant_themes": [
+      "Elevated 2027 volatility",
+      "Policy and tech disruption",
+      "Rolling market dislocations"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-24",
-    "period_end": "2026-12-24",
-    "entries_count": 89,
+    "period_start": "2026-11-25",
+    "period_end": "2026-12-25",
+    "entries_count": 80,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
     "whats_new": [],
