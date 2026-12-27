@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "today": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "entries_count": 0,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
@@ -17,11 +17,13 @@
     "sell_side_sentiment": "mixed"
   },
   "week": {
-    "period_start": "2026-12-19",
-    "period_end": "2026-12-26",
+    "period_start": "2026-12-20",
+    "period_end": "2026-12-27",
     "entries_count": 1,
     "buy_side_bullets": [],
-    "sell_side_bullets": [],
+    "sell_side_bullets": [
+      "2027 unlikely to return to a calm, low-volatility regime - policy shifts, tech change and rolling dislocations; sticky services inflation and concentrated earnings are key risks. [Sonders]"
+    ],
     "whats_new": [],
     "vs_market_buy": [],
     "vs_market_sell": [],
@@ -29,13 +31,17 @@
     "aligned": [],
     "buy_side_trades": [],
     "sell_side_trades": [],
-    "dominant_themes": [],
+    "dominant_themes": [
+      "Volatility regime persists into 2027",
+      "Sticky services inflation",
+      "Earnings concentration"
+    ],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
   "month": {
-    "period_start": "2026-11-26",
-    "period_end": "2026-12-26",
+    "period_start": "2026-11-27",
+    "period_end": "2026-12-27",
     "entries_count": 76,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
