@@ -21,9 +21,7 @@
     "period_end": "2026-12-27",
     "entries_count": 1,
     "buy_side_bullets": [],
-    "sell_side_bullets": [
-      "2027 unlikely to return to a calm, low-volatility regime - policy shifts, tech change and rolling dislocations; sticky services inflation and concentrated earnings are key risks. [Sonders]"
-    ],
+    "sell_side_bullets": [],
     "whats_new": [],
     "vs_market_buy": [],
     "vs_market_sell": [],
@@ -31,11 +29,7 @@
     "aligned": [],
     "buy_side_trades": [],
     "sell_side_trades": [],
-    "dominant_themes": [
-      "Volatility regime persists into 2027",
-      "Sticky services inflation",
-      "Earnings concentration"
-    ],
+    "dominant_themes": [],
     "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   },
