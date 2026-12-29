@@ -17,6 +17,8 @@
     "sell_side_sentiment": "mixed"
   },
   "week": {
+    "period_start": "2026-12-22",
+    "period_end": "2026-12-29",
     "entries_count": 0,
     "buy_side_bullets": [],
     "sell_side_bullets": [],
@@ -29,59 +31,23 @@
     "sell_side_trades": [],
     "dominant_themes": [],
     "buy_side_sentiment": "mixed",
-    "sell_side_sentiment": "mixed",
-    "period_start": "2026-12-22",
-    "period_end": "2026-12-29"
+    "sell_side_sentiment": "mixed"
   },
   "month": {
     "period_start": "2026-11-29",
     "period_end": "2026-12-29",
     "entries_count": 68,
-    "buy_side_bullets": [
-      "Fed hiking into a slowing, AI-disinflationary economy risks recession; cuts in 2026 off the table. [Ackman, Tudor Jones, Gundlach]",
-      "Macro funds de-risking: neutral/near-zero net equity, capital preservation priority, low visibility. [Druckenmiller, Einhorn]",
-      "US equities at peak valuations; bear market 'just starting'. [Einhorn, Marks]",
-      "US deficit ~6.5% of GDP must fall to ~3% to avoid a debt 'heart attack'. [Dalio]",
-      "Concentrated AI/chip bets continue despite caution; rotation toward Korea chips, space and satellites. [Tepper, Tudor Jones]"
-    ],
-    "sell_side_bullets": [
-      "Fed hikes (Dec 9 to 4.0-4.25%) seen as a policy error by some, with 2011 ECB analogy; more hikes expected by others. [Slok, Hatzius, Yardeni, Reid]",
-      "Bulls say the correction is over; S&P targets 8,400-9,000 by 2027 on ~14% EPS growth. [Wilson, Yardeni]",
-      "Bears warn of a 2027 recession, bounce-only rally and consumer credit stress. [Rosenberg, Berezin, Hartnett]",
-      "AI is both the support for growth and a deflationary force; slowdown in AI spending is the key vulnerability. [Visser, Sonders, Reid]",
-      "Regime shift from Ice Age disinflation to sticky inflation and financial repression. [Edwards, Napier, Sonders]"
-    ],
-    "whats_new": [
-      "Mike Wilson shifted from 8,000 to 8,700 S&P target and declared a new cyclical bull market. [Wilson shift]",
-      "Edwards declared the Ice Age of disinflation over. [Edwards shift]"
-    ],
-    "vs_market_buy": [
-      "Tudor Jones and Gundlach reject priced rate cuts; Einhorn's cut bet failed and was reduced. [Tudor Jones, Gundlach, Einhorn]"
-    ],
-    "vs_market_sell": [
-      "Wilson sees the market pricing 7% 2027 EPS contraction versus his +14%. [Wilson]"
-    ],
-    "buy_vs_sell_divergence": [
-      "Buy side leans defensive or bearish on equities while Wilson and Yardeni are bullish; Ackman and Slok both call the Fed hike a mistake while Gundlach wants more hikes."
-    ],
-    "aligned": [
-      "Fed has no room to cut in 2026 and AI capex underpins growth. [Gundlach, Hatzius, Reid, Tudor Jones]"
-    ],
-    "buy_side_trades": [
-      "Short long-duration Treasuries / low duration. [Gundlach]",
-      "Cut Microsoft; long SK hynix and Iridium. [Tudor Jones]",
-      "Exited AMD and Broadcom. [Tepper]"
-    ],
-    "sell_side_trades": [
-      "Long cyclicals, industrials, semis and small caps. [Wilson]",
-      "Long Broadcom and Alphabet. [Wilson]"
-    ],
-    "dominant_themes": [
-      "Fed hiking cycle and recession risk",
-      "AI boom: support, bubble risk and deflation",
-      "Equity valuations and de-risking"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
