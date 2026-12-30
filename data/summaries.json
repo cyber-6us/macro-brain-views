@@ -37,69 +37,17 @@
     "period_start": "2026-11-30",
     "period_end": "2026-12-30",
     "entries_count": 68,
-    "buy_side_bullets": [
-      "Fed hiked to 4.0–4.25% on Dec 9; policy-mistake/recession risk is the buy-side's main worry, yet no cuts expected in 2026. [Ackman, Gundlach, Tudor Jones]",
-      "Fiscal path unsustainable: ~6.5% deficit, ~$1T interest bill, 'economic heart attack' risk; long-end Treasuries to be avoided. [Dalio, Gundlach]",
-      "Capital preservation over returns: flat equity book, visibility lowest in 50 years, short bonds/copper hedges. [Druckenmiller evolving]",
-      "US equities most expensive on record; bear market 'just starting' and 'breathtaking' correction risk, while AI concentration deepens. [Einhorn, Tudor Jones, Tepper]",
-      "AI is the least predictable force: 'matter of faith', shared AI-demand risk across stocks, loans and IG bonds. [Marks]"
-    ],
-    "sell_side_bullets": [
-      "Market sharply split on 2027 equities: S&P 8,700–9,000 (earnings-led) versus bear-market-bounce and recession calls. [Wilson, Yardeni, Rosenberg, Edwards]",
-      "AI capex is both growth engine and fragility: peak-capex and credit-stress risk vs. deflationary productivity upside. [Slok, Hartnett, Berezin, Visser]",
-      "Fed hiking into a slowing economy seen as a policy error by many; Goldman/Yardeni see one more hike then terminal. [Slok, Hatzius, Yardeni]",
-      "Defensive stance until a Fed pivot or recession confirmation; tech bonds favored over tech stocks. [Hartnett, Bannister]",
-      "Regime shift to fiscal dominance and financial repression; higher inflation structurally likely. [Edwards, Napier]"
-    ],
-    "whats_new": [
-      "Wilson moved from caution to 'bottom is in' with 8,700 target by June 2027. [Wilson shift]",
-      "Yardeni pushed 8,400 target to mid-2027 and now expects one more January hike. [Yardeni evolving]",
-      "Druckenmiller going flat equities, capital preservation. [Druckenmiller shift]",
-      "Hatzius cut 2027 US GDP to 2.0%. [Hatzius evolving]",
-      "Rosenberg now calls a 'very significant' 2027 recession. [Rosenberg evolving]",
-      "Tepper concentrated >75% in AI and added SpaceX. [Tepper evolving]"
-    ],
-    "vs_market_buy": [
-      "Einhorn and Tudor Jones see equities far too expensive while market rallies post-Fed. [Einhorn, Tudor Jones]",
-      "Ackman expects year-end rally as deleveraged funds return, against hike-driven recession pricing. [Ackman]",
-      "Gundlach sees hikes and no cuts, more hawkish than futures pricing of cuts by Aug 2027. [Gundlach]"
-    ],
-    "vs_market_sell": [
-      "Slok argued hiking was an error when the market priced the hike at ~100%. [Slok]",
-      "Wilson says market overprices a 7% 2027 earnings contraction. [Wilson]",
-      "Rosenberg sees recession and S&P ~5,500 against consensus targets near 8,000+. [Rosenberg]"
-    ],
-    "buy_vs_sell_divergence": [
-      "Equity valuation: Einhorn/Tudor Jones/Druckenmiller cautious vs Wilson/Yardeni targeting 8,700–9,000. [Einhorn, Wilson, Yardeni]",
-      "Inflation path: Gundlach/Dalio structurally hot vs Slok/Visser AI-driven disinflation. [Gundlach, Slok, Visser]"
-    ],
-    "aligned": [
-      "Fed policy error / recession risk from hiking. [Ackman, Slok, Rosenberg]",
-      "AI concentration and financing risk are the key market fragility. [Marks, Hartnett, Berezin, Tepper]",
-      "Fiscal dominance and rising long-end yields; gold favored. [Dalio, Gundlach, Napier, Edwards]"
-    ],
-    "buy_side_trades": [
-      "Short 30-year Treasuries/low-duration bonds [Gundlach]",
-      "Long gold [Dalio, Einhorn]",
-      "Long Japan/Korea equities, short copper/bonds hedges [Druckenmiller]",
-      "Long equities into year-end [Ackman]",
-      "Long USD and defense tech [Bass]",
-      "Long SpaceX, Micron [Tepper]"
-    ],
-    "sell_side_trades": [
-      "Stay defensive, favor tech bonds over tech stocks [Hartnett]",
-      "Buy S&P dips toward 8,700 [Wilson, Yardeni]",
-      "Long Treasuries and gold, underweight US equities for 2027 recession [Rosenberg]",
-      "Duration extension after final hike [Hatzius]",
-      "Long Bitcoin on Fed pivot [Visser]",
-      "Fade 2027 AI rally [Edwards]"
-    ],
-    "dominant_themes": [
-      "Fed hiking cycle and policy-error risk",
-      "AI capex boom vs. bust and credit fragility",
-      "Fiscal dominance, debt and financial repression"
-    ],
-    "buy_side_sentiment": "bearish",
+    "buy_side_bullets": [],
+    "sell_side_bullets": [],
+    "whats_new": [],
+    "vs_market_buy": [],
+    "vs_market_sell": [],
+    "buy_vs_sell_divergence": [],
+    "aligned": [],
+    "buy_side_trades": [],
+    "sell_side_trades": [],
+    "dominant_themes": [],
+    "buy_side_sentiment": "mixed",
     "sell_side_sentiment": "mixed"
   }
 }
